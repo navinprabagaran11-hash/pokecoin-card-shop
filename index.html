@@ -337,6 +337,68 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
 #m-login{z-index:90;background:rgba(5,7,5,.96)}
 @media(max-width:520px){.mepill span{display:none}.mepill{padding:0 6px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ===== v8 features ===== */
+@media(max-width:1480px){.hrow .navg{order:9;width:100%;margin-left:0}header{background:rgba(15,18,14,.96);backdrop-filter:blur(8px);padding:10px 0}}
+.chg{font:800 11px Inter;color:#9aa39a;white-space:nowrap}.chg.up{color:#5ee08a}.chg.dn{color:#ff7a85}
+.mkbox{margin:12px 0;padding:10px 12px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.spark{display:block;margin-top:4px}
+.lim{display:block;font:800 11px Inter;letter-spacing:.04em;margin:2px 0}.lim.ok{color:#ffc83d}.lim.no{color:#ff8a94}
+.cacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.panel.wide{grid-column:1/-1}
+.capc{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:rgba(255,200,61,.12);color:#ffd66b;font:800 10.5px Inter;vertical-align:middle;letter-spacing:.02em}.capc.out{background:rgba(255,93,108,.12);color:#ff9aa5}
+/* slabs */
+.slab{border-radius:12px;padding:6px;background:linear-gradient(160deg,rgba(220,235,255,.22),rgba(255,255,255,.06));border:1px solid rgba(220,235,255,.35);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 8px 24px rgba(0,0,0,.35)}
+.slab-lb{display:flex;justify-content:space-between;gap:6px;align-items:center;background:linear-gradient(180deg,#f4f1e8,#dcd6c4);color:#1a1a1a;border-radius:6px;padding:5px 7px;margin-bottom:6px;min-height:42px}
+.slab-lb small{display:block;font:700 8.5px Inter;letter-spacing:.06em;color:#5a5446}.slab-lb b{font:800 11px Inter;display:block;line-height:1.15;max-height:26px;overflow:hidden}
+.slab-g{text-align:center;flex:none}.slab-g b{font:400 22px "Lilita One";line-height:1;color:#b8141e}.slab-g small{font-size:7.5px}
+.slab.g10 .slab-lb{background:linear-gradient(180deg,#fff6cf,#f0d37a)}.slab.g10{border-color:#ffd66b;box-shadow:0 0 22px rgba(255,200,61,.35)}
+.slab-in .card{border-radius:8px}
+.slabg,.showg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.grq{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.grqi{display:flex;gap:10px;align-items:center;padding:10px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.grqi .card{width:64px;flex:none}
+.grrev{text-align:center}.grbox{position:relative;width:200px;margin:14px auto}.grcover{position:absolute;inset:0;z-index:2;border-radius:12px;background:repeating-linear-gradient(45deg,#2a2f3a 0 12px,#232832 12px 24px);display:grid;place-items:center;font:400 64px "Lilita One";color:#ffc83d;transition:transform .6s,opacity .6s}
+.grbox.open .grcover{transform:translateY(-110%) rotate(-8deg);opacity:0}
+/* market */
+.mbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.prod.mb{display:flex;flex-direction:column;gap:4px}
+.mbx{height:130px;border-radius:16px;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.35),transparent 50%),var(--c);box-shadow:inset 0 -10px 0 rgba(0,0,0,.18)}.mbx span{font:400 70px "Lilita One";color:rgba(0,0,0,.45)}
+.mblist{margin:8px 0 8px 18px;line-height:1.6}.mbcards{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:8px 0}.mbcards .card{width:150px}
+/* goals */
+.goals{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:8px}.goal{padding:12px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.goal.ready{border-color:var(--gold)}.goal.got{opacity:.6}.goal .ybtn{height:34px;font-size:14px;margin-top:6px}
+/* settings */
+.setrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln)}.setrow select,.setrow input[type=range]{max-width:58%}
+.setrow select{height:36px;border-radius:10px;background:#1b2019;color:#e8ece5;border:1px solid var(--ln);padding:0 8px}
+/* history */
+.hist details{border-bottom:1px solid var(--ln);padding:6px 0}.hist summary{display:grid;grid-template-columns:110px 150px minmax(0,1fr) 70px;gap:10px;align-items:center;cursor:pointer;font-size:13px}
+.hist .hd{color:#9aa39a}.hist .hh{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hist .hv{text-align:right;font-weight:800;color:#5ee08a}
+.hcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;margin:8px 0}
+@media(max-width:620px){.hist summary{grid-template-columns:1fr 60px}.hist .hd,.hist .hh{display:none}}
+/* route run & partner */
+.pick{display:flex;gap:10px;margin:10px 0}.pkb{flex:1;display:flex;flex-direction:column;align-items:center;padding:8px;border-radius:14px;border:1px solid var(--ln);background:var(--p1)}.pkb.on{border-color:var(--gold);background:rgba(255,200,61,.08)}.pkb small{color:#9aa39a;font-size:11px}
+.runw canvas{display:block;border-radius:14px;touch-action:none;max-width:100%;margin:6px auto}.runpad{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.exopts{display:grid;gap:8px;margin-top:8px}.exopts .ghost{height:auto;padding:10px 12px;text-align:left;display:flex;flex-direction:column}.exopts small{color:#9aa39a;font-weight:600}
+.digw{display:grid;grid-template-columns:1fr minmax(0,170px) 1fr;gap:10px;align-items:center;margin-top:8px}.dbtn{height:70px}
+.boothw{display:flex;gap:14px;align-items:flex-start;margin-top:8px}.hag{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.hag input{width:100px;height:40px;border-radius:10px;border:1px solid var(--ln);background:#1b2019;color:#fff;padding:0 8px}
+/* battle */
+.ladder{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.lad.won{border-color:rgba(34,197,94,.5)}.lad .ybtn{margin-top:6px}
+.deckg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:8px}.dk{position:relative;display:flex;flex-direction:column;gap:3px;text-align:left}.dk small{font-size:10.5px;color:#9aa39a;line-height:1.2}.dk.used{opacity:.45}.dkn{position:absolute;top:4px;right:4px;background:#ffc83d;color:#1d1300;border-radius:999px;padding:1px 6px;font:800 10px Inter;font-style:normal}
+.toolbar input#bdq{height:40px;border-radius:10px;border:1px solid var(--ln);background:#1b2019;color:#fff;padding:0 10px}
+.board{display:grid;gap:10px;padding:16px 0}.bside{display:grid;gap:8px}.brow{display:flex;gap:8px;justify-content:center;align-items:flex-end}.bsep{width:14px;flex:none}.binfo{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#c9d0c6}
+.bslot{width:96px;display:flex;flex-direction:column;gap:3px;border-radius:10px;padding:3px;cursor:pointer}.bslot.act{width:122px}.bslot.empty{height:134px;border:1px dashed var(--ln)}.bslot.act.empty{height:170px}.bslot.sel{outline:2px solid var(--gold)}
+.bhp{height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}.bhp i{display:block;height:100%}.bmeta{display:flex;justify-content:space-between;font-size:11px;gap:4px}.ben{color:#ffd66b;font-weight:700}
+.bmid{padding:10px;border-radius:16px;background:var(--p1);border:1px solid var(--ln)}.blog{max-height:110px;overflow:auto;font-size:12.5px;color:#c9d0c6;line-height:1.5}
+.bacts{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}.bacts .ybtn{height:40px;font-size:14px}
+.bhand{display:flex;gap:6px;overflow-x:auto;padding:6px 0}.bh{flex:none;width:86px;display:flex;flex-direction:column;gap:2px;text-align:left}.bh small{font-size:10px;color:#9aa39a;line-height:1.2}.bh:disabled{opacity:.6}
+@media(max-width:620px){.bslot{width:56px}.bslot.act{width:84px}.bslot.empty{height:78px}.bslot.act.empty{height:118px}.bh{width:64px}.bsep{width:4px}.bmeta{font-size:9.5px;flex-direction:column}}
+/* streak tags */
+.streak{font:400 22px "Lilita One";color:#ffb35c;text-shadow:0 0 18px rgba(255,140,40,.6);letter-spacing:.02em}.streak.dbl{color:#ff8adf}.streak.wk{color:#9ad0ff;font-size:17px}
+/* friends */
+.lb{width:100%;border-collapse:collapse}.lb td{padding:8px 6px;border-bottom:1px solid var(--ln)}.lb tr.me td{background:rgba(255,200,61,.07)}.lb .lnk{font-size:14px;color:#e8ece5;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.feed .fi{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--ln)}.feed .fi .card{width:56px;flex:none}
+.trd{margin-top:10px}.trh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}.tside small{font:800 10.5px Inter;letter-spacing:.1em;color:#9aa39a;text-transform:uppercase}
+.tcards{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.tcards .card{width:64px}
+.tpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;max-height:300px;overflow:auto;margin:6px 0 10px}.tpick button{display:flex;flex-direction:column;gap:3px;padding:4px;border-radius:10px;border:1px solid transparent;text-align:left}.tpick button.on{border-color:var(--gold);background:rgba(255,200,61,.1)}.tpick small{font-size:10px;color:#9aa39a}
+.tbar{display:flex;justify-content:space-between;padding:10px 12px;border-radius:12px;background:var(--p1);border:1px solid var(--ln);margin:8px 0}
+#tradec input#ntq{height:38px;border-radius:10px;border:1px solid var(--ln);background:#1b2019;color:#fff;padding:0 10px;width:100%}
+.wkp{margin-bottom:14px;border-color:rgba(154,208,255,.3)}
 </style>
 </head>
 <body>
@@ -344,7 +406,7 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
  <button class="pill" id="back" hidden>&lt; Sets</button>
  <div class="brand" id="brand"><span class="ball"></span>PokéCoin<b>Shop</b></div>
  <nav class="navg" id="nav">
-  <button data-v="sets">SETS</button><button data-v="inv">SEALED<i id="invb"></i></button><button data-v="binder">BINDER</button><button data-v="trade">TRADE</button><button data-v="singles">SINGLES</button><button data-v="earn">EARN</button><button data-v="stats">STATS</button>
+  <button data-v="sets">SETS</button><button data-v="inv">SEALED<i id="invb"></i></button><button data-v="binder">BINDER</button><button data-v="singles">SINGLES</button><button data-v="market">MARKET</button><button data-v="trade">TRADE</button><button data-v="earn">EARN</button><button data-v="battle">BATTLE</button><button data-v="friends">FRIENDS</button><button data-v="stats">STATS</button>
  </nav>
  <button class="pill mepill" id="mebtn" hidden></button>
  <div class="coinpill" title="PokéCoins: fictional, in-game only"><span class="coin"></span><span id="coinv">0</span><small id="passv"></small></div>
@@ -459,7 +521,153 @@ let PX={};try{PX=JSON.parse(localStorage.getItem('pcs_px')||'{}')}catch(e){}
 function priceCard(c){const set=SETBY[c.s];const live=PX[c.id];const snap=c.usd;
  const usd=live?live[0]:snap||estUSD(set,c);c.real=!!(live||snap);
  c.p=Math.max(1,Math.round((usd||.05)*USD));
- const r=live?live[1]:c.rusd;c.rp=r?Math.max(1,Math.round(r*USD)):Math.round(c.p*1.5+6)}
+ const r=live?live[1]:c.rusd;c.rp=r?Math.max(1,Math.round(r*USD)):Math.round(c.p*1.5+6);c.p0=c.p;c.rp0=c.rp;mktApply(c)}
+
+/* ================= market: prices that move ================= */
+// Every player sees the same market on the same day. Prices drift smoothly, new sets start hyped and cool off,
+// and a few cards spike each day and fade over the next days.
+var MKD=Math.floor(Date.now()/864e5);
+const DAYMS=864e5;
+const smt=t=>t*t*(3-2*t);
+function vnoise(key,x){const i=Math.floor(x),f=x-i;const a=hash(key+':'+i)*2-1,b=hash(key+':'+(i+1))*2-1;return a+(b-a)*smt(f)}
+const isHitK=k=>!['C','U','R','E','H','PIKA'].includes(k);
+function spikeAt(c,d){return hash('spike:'+c.id+':'+d)<.0025}
+function mktMult(c,d){const set=SETBY[c.s];
+ const amp=isHitK(c.k)?.24:(c.k==='H'||c.k==='SEC')?.16:.08;
+ let m=Math.exp(amp*(vnoise(c.id,d/9)*.7+vnoise(c.id+'f',d/3)*.3)+.08*vnoise('set:'+c.s,d/14));
+ if(set&&set.date&&set.type!=='vintage'&&isHitK(c.k)){const age=d-Math.floor(Date.parse(set.date)/DAYMS);if(age>=0&&age<75)m*=1+.45*(1-age/75)}
+ for(let k=0;k<4;k++)if(spikeAt(c,d-k))m*=1+(.6+hash('sp2:'+c.id+':'+(d-k))*.9)*Math.pow(.55,k);
+ return m}
+function mktApply(c){const m=mktMult(c,MKD);c.p=Math.max(1,Math.round(c.p0*m));c.rp=Math.max(1,Math.round(c.rp0*m));c.chg=m/mktMult(c,MKD-1)-1;c.spike=spikeAt(c,MKD)}
+function mktSeries(c,n=30){const a=[];for(let d=MKD-n+1;d<=MKD;d++)a.push(c.p0*mktMult(c,d));return a}
+function sparkSVG(vals,w=260,h=60){const mn=Math.min(...vals),mx=Math.max(...vals),r=mx-mn||1;const pts=vals.map((v,i)=>`${(i/(vals.length-1)*w).toFixed(1)},${(h-4-(v-mn)/r*(h-8)).toFixed(1)}`).join(' ');
+ const up=vals[vals.length-1]>=vals[0];return`<svg class="spark" viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${up?'#5ee08a':'#ff7a85'}" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>`}
+const chgHTML=c=>{const v=(c.chg||0)*100;if(Math.abs(v)<.05)return'<span class="chg">0.0%</span>';return`<span class="chg ${v>0?'up':'dn'}">${v>0?'▲':'▼'} ${Math.abs(v).toFixed(1)}%</span>`};
+function marketDayCheck(){const d=Math.floor(Date.now()/DAYMS);if(d!==MKD){MKD=d;Object.values(CARDS).forEach(mktApply);toast('New market day: card prices have moved');if(['set','cards','singles','market'].includes(view))renderView()}}
+
+/* ================= sealed prices, selling fee, limited stock ================= */
+const FEE=.13;const net=v=>Math.round(v*(1-FEE));
+// Sealed product from older sets gets pricier once it goes out of print (after about 6 months).
+function setAgeMult(set){if(!set||set.type==='vintage'||!set.date)return 1;const mo=(MKD-Math.floor(Date.parse(set.date)/DAYMS))/30.4;return 1+Math.min(.6,Math.max(0,mo-6)*.04)}
+const priceOf=(pid,set)=>Math.round(PRODUCTS[pid].price*setAgeMult(set)/10)*10;
+// Sealed product you keep unopened slowly gains value (about 0.4% a day, up to +50%).
+function sealedVal(it){const set=SETBY[it.s];if(!set||!PRODUCTS[it.pid])return 0;const days=Math.max(0,(Date.now()-(it.at||Date.now()))/DAYMS);return Math.round(priceOf(it.pid,set)*(1+Math.min(.5,days*.004)))}
+const LIM={box:{n:2},etb:{n:3},upc:{every:3,n:1},upcd:{every:3,n:1},upcn:{every:3,n:1},mb_bronze:{n:3},mb_silver:{n:2},mb_gold:{n:1}};
+function limState(pid,sid){const L=LIM[pid];if(!L)return null;const d=MKD;if(!S.lim||S.lim.d!==d)S.lim={d,b:{}};const key=pid+'|'+sid;const bought=S.lim.b[key]||0;
+ const on=x=>!L.every||(x+Math.floor(hash('drop:'+key)*L.every))%L.every===0;const avail=on(d);const left=avail?Math.max(0,L.n-bought):0;let next=0;
+ if(!left)for(let k=1;k<60;k++)if(on(d+k)){next=k;break}
+ return{left,n:L.n,avail,next,key}}
+function limTake(pid,sid){const st=limState(pid,sid);if(st)S.lim.b[st.key]=(S.lim.b[st.key]||0)+1}
+function limLine(pid,sid){const st=limState(pid,sid);if(!st)return'';if(st.left)return`<span class="lim ok">${LIM[pid].every?'In stock today':'Limited'}: ${st.left} left today</span>`;
+ return`<span class="lim no">Sold out · ${st.next===1?'back tomorrow':`next restock in ${st.next} days`}</span>`}
+
+/* ================= grading ================= */
+const GMULT={10:4,9:1.7,8:1.15,7:.9,6:.75,5:.6,4:.5,3:.45,2:.4,1:.35};
+const GLABEL={10:'GEM MINT',9:'MINT',8:'NM-MT',7:'NEAR MINT',6:'EX-MT',5:'EXCELLENT',4:'VG-EX',3:'VERY GOOD',2:'GOOD',1:'POOR'};
+const GTIER={std:{n:'Standard',fee:c=>Math.max(500,Math.round(c.p*.04/10)*10),ms:2*36e5,t:'about 2 hours'},exp:{n:'Express',fee:c=>Math.max(2000,Math.round(c.p*.08/10)*10),ms:10*6e4,t:'about 10 minutes'}};
+function rollGrade(fresh){const w=fresh?[[10,.14],[9,.38],[8,.26],[7,.11],[6,.05],[5,.03],[4,.02]]:[[10,.06],[9,.27],[8,.3],[7,.16],[6,.09],[5,.06],[4,.03],[3,.02]];let r=Math.random();for(const [g,p] of w){if(r<p)return g;r-=p}return 2}
+const slabBase=s=>{const c=CARDS[s.cid];return c?(s.rev?c.rp:c.p):0};
+const slabVal=s=>Math.round(slabBase(s)*GMULT[s.g]);
+function sendGrade(cid,tier){const c=CARDS[cid],e=S.col[cid],T=GTIER[tier];if(!c||!e)return;const fee=T.fee(c);if(S.coins<fee){SFX.bad();return toast('Not enough PokéCoins for the grading fee')}
+ const rev=e.n-e.rh<=0;if(rev)e.rh--;e.n--;const fresh=!!(e.pt&&Date.now()-e.pt<48*36e5);if(e.n<=0)delete S.col[cid];
+ S.coins-=fee;S.stats.spent+=fee;S.grq=S.grq||[];S.grq.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),cid,rev,g:rollGrade(fresh),fresh,at:Date.now(),ready:Date.now()+T.ms,tier});
+ bump('grade');SFX.coin();save();renderCoins();toast(`${c.nm} sent for ${T.n} grading (${T.t})`)}
+function slabHTML(s,o={}){const c=CARDS[s.cid];if(!c)return'';return`<div class="slab g${s.g}" ${o.attr||''}><div class="slab-lb"><div><small>PCG · ${esc(SETBY[c.s]?.code||'')} ${esc(c.num)}${s.rev?' · REV':''}</small><b>${esc(c.nm)}</b></div><div class="slab-g"><b>${s.g}</b><small>${GLABEL[s.g]}</small></div></div><div class="slab-in">${cardHTML(c,{rev:s.rev})}</div></div>`}
+function revealGrade(qid){const i=(S.grq||[]).findIndex(q=>q.id===qid);if(i<0)return;const q=S.grq[i];if(Date.now()<q.ready)return;S.grq.splice(i,1);
+ const s={id:q.id,cid:q.cid,rev:q.rev,g:q.g,at:Date.now()};S.slabs=S.slabs||[];S.slabs.push(s);S.ach=S.ach||{c:{},got:{}};if(q.g===10)bump('gem10');save();
+ const c=CARDS[q.cid];$('#confc').innerHTML=`<div class="grrev"><p class="note">Your ${esc(c.nm)} is back from PCG…</p><div class="grbox" id="grbox"><div class="grcover">?</div>${slabHTML(s)}</div>
+  <p id="grmsg" class="note" style="visibility:hidden">Grade ${q.g} ${GLABEL[q.g]} · worth about <b>${fmt(slabVal(s))}</b> coins (raw: ${fmt(slabBase(s))})</p><button class="ybtn" data-close="m-confirm">Nice</button></div>`;
+ $('#m-confirm').classList.add('on');setTimeout(()=>{$('#grbox')?.classList.add('open');if(q.g>=9)SFX.big();else if(q.g>=7)SFX.hit();else SFX.bad();const m=$('#grmsg');if(m)m.style.visibility='visible'},1200);
+ if(q.g===10)feedPost(c,'PCG 10',slabVal(s));refresh()}
+function sellSlab(id){const i=(S.slabs||[]).findIndex(s=>s.id===id);if(i<0)return;const v=net(slabVal(S.slabs[i]));S.slabs.splice(i,1);S.show=(S.show||[]).filter(x=>x!=='slab:'+id);addCoins(v);SFX.coin();toast(`Sold the slab for ${fmt(v)} coins (after the 13% fee)`);refresh()}
+function gradingPanel(){const q=S.grq||[],sl=S.slabs||[];
+ return`<div class="panel" style="margin-bottom:18px"><h3>PCG Grading</h3><p class="note">Open any card you own and choose “Send to grading”. Grades come back 1 to 10. Fresh pulls (opened in the last 48 hours) grade better. A 10 is worth about 4× the raw card, a 9 about 1.7×, but a 6 is worth less than raw.</p>
+ ${q.length?`<div class="grq">${q.map(x=>{const c=CARDS[x.cid];const left=x.ready-Date.now();return`<div class="grqi">${c?cardHTML(c,{rev:x.rev}):''}<div><b>${esc(c?.nm||'')}</b><div class="note">${GTIER[x.tier]?.n||''} grading</div>${left>0?`<span class="chip">Back in ${left>36e5?Math.ceil(left/36e5)+'h':Math.ceil(left/6e4)+' min'}</span>`:`<button class="ybtn" data-act="grrev" data-q="${x.id}">Reveal grade</button>`}</div></div>`}).join('')}</div>`:'<p class="note">Nothing at the grader right now.</p>'}
+ ${sl.length?`<h3 style="margin-top:16px">Your slabs (${sl.length})</h3><div class="slabg tilt">${[...sl].sort((a,b)=>slabVal(b)-slabVal(a)).map(s=>`<div>${slabHTML(s)}<div class="ccap"><span><span class="coin s"></span> ${fmt(slabVal(s))}</span><span><button class="lnk" data-act="slabshow" data-s="${s.id}">${(S.show||[]).includes('slab:'+s.id)?'★ Shown':'☆ Showcase'}</button> <button class="lnk" data-act="slabsell" data-s="${s.id}">Sell ${fmt(net(slabVal(s)))}</button></span></div></div>`).join('')}</div>`:''}</div>`}
+
+/* ================= showcase & wishlist ================= */
+function toggleShow(key){S.show=S.show||[];const i=S.show.indexOf(key);if(i>=0)S.show.splice(i,1);else{if(S.show.length>=9){toast('Your showcase holds 9 cards. Remove one first.');return}S.show.push(key)}save();onlinePush()}
+function showItems(){return (S.show||[]).map(k=>{if(k.startsWith('slab:')){const s=(S.slabs||[]).find(x=>'slab:'+x.id===k);return s?{slab:s}:null}return CARDS[k]&&S.col[k]?{c:CARDS[k]}:null}).filter(Boolean)}
+function showcaseHTML(items){return items.length?`<div class="showg tilt">${items.map(x=>x.slab?slabHTML(x.slab):`<div>${cardHTML(x.c,{attr:`data-cid="${x.c.id}"`})}</div>`).join('')}</div>`:'<p class="note">Open any card you own and tap “Showcase” to put it here (up to 9).</p>'}
+function toggleWish(cid){S.wish=S.wish||{};if(S.wish[cid])delete S.wish[cid];else S.wish[cid]=1;save()}
+function wishCheck(){const ids=Object.keys(S.wish||{}).filter(id=>CARDS[id]&&inStock(CARDS[id]));if(ids.length)setTimeout(()=>toast(`${ids.length} card${ids.length>1?'s':''} on your wishlist ${ids.length>1?'are':'is'} in stock at the Singles counter`),900)}
+
+/* ================= mystery boxes ================= */
+const MBOX={
+ mb_bronze:{n:'Bronze Mystery Box',price:2000,c:'#c77b3a',d:'Usually 2–4 packs. Sometimes a bundle, rarely a Special Illustration Rare.',out:[[.45,{packs:3}],[.27,{packs:4}],[.16,{packs:2,card:'DR'}],[.1,{pid:'bundle'}],[.02,{card:'SIR'}]]},
+ mb_silver:{n:'Silver Mystery Box',price:6000,c:'#b9c3cf',d:'Packs, an ETB, or a hit card. Small chance of vintage packs or a booster box.',out:[[.35,{packs:9}],[.3,{pid:'etb'}],[.2,{packs:6,card:'SIR'}],[.12,{vintage:2}],[.03,{pid:'box'}]]},
+ mb_gold:{n:'Gold Mystery Box',price:15000,c:'#e9b730',d:'Big lots: lots of packs, a booster box, an Ultra-Premium Collection, or a Mega Hyper Rare.',out:[[.35,{packs:22}],[.3,{pid:'box'}],[.2,{packs:10,card:'SIR',n:2}],[.12,{pid:'upc'}],[.03,{card:'MHR'}]]}};
+function openMystery(id){const M=MBOX[id];const st=limState(id,'all');if(!st.left)return toast('Sold out for today');if(S.coins<M.price){SFX.bad();return toast('Not enough PokéCoins')}
+ S.coins-=M.price;S.stats.spent+=M.price;limTake(id,'all');let r=Math.random(),o=M.out[M.out.length-1][1];for(const [p,x] of M.out){if(r<p){o=x;break}r-=p}
+ const modern=SETS.filter(s=>s.type!=='vintage'),got=[];const newItem=(pid,s)=>{S.inv.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),pid,s,at:Date.now()})};
+ if(o.packs)for(let i=0;i<o.packs;i++){const s=rnd(modern);newItem('pack',s.id);got.push(`${s.name} pack`)}
+ if(o.vintage)for(let i=0;i<o.vintage;i++){const s=rnd(SETS.filter(s=>s.type==='vintage'));newItem('pack',s.id);got.push(`${s.name} pack (vintage!)`)}
+ if(o.pid){const s=rnd(modern.filter(s=>prodsFor(s).includes(o.pid)));newItem(o.pid,s.id);got.push(`${s.name} ${prodName(o.pid,s)}`)}
+ const cards=[];if(o.card)for(let i=0;i<(o.n||1);i++){const pool=modern.flatMap(s=>s.pools[o.card]||[]);const c=rnd(pool);if(c){addCard(c);cards.push(c)}}
+ save();renderCoins();const big=o.card==='MHR'||o.pid==='box'||o.pid==='upc'||o.vintage||o.card==='SIR';big?SFX.big():SFX.hit();
+ $('#confc').innerHTML=`<h3 class="disp" style="font-size:26px">${esc(M.n)}</h3><p class="note">${big?'Jackpot! ':''}Inside:</p><ul class="mblist">${got.map(g=>`<li>${esc(g)}</li>`).join('')}${cards.map(c=>`<li><b>${esc(c.nm)}</b> (${esc(CAT[c.k].n)}, ${fmt(c.p)} coins), added to your binder</li>`).join('')}</ul>
+  ${cards.length?`<div class="mbcards tilt">${cards.map(c=>cardHTML(c,{large:true})).join('')}</div>`:''}<p class="note">${got.length?'Sealed items went to your Sealed tab.':''}</p><button class="ybtn" data-close="m-confirm">Great</button>`;
+ $('#m-confirm').classList.add('on');if(view==='market')renderMarket()}
+
+/* ================= market page ================= */
+function renderMarket(){const pool=Object.values(CARDS).filter(c=>c.p>=300&&!c.energy);const up=[...pool].sort((a,b)=>b.chg-a.chg).slice(0,8),dn=[...pool].sort((a,b)=>a.chg-b.chg).slice(0,8);const sp=pool.filter(c=>c.spike).sort((a,b)=>b.p-a.p).slice(0,8);
+ const tile=c=>`<div>${cardHTML(c,{attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b>${chgHTML(c)}</div><div class="ccap"><span><span class="coin s"></span> ${fmt(c.p)}</span><span>${esc(SETBY[c.s]?.code||'')}</span></div></div>`;
+ const inv=S.inv.map(it=>({it,v:sealedVal(it)})).filter(x=>x.v);
+ $('#main').innerHTML=`<h2 class="sec">Market <small>Prices move every day for everyone. New sets start hyped and cool off; a few cards spike each day.</small></h2>
+ <div class="kpis"><div class="kpi"><span>Collection value</span><b>${fmt(colValue())}</b></div><div class="kpi"><span>Sealed value</span><b>${fmt(inv.reduce((a,x)=>a+x.v,0))}</b></div><div class="kpi"><span>Selling fee</span><b>13%</b></div><div class="kpi"><span>Next market day</span><b>${Math.ceil(((MKD+1)*DAYMS-Date.now())/36e5)}h</b></div></div>
+ ${sp.length?`<h2 class="sec">Spiking today 🔥 <small>Hot cards. Spikes fade over the next few days</small></h2><div class="cgrid tilt">${sp.map(tile).join('')}</div>`:''}
+ <h2 class="sec">Biggest gainers <small>vs yesterday</small></h2><div class="cgrid tilt">${up.map(tile).join('')}</div>
+ <h2 class="sec">Biggest drops</h2><div class="cgrid tilt">${dn.map(tile).join('')}</div>
+ <h2 class="sec">Mystery boxes <small>A gamble: most boxes return less than you paid, some return a lot more</small></h2>
+ <div class="mbg">${Object.entries(MBOX).map(([id,M])=>`<div class="prod mb"><div class="mbx" style="--c:${M.c}"><span>?</span></div><b>${esc(M.n)}</b><span class="cont">${esc(M.d)}</span>${limLine(id,'all')}<div class="price"><span class="coin s"></span>${fmt(M.price)}</div><button class="gbtn" data-act="mbox" data-m="${id}" ${S.coins<M.price||!limState(id,'all').left?'disabled':''}>Open box</button></div>`).join('')}</div>
+ <h2 class="sec">Sell sealed product <small>Unopened product gains about 0.4% a day (up to +50%), and older sets cost more in the shop</small></h2>
+ ${inv.length?`<div class="inv">${inv.map(({it,v})=>{const set=SETBY[it.s];return`<div class="invi">${prodArt(it.pid,set)}<div class="t"><b>${esc(set.name)}</b><span>${esc(prodName(it.pid,set))} · worth ${fmt(v)}</span></div><button class="ghost" data-act="sellsealed" data-i="${it.id}">Sell ${fmt(net(v))}</button></div>`}).join('')}</div>`:'<p class="note">No sealed product. Use “Buy, open later” on a set page to keep some sealed.</p>'}`}
+function sellSealed(iid){const i=S.inv.findIndex(x=>x.id===iid);if(i<0)return;const v=net(sealedVal(S.inv[i]));S.inv.splice(i,1);addCoins(v);SFX.coin();toast(`Sold for ${fmt(v)} coins (after the 13% fee)`);renderMarket()}
+
+/* ================= collection goals ================= */
+const ownsAny=c=>!!(S.col[c.id]||(S.slabs||[]).some(s=>s.cid===c.id));
+const allCards=()=>SETS.flatMap(s=>BYSET[s.id]);
+const GOALS=[
+ {id:'g1',t:'Base Set holo page',d:'All 16 Base Set holo rares',cards:()=>BYSET.base1.filter(c=>c.k==='H'),r:15000},
+ {id:'g2',t:'Charizard Collector',d:'Every Charizard card in the shop',cards:()=>allCards().filter(c=>/Charizard/.test(c.nm)),r:25000},
+ {id:'g3',t:'Eevee & friends',d:'Any card of Eevee, Vaporeon, Jolteon, Flareon, Espeon, Umbreon and Sylveon',names:['Eevee','Vaporeon','Jolteon','Flareon','Espeon','Umbreon','Sylveon'],r:6000},
+ {id:'g4',t:'Perfect Order gallery',d:'Every Illustration Rare in Perfect Order',cards:()=>BYSET.me3.filter(c=>c.k==='IR'),r:12000},
+ {id:'g5',t:'Mega roster',d:'Every Double Rare in Mega Evolution',cards:()=>BYSET.me1.filter(c=>c.k==='DR'),r:8000},
+ {id:'g6',t:'Pika Party',d:'All 30 Pikachu Rares in 30th Celebration',cards:()=>BYSET.me55.filter(c=>c.k==='PIKA'),r:20000},
+ {id:'g7',t:'Rocket’s dark side',d:'Every Dark Pokémon holo in Team Rocket',cards:()=>BYSET.base5.filter(c=>/^Dark /.test(c.nm)&&(c.k==='H'||c.k==='SEC')),r:15000},
+ {id:'g8',t:'ETB promo shelf',d:'Every Elite Trainer Box promo',cards:()=>[...new Set(SETS.flatMap(s=>s.etbP||[]))].map(n=>CARDS['mep-'+n]).filter(Boolean),r:10000},
+ {id:'g9',t:'Classic Collection',d:'Every Classic Collection card',cards:()=>SETBY.me55.pools.CC||[],r:30000}];
+function goalProg(g){if(g.names){const have=g.names.filter(n=>allCards().some(c=>c.nm.includes(n)&&ownsAny(c)));return[have.length,g.names.length]}const l=g.cards();return[l.filter(ownsAny).length,l.length]}
+function goalsPanel(){S.goals=S.goals||{};return`<div class="panel" style="margin-top:18px"><h3>Collection goals</h3><p class="note">Big one-time rewards for finishing themed collections. Graded slabs count too.</p><div class="goals">${GOALS.map(g=>{const [a,b]=goalProg(g);const got=S.goals[g.id];return`<div class="goal${got?' got':a>=b?' ready':''}"><b>${got?'✓ ':''}${esc(g.t)}</b><div class="note">${esc(g.d)} · +${fmt(g.r)}</div><div class="bar" style="margin:6px 0"><i style="width:${a/b*100}%"></i></div><span class="note">${a}/${b}</span>${!got&&a>=b?` <button class="ybtn" data-act="gclaim" data-g="${g.id}">Claim</button>`:''}</div>`}).join('')}</div></div>`}
+
+/* ================= settings, sound & music ================= */
+const OPT=()=>{S.opt={quick:'off',sfx:1,music:0,vol:.6,...(S.opt||{})};return S.opt};
+let SFXG=null;
+function sfxOut(){const a=ac();if(!a)return null;if(!SFXG){SFXG=a.createGain();SFXG.connect(a.destination)}const o=OPT();SFXG.gain.value=o.sfx?o.vol*1.4:0;return SFXG}
+const MUS={on:false,timer:null};
+const MEL=[12,null,16,null,19,null,16,14,12,null,16,19,21,null,19,null,17,null,21,null,24,null,21,19,19,null,17,16,14,null,null,null];
+const PROG=[[0,4,7],[9,12,16],[5,9,12],[7,11,14]];
+function mnote(f,t,d,type,g){const a=AC;const o=a.createOscillator(),v=a.createGain();o.type=type;o.frequency.value=f;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+.01);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v);v.connect(MUS.g);o.start(t);o.stop(t+d+.05)}
+function musicSched(){const a=AC;if(!a||!MUS.on)return;const f=n=>261.63*Math.pow(2,n/12);
+ while(MUS.next<a.currentTime+.5){const s=MUS.step%8,bar=Math.floor(MUS.step/8)%4,ch=PROG[bar];
+  mnote(f(ch[[0,1,2,1,0,1,2,1][s]]),MUS.next,.15,'square',.12);if(s%4===0)mnote(f(ch[0]-12),MUS.next,.5,'triangle',.5);
+  const m=MEL[MUS.step%32];if(m!=null&&MUS.step%64>=32)mnote(f(m),MUS.next,.3,'triangle',.28);
+  MUS.next+=.19;MUS.step++}}
+function musicStart(){const a=ac();if(!a||MUS.on)return;MUS.on=true;MUS.g=a.createGain();MUS.g.gain.value=.09*OPT().vol;MUS.g.connect(a.destination);MUS.next=a.currentTime+.1;MUS.step=0;MUS.timer=setInterval(musicSched,120)}
+function musicStop(){MUS.on=false;clearInterval(MUS.timer);try{MUS.g&&MUS.g.disconnect()}catch(e){}}
+function musicSync(){const o=OPT();if(o.music&&!MUS.on)musicStart();else if(!o.music&&MUS.on)musicStop();if(MUS.g)MUS.g.gain.value=.09*o.vol}
+addEventListener('pointerdown',()=>{if(OPT().music&&!MUS.on)musicStart()},{passive:true});
+function settingsPanel(){const o=OPT();return`<div class="panel"><h3>Settings</h3>
+ <label class="setrow"><span>Pack opening</span><select id="o-quick"><option value="off"${o.quick==='off'?' selected':''}>Full animation</option><option value="tear"${o.quick==='tear'?' selected':''}>Skip the tear, flip cards</option><option value="results"${o.quick==='results'?' selected':''}>Straight to results</option></select></label>
+ <label class="setrow"><span>Sound effects</span><input type="checkbox" id="o-sfx" ${o.sfx?'checked':''}></label>
+ <label class="setrow"><span>Background music</span><input type="checkbox" id="o-music" ${o.music?'checked':''}></label>
+ <label class="setrow"><span>Volume</span><input type="range" id="o-vol" min="0" max="1" step="0.05" value="${o.vol}"></label></div>`}
+function bindSettings(){const o=OPT();const q=$('#o-quick');if(!q)return;q.onchange=e=>{o.quick=e.target.value;save()};$('#o-sfx').onchange=e=>{o.sfx=e.target.checked?1:0;save();sfxOut();SFX.coin()};
+ $('#o-music').onchange=e=>{o.music=e.target.checked?1:0;save();musicSync()};$('#o-vol').oninput=e=>{o.vol=+e.target.value;save();sfxOut();musicSync()}}
+
+/* ================= pull history ================= */
+function histPanel(){const h=S.hist||[];return`<h2 class="sec">Pull history <small>Your last ${h.length} packs · tap one to see every card</small></h2><div class="panel hist">${h.length?h.map((p,i)=>{const set=SETBY[p.s];const cards=p.c.map(([id,rv])=>({c:CARDS[id],rev:rv})).filter(x=>x.c);const hits=cards.filter(x=>isHitK(x.c.k)||x.c.k==='H'||x.c.k==='SEC');const v=cards.reduce((a,x)=>a+(x.rev?x.c.rp:x.c.p),0);
+ return`<details><summary><span class="hd">${new Date(p.at).toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</span><b>${esc(set?.name||p.s)}</b><span class="hh">${p.g?'<span class="chip" style="color:var(--gold)">GOD PACK</span> ':''}${hits.length?hits.map(x=>esc(x.c.nm)).join(', '):'<span class="note">no hits</span>'}</span><span class="hv">${fmt(v)}</span></summary><div class="hcards">${cards.map(x=>cardHTML(x.c,{rev:x.rev,attr:`data-cid="${x.c.id}"`})).join('')}</div></details>`}).join(''):'<p class="note">Open a pack and it shows up here.</p>'}</div>`}
 
 /* ================= card index ================= */
 const CARDS={};const BYSET={};
@@ -528,7 +736,7 @@ if(!S&&ME&&ME.v1){S=fresh();delete ME.v1;saveAcc();try{const o=JSON.parse(localS
 if(!S)S=fresh();
 S={...fresh(),...S};S.stats={...fresh().stats,...S.stats};
 let noSave=false;
-const saveNow=()=>{if(!ME||noSave)return;try{S.savedAt=Date.now();localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const saveNow=()=>{if(!ME||noSave)return;try{S.savedAt=Date.now();localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}try{cloudQueue()}catch(e){}};
 let saveT;const save=()=>{clearTimeout(saveT);saveT=setTimeout(saveNow,150)};
 addEventListener('pagehide',saveNow);addEventListener('visibilitychange',()=>{if(document.hidden)saveNow()});
 try{navigator.storage?.persist?.()}catch(e){}
@@ -536,8 +744,8 @@ const addCoins=n=>{S.coins+=n;if(n>0)S.stats.earned+=n;renderCoins();save()};
 
 /* ================= audio ================= */
 let AC;const ac=()=>{if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume().catch(()=>{});return AC};
-function tone(f,t0,d,type='sine',g=.15){const a=ac();if(!a)return;const o=a.createOscillator(),v=a.createGain();o.type=type;o.frequency.setValueAtTime(f,a.currentTime+t0);v.gain.setValueAtTime(0,a.currentTime+t0);v.gain.linearRampToValueAtTime(g,a.currentTime+t0+.01);v.gain.exponentialRampToValueAtTime(.0001,a.currentTime+t0+d);o.connect(v).connect(a.destination);o.start(a.currentTime+t0);o.stop(a.currentTime+t0+d+.05)}
-function noise(d=.35,g=.3,f=2500){const a=ac();if(!a)return;const b=a.createBuffer(1,a.sampleRate*d,a.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=(Math.random()*2-1)*(1-i/x.length);const s=a.createBufferSource(),fl=a.createBiquadFilter(),v=a.createGain();fl.type='bandpass';fl.frequency.value=f;fl.Q.value=.7;v.gain.value=g;s.buffer=b;s.connect(fl).connect(v).connect(a.destination);s.start()}
+function tone(f,t0,d,type='sine',g=.15){const a=ac();if(!a)return;const o=a.createOscillator(),v=a.createGain();o.type=type;o.frequency.setValueAtTime(f,a.currentTime+t0);v.gain.setValueAtTime(0,a.currentTime+t0);v.gain.linearRampToValueAtTime(g,a.currentTime+t0+.01);v.gain.exponentialRampToValueAtTime(.0001,a.currentTime+t0+d);o.connect(v).connect((sfxOut()||a.destination));o.start(a.currentTime+t0);o.stop(a.currentTime+t0+d+.05)}
+function noise(d=.35,g=.3,f=2500){const a=ac();if(!a)return;const b=a.createBuffer(1,a.sampleRate*d,a.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=(Math.random()*2-1)*(1-i/x.length);const s=a.createBufferSource(),fl=a.createBiquadFilter(),v=a.createGain();fl.type='bandpass';fl.frequency.value=f;fl.Q.value=.7;v.gain.value=g;s.buffer=b;s.connect(fl).connect(v).connect((sfxOut()||a.destination));s.start()}
 const SFX={tear(){noise(.45,.5,3000);noise(.25,.3,6000)},flip(){noise(.06,.25,1800);tone(900,0,.05,'triangle',.05)},holo(){[660,880].forEach((f,i)=>tone(f,i*.07,.25,'triangle',.08))},
  hit(){[523,659,784,1047].forEach((f,i)=>tone(f,i*.08,.4,'triangle',.12))},big(){[392,523,659,784,1047,1319].forEach((f,i)=>tone(f,i*.09,.7,'sawtooth',.07));[1568,2093,2637].forEach((f,i)=>tone(f,.6+i*.05,1.2,'sine',.06));noise(1.2,.15,8000)},
  coin(){tone(988,0,.08,'square',.06);tone(1319,.08,.25,'square',.06)},bad(){tone(220,0,.25,'sawtooth',.08);tone(160,.15,.3,'sawtooth',.08)}};
@@ -585,7 +793,7 @@ function rollPack(set){
 
 /* ================= collection ================= */
 function addCard(c,rev){if(!c||c.energy||c.k==='E'&&!CARDS[c.id])return;const e=S.col[c.id]||(S.col[c.id]={n:0,rh:0});e.n++;if(rev)e.rh++}
-function colValue(){let v=0;for(const k in S.col){const c=CARDS[k],e=S.col[k];if(!c)continue;v+=(e.n-e.rh)*c.p+e.rh*c.rp}return v}
+function colValue(){let v=0;for(const k in S.col){const c=CARDS[k],e=S.col[k];if(!c)continue;v+=(e.n-e.rh)*c.p+e.rh*c.rp}for(const sl of (S.slabs||[]))v+=slabVal(sl);return v}
 function perMin(){const v=colValue();return v>0?Math.min(2000,Math.max(1,Math.floor(v*.001))):0}
 function ownedIn(setId){return BYSET[setId].reduce((a,c)=>a+(S.col[c.id]?1:0),0)}
 
@@ -632,7 +840,7 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 function go(v,id){view=v;try{clearInterval(BL.timer)}catch(e){}if(id)curSet=id;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v||(v==='set'&&b.dataset.v==='sets')||(v==='cards'&&b.dataset.v==='binder')));
  $('#back').hidden=!(v==='set'||v==='cards');document.documentElement.style.setProperty('--glow',(curSet&&(v==='set'||v==='cards')?SETBY[curSet].glow:'#2a6b4f'));
  renderView();window.scrollTo({top:0})}
-function renderView(){({sets:renderSets,set:renderSet,cards:renderCards,inv:renderInv,binder:renderBinder,trade:renderTrade,earn:renderEarn,stats:renderStats,singles:renderSingles,profile:renderProfile})[view]()}
+function renderView(){({sets:renderSets,set:renderSet,cards:renderCards,inv:renderInv,binder:renderBinder,trade:renderTrade,earn:renderEarn,stats:renderStats,singles:renderSingles,profile:renderProfile,market:renderMarket,battle:renderBattle,friends:renderFriends})[view]()}
 $('#nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)});
 $('#back').onclick=()=>{if(view==='cards'){if(SETBY[binderSet]?.pools){curSet=binderSet;go('set')}else go('binder')}else go('sets')};
 $('#brand').onclick=()=>go('sets');
@@ -675,8 +883,8 @@ function renderSet(){const set=SETBY[curSet];refreshPrices(set);const own=ownedI
  $('#main').innerHTML=`<section class="sp">
  <div><h1 class="sp-title">${esc(set.name)}</h1><div class="sp-sub">PACK SIMULATOR</div>
   <div class="chips"><span class="chip">${IC.cal} ${esc(set.date.replaceAll('-','/'))}</span><span class="chip ok">✓ ${own}/${set.total} collected</span><span class="chip">${esc(set.code)}</span></div>
-  <button class="bigbtn" data-act="buy" data-p="pack" data-open="1" ${S.coins<500?'disabled':''}>${IC.play} Open Packs</button>
-  <p class="note" style="margin:10px 2px 0">500 PokéCoins per sleeved pack · you have ${fmt(S.coins)}</p>
+  <button class="bigbtn" data-act="buy" data-p="pack" data-open="1" ${S.coins<priceOf('pack',set)?'disabled':''}>${IC.play} Open Packs</button>
+  <p class="note" style="margin:10px 2px 0">${fmt(priceOf('pack',set))} PokéCoins per sleeved pack${setAgeMult(set)>1?' (out of print, so prices are up)':''} · you have ${fmt(S.coins)}</p>
   <div class="tiles">
    <button class="tile" data-act="rates" style="--c:#a78bfa"><span class="ic">${IC.rates}</span>Pull Rates</button>
    <button class="tile" data-act="cards" style="--c:#38bdf8"><span class="ic">${IC.list}</span>Card List</button>
@@ -687,8 +895,8 @@ function renderSet(){const set=SETBY[curSet];refreshPrices(set);const own=ownedI
  </section>
  <h2 class="sec" id="shop">Open sealed <small>${set.kind==='special'?'Special set: no 36-pack booster box was sold for this one':set.kind==='vintage'?'Vintage 11-card packs':'Main expansion'}</small></h2>
  <div class="sealgrid">${prodsFor(set).map(pid=>{const p=PRODUCTS[pid];return`<div class="prod">${prodArt(pid,set)}<b>${esc(prodName(pid,set))}</b><span class="pk-n">${p.packs} pack${p.packs>1?'s':''}${p.promo?` + ${p.promo} promo${p.promo>1?'s':''}`:''}</span><span class="cont">${esc(set.type==='vintage'&&pid==='pack'?'11 cards: 1 rare, 3 uncommons, 5 commons, 2 Energy':set.type==='cele'&&pid==='pack'?'5 cards (all foil) + Basic Energy: a Pikachu Rare every pack':p.d)}${promoLine(pid,set)?`<br><b style="color:#e7c76a;font-weight:600">${esc(promoLine(pid,set))}</b>`:''}</span>
-   <div class="price"><span class="coin s"></span>${fmt(p.price)} <span class="note" style="font-weight:500">· ${fmt(p.price/p.packs)}/pack</span></div>
-   <button class="gbtn" data-act="buy" data-p="${pid}" data-open="1" ${S.coins<p.price?'disabled':''}>${p.btn}</button><button class="lnk" data-act="buy" data-p="${pid}" ${S.coins<p.price?'disabled':''}>Buy, open later</button></div>`}).join('')}</div>
+   ${limLine(pid,set.id)}<div class="price"><span class="coin s"></span>${fmt(priceOf(pid,set))} <span class="note" style="font-weight:500">· ${fmt(priceOf(pid,set)/p.packs)}/pack</span></div>
+   <button class="gbtn" data-act="buy" data-p="${pid}" data-open="1" ${S.coins<priceOf(pid,set)||limState(pid,set.id)?.left===0?'disabled':''}>${p.btn}</button><button class="lnk" data-act="buy" data-p="${pid}" ${S.coins<priceOf(pid,set)||limState(pid,set.id)?.left===0?'disabled':''}>Buy, open later</button></div>`}).join('')}</div>
  <h2 class="sec" id="chase">Top hits <small>Click a card for its exact odds</small></h2>
  <div class="chase tilt">${chase.map(c=>`<div>${cardHTML(c,{attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${esc(c.num)}</span></div><div class="ccap"><span><span class="coin s"></span> ${fmt(c.p)}</span><span class="odds">1 in ${oneIn(cardOdds(c))} packs</span></div></div>`).join('')}</div>
  <h2 class="sec">What's in a pack <small>${set.type==='vintage'?'Real 1999–2000 11-card pack layout':'Real English booster slot layout'}</small></h2>
@@ -719,9 +927,12 @@ const ACT={
  filt:(a)=>{bFilter=a.dataset.f;renderCards()},
  selldupes:()=>{let v=0;BYSET[binderSet].forEach(c=>{const e=S.col[c.id];if(e&&e.n>1)v+=sellDupes(c.id)});toast(v?`Sold duplicates for ${fmt(v)} coins`:'No duplicates to sell');renderCards()},
  ask:(a)=>openTrade(+a.dataset.v,a.dataset.c),
+ grrev:a=>revealGrade(a.dataset.q),slabshow:a=>{toggleShow('slab:'+a.dataset.s);renderView()},slabsell:a=>{const s=(S.slabs||[]).find(x=>x.id===a.dataset.s);if(s)confirmBox(`<h3 class="disp" style="font-size:24px">Sell this slab?</h3><p class="note">${esc(CARDS[s.cid]?.nm||'')} PCG ${s.g} for ${fmt(net(slabVal(s)))} coins after the 13% fee.</p>`,()=>{closeModal('m-confirm');sellSlab(s.id)},'Sell')},
+ mbox:a=>openMystery(a.dataset.m),sellsealed:a=>{const it=S.inv.find(x=>x.id===a.dataset.i);if(it)confirmBox(`<h3 class="disp" style="font-size:24px">Sell this sealed product?</h3><p class="note">${esc(SETBY[it.s].name)} ${esc(prodName(it.pid,SETBY[it.s]))} for ${fmt(net(sealedVal(it)))} coins after the 13% fee.</p>`,()=>{closeModal('m-confirm');sellSealed(it.id)},'Sell')},
+ gclaim:a=>{const g=GOALS.find(x=>x.id===a.dataset.g);S.goals=S.goals||{};if(!g||S.goals[g.id])return;const [x,y]=goalProg(g);if(x<y)return;S.goals[g.id]=1;addCoins(g.r);SFX.big();toast(`Collection goal complete: ${g.t} (+${fmt(g.r)} coins)`);renderView()},
 };
-function buy(pid,sid,open){const p=PRODUCTS[pid],set=SETBY[sid];if(S.coins<p.price){SFX.bad();return toast('Not enough PokéCoins')}
- S.coins-=p.price;S.stats.spent+=p.price;SFX.coin();const item={id:Date.now()+''+Math.random().toString(36).slice(2,6),pid,s:sid};S.inv.push(item);save();renderCoins();
+function buy(pid,sid,open){const p=PRODUCTS[pid],set=SETBY[sid],pr=priceOf(pid,set);const L=limState(pid,sid);if(L&&!L.left){SFX.bad();return toast('Sold out. Check back on the next restock')}if(S.coins<pr){SFX.bad();return toast('Not enough PokéCoins')}
+ S.coins-=pr;S.stats.spent+=pr;if(L)limTake(pid,sid);SFX.coin();const item={id:Date.now()+''+Math.random().toString(36).slice(2,6),pid,s:sid,at:Date.now()};S.inv.push(item);save();renderCoins();
  if(open)openItem(item.id);else{toast(`${prodName(pid,set)} added to Sealed`);renderView()}}
 
 /* ================= PULL RATES sheet ================= */
@@ -743,21 +954,25 @@ function showCard(cid){const c=CARDS[cid];if(!c)return;const e=S.col[cid];const 
  const marks=[[1,'1 pack'],[10,'10 packs'],[36,'1 booster box']];if(p>0){const n=Math.round(1/p);if(n>36)marks.push([n,`${fmt(n)} packs (the "1 in")`]);if(n*3>36)marks.push([n*3,`${fmt(n*3)} packs`])}
  $('#cardc').innerHTML=`<div class="bigcard"><div class="tilt">${cardHTML(c,{large:true,eager:true})}</div><div><h2>${esc(c.nm)}</h2>
  <dl class="dl"><dt>Set</dt><dd>${esc(set?.name||'')} ${set?.code?`(${esc(set.code)})`:''}</dd><dt>Number</dt><dd>${esc(c.num)}${set?.printed&&/^\d+$/.test(c.num)?` / ${set.printed}`:''}</dd><dt>Rarity</dt><dd>${esc(CAT[c.k]?.n||c.k)}</dd>
- <dt>Market value</dt><dd><span class="coin s"></span> ${fmt(c.p)} <span class="note">($${(c.p/USD).toFixed(2)} · ${c.real?'TCGplayer market':'estimate'})</span></dd>${set?.type!=='vintage'&&c.k!=='P'?`<dt>Reverse holo</dt><dd>${fmt(c.rp)}</dd>`:''}<dt>You own</dt><dd>${e?`${e.n}${e.rh?` (${e.rh} reverse)`:''}`:'0'}</dd></dl>
+ <dt>Market value</dt><dd><span class="coin s"></span> ${fmt(c.p)} ${chgHTML(c)} <span class="note">($${(c.p/USD).toFixed(2)} · ${c.real?'based on TCGplayer market':'estimate'})</span></dd>${set?.type!=='vintage'&&c.k!=='P'?`<dt>Reverse holo</dt><dd>${fmt(c.rp)}</dd>`:''}<dt>You own</dt><dd>${e?`${e.n}${e.rh?` (${e.rh} reverse)`:''}`:'0'}</dd></dl>
  ${p>0?`<div class="oddbox"><h4>About 1 in ${oneIn(p)} packs</h4><div class="note" style="color:#cfd5cc">Chance to pull this exact card at least once within…</div>${marks.map(([k,l])=>{const q=atLeast(p,k);return`<div class="orow"><span>${esc(l)}</span><div class="bar"><i style="width:${q*100}%"></i></div><b>${pctS(q)}</b></div>`}).join('')}<div class="note" style="margin-top:6px">Every pack is independent. You can get it early, but the odds are low.</div></div>`:''}
- <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${c.energy?'':inStock(c)?`<button class="gbtn" id="buy1m" style="width:auto;padding:0 18px">Buy single · ${fmt(buyPrice(c))}</button>`:'<span class="chip">Singles: sold out until restock</span>'}${e&&e.n>1?`<button class="ybtn" id="selld">Sell ${e.n-1} duplicate${e.n>2?'s':''} (+${fmt(dupVal(cid))})</button>`:''}${e?`<button class="ghost" id="sell1">Sell 1 (+${fmt(e.n-e.rh>0?c.p:c.rp)})</button>`:''}</div></div></div>`;
+ ${c.energy?'':`<div class="mkbox"><div class="note">Last 30 days${c.spike?' · <b style="color:#ffb35c">spiking today</b>':''}</div>${sparkSVG(mktSeries(c))}</div>`}
+ <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${c.energy?'':inStock(c)?`<button class="gbtn" id="buy1m" style="width:auto;padding:0 18px">Buy single · ${fmt(buyPrice(c))}</button>`:'<span class="chip">Singles: sold out until restock</span>'}${e&&e.n>1?`<button class="ybtn" id="selld">Sell ${e.n-1} duplicate${e.n>2?'s':''} (+${fmt(net(dupVal(cid)))})</button>`:''}${e?`<button class="ghost" id="sell1">Sell 1 (+${fmt(net(e.n-e.rh>0?c.p:c.rp))})</button>`:''}</div>
+ ${c.energy?'':`<div class="cacts">${e?`<button class="ghost" id="gr-std">Send to grading · ${fmt(GTIER.std.fee(c))} (${GTIER.std.t})</button><button class="ghost" id="gr-exp">Express grading · ${fmt(GTIER.exp.fee(c))}</button><button class="ghost" id="shw">${(S.show||[]).includes(cid)?'★ In showcase':'☆ Showcase'}</button>`:''}<button class="ghost" id="wsh">${S.wish?.[cid]?'♥ On wishlist':'♡ Wishlist'}</button></div><p class="note" style="margin:4px 0 0">Selling to the shop has a 13% fee.</p>`}</div></div>`;
  $('#m-card').classList.add('on');
  const bm=$('#buy1m');if(bm)bm.onclick=()=>{buySingle(cid);showCard(cid);refresh()};
  const sd=$('#selld');if(sd)sd.onclick=()=>{const v=sellDupes(cid);toast(`Sold duplicates for ${fmt(v)} coins`);showCard(cid);refresh()};
- const s1=$('#sell1');if(s1)s1.onclick=()=>{const v=sellN(cid);toast(`Sold for ${fmt(v)} coins`);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()}}
+ const s1=$('#sell1');if(s1)s1.onclick=()=>{const v=sellN(cid);toast(`Sold for ${fmt(v)} coins`);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()};
+ const gb=(id,t)=>{const b=$('#'+id);if(b)b.onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">${GTIER[t].n} grading</h3><p class="note">Send one ${esc(c.nm)} to PCG for ${fmt(GTIER[t].fee(c))} coins. It comes back in ${GTIER[t].t} with a grade from 1 to 10.${S.col[cid]?.pt&&Date.now()-S.col[cid].pt<48*36e5?' It’s a fresh pull, so it has a better shot at a 10.':' It isn’t a fresh pull, so a 10 is less likely.'}</p>`,()=>{closeModal('m-confirm');sendGrade(cid,t);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()},'Send it')};gb('gr-std','std');gb('gr-exp','exp');
+ const sw=$('#shw');if(sw)sw.onclick=()=>{toggleShow(cid);showCard(cid)};const ws=$('#wsh');if(ws)ws.onclick=()=>{toggleWish(cid);showCard(cid)}}
 function dupVal(cid){const e=S.col[cid],c=CARDS[cid];if(!e||e.n<2)return 0;const k=e.n-1;const normals=Math.min(k,Math.max(0,e.n-e.rh-1));return normals*c.p+(k-normals)*c.rp}
-function sellN(cid){const e=S.col[cid],c=CARDS[cid];if(!e)return 0;let v;if(e.n-e.rh>0)v=c.p;else{v=c.rp;e.rh--}e.n--;if(e.n<=0)delete S.col[cid];addCoins(v);bump('sell');SFX.coin();return v}
-function sellDupes(cid){const v=dupVal(cid);const e=S.col[cid];if(!v)return 0;const k=e.n-1;const normals=Math.min(k,Math.max(0,e.n-e.rh-1));e.rh-=k-normals;e.n=1;bump('sell',k);if(e.rh<0)e.rh=0;addCoins(v);SFX.coin();return v}
+function sellN(cid){const e=S.col[cid],c=CARDS[cid];if(!e)return 0;let v;if(e.n-e.rh>0)v=c.p;else{v=c.rp;e.rh--}e.n--;if(e.n<=0)delete S.col[cid];v=net(v);addCoins(v);bump('sell');SFX.coin();return v}
+function sellDupes(cid){const v=dupVal(cid);const e=S.col[cid];if(!v)return 0;const k=e.n-1;const normals=Math.min(k,Math.max(0,e.n-e.rh-1));e.rh-=k-normals;e.n=1;bump('sell',k);if(e.rh<0)e.rh=0;const nv=net(v);addCoins(nv);SFX.coin();return nv}
 function refresh(){renderCoins();if(['cards','stats','earn','binder','set'].includes(view))renderView()}
 
 /* ================= CARD LIST / BINDER ================= */
 const setLogo=(s,cls)=>s.pools?`<img class="${cls}" src="${logoImg(s)}" alt="${esc(s.name)} logo" loading="lazy">`:`<div class="${cls} promo-logo">★ BLACK STAR<br>PROMOS</div>`;
-function renderBinder(){$('#main').innerHTML=`<h2 class="sec">Master Set binder <small>Every real card in each set, plus your promo cards</small></h2><div class="setgrid">${[...SETS,SETBY['promo-mep']].map(s=>{const own=ownedIn(s.id);return`<button class="settile" data-act="bset" data-s="${s.id}"><div class="st-art" style="--g:${s.glow};height:110px">${setLogo(s,'st-logo')}</div><div class="st-meta"><b>${esc(s.name)}: ${own}/${s.total}</b><div class="bar"><i style="width:${own/s.total*100}%"></i></div><span>${Math.round(own/s.total*100)}% complete</span></div></button>`}).join('')}</div>`}
+function renderBinder(){$('#main').innerHTML=`<h2 class="sec">Master Set binder <small>Every real card in each set, plus your promo cards</small></h2><div class="setgrid">${[...SETS,SETBY['promo-mep']].map(s=>{const own=ownedIn(s.id);return`<button class="settile" data-act="bset" data-s="${s.id}"><div class="st-art" style="--g:${s.glow};height:110px">${setLogo(s,'st-logo')}</div><div class="st-meta"><b>${esc(s.name)}: ${own}/${s.total}</b><div class="bar"><i style="width:${own/s.total*100}%"></i></div><span>${Math.round(own/s.total*100)}% complete</span></div></button>`}).join('')}</div>`+goalsPanel()+gradingPanel()}
 function renderCards(){const set=SETBY[binderSet||curSet];binderSet=set.id;const list=BYSET[set.id];const own=ownedIn(set.id);let val=0,dupes=0,dv=0;
  list.forEach(c=>{const e=S.col[c.id];if(e){val+=(e.n-e.rh)*c.p+e.rh*c.rp;if(e.n>1){dupes+=e.n-1;dv+=dupVal(c.id)}}});
  const F={all:'All',own:'Owned',miss:'Missing',dupe:'Duplicates',hits:'Hits'};
@@ -794,9 +1009,19 @@ function poBar(){const n=cur.cards.length,i=Math.min(cur.i,n-1);
  return`<div class="pobar"><b>${esc(cur.set.name)}</b><span class="popill">Card ${i+1} of ${n}</span><div class="podots">${cur.cards.map((_,k)=>`<i class="${k<=cur.i&&cur.stage==='cards'?'on':''}"></i>`).join('')}</div><button class="pox" data-close="m-open" aria-label="Close">${XSVG}</button></div>`}
 function nextPack(){
  if(!queue.length){closeModal('m-open');return}
- const r=rollNext();cur={set:r.set,cards:r.cards,i:0,stage:'pack',busy:false,god:r.god};setSpot(null);showPackStage()}
+ const r=rollNext();cur={set:r.set,cards:r.cards,i:0,stage:'pack',busy:false,god:r.god,tag:r.tag};setSpot(null);const q=OPT().quick;if(q==='results')showSummary();else if(q==='tear')r.god?godReveal():startCards(false);else showPackStage()}
+function postPull(sid,cards,god,wk){const st=S.stats;const real=cards.filter(x=>!x.energy);const now=Date.now();
+ real.forEach(x=>{const e=S.col[x.c.id];if(e)e.pt=now});
+ S.hist=S.hist||[];S.hist.unshift({at:now,s:sid,c:real.map(x=>[x.c.id,x.rev?1:0]),g:god?1:0});if(S.hist.length>100)S.hist.length=100;
+ const big=real.filter(x=>x.hitK&&['IR','SIR','HR','GG'].includes(CAT[x.hitK]?.t)).length;S.ach=S.ach||{c:{},got:{}};let tag='';
+ S.hot=big?(S.hot||0)+1:0;if(big>=2){bump('double');tag+=`<div class="streak dbl">DOUBLE HIT!</div>`}
+ if(S.hot>=2){tag+=`<div class="streak">🔥 HOT STREAK ×${S.hot}</div>`;if(S.hot===3){bump('streak3');toast('🔥 Hot streak: 3 packs in a row with a big hit!')}if(S.hot===5){bump('streak5');toast('🔥🔥 On fire: 5 in a row!')}}
+ const best=real.reduce((a,x)=>!a||valOf(x)>valOf(a)?x:a,null);const wkk=weekKey();
+ if(best){if(!S.bestwk||S.bestwk.k!==wkk||valOf(best)>S.bestwk.v)S.bestwk={k:wkk,cid:best.c.id,v:valOf(best)};if(valOf(best)>=2500)feedPost(best.c,god?'God pack':CAT[best.c.k]?.n||'',valOf(best))}
+ if(wk){const w=wkState();const v=real.reduce((a,x)=>a+valOf(x),0);w.score+=v;w.opened=(w.opened||0)+1;if(best&&(!w.best||valOf(best)>w.best.v))w.best={cid:best.c.id,v:valOf(best)};tag+=`<div class="streak wk">WEEKLY CHALLENGE · +${fmt(v)} points</div>`}
+ return tag}
 function rollNext(){
- const sid=queue.shift(),set=SETBY[sid];
+ let sid=queue.shift(),wk=false;if(sid.startsWith('wk:')){wk=true;sid=sid.slice(3)}const set=SETBY[sid];
  const {cards,exp,god}=rollPack(set);$('#openc').onclick=null;
  const st=S.stats;st.packs++;st.bySet[sid]=(st.bySet[sid]||0)+1;for(const k in exp)st.expK[k]=(st.expK[k]||0)+exp[k];
  if(god)st.gotK.GOD=(st.gotK.GOD||0)+1;
@@ -805,7 +1030,7 @@ function rollNext(){
  const seen=new Set();
  cards.forEach(x=>{if(x.energy)return;x.isNew=!S.col[x.c.id]&&!seen.has(x.c.id);seen.add(x.c.id);addCard(x.c,x.rev);if(x.hitK)st.gotK[x.hitK]=(st.gotK[x.hitK]||0)+1;
   if(x.c.p>=1000){st.best.push({id:x.c.id,rev:!!x.rev,at:Date.now()});st.best.sort((a,b)=>(CARDS[b.id]?.p||0)-(CARDS[a.id]?.p||0));st.best=st.best.slice(0,12)}});
- save();renderCoins();return{set,cards,god}}
+ const tag=postPull(sid,cards,god,wk);save();renderCoins();return{set,cards,god,tag}}
 const allBtn=(extra,label)=>{const n=queue.length+extra;return n>1?`<button class="popbtn allb" id="openall">${label||'OPEN ALL'} ${n} PACKS AT ONCE</button>`:''};
 function openAll(){if(!cur)return;const groups=[];
  if(['pack','god','cards'].includes(cur.stage)&&cur.cards)groups.push({set:cur.set,cards:cur.cards,god:cur.god});
@@ -871,14 +1096,14 @@ function fly(el,ux,uy){if(cur.busy)return;cur.busy=true;SFX.flip();const D=Math.
 function advance(){if(!cur)return;if(cur.stage==='promo'){cur=null;return nextPack()}if(cur.stage==='god')return startCards(true);if(cur.stage==='pack')return tear();if(cur.stage==='cards'){const el=$('#ctop');if(el)fly(el,1,-.35)}}
 function showSummary(){cur.stage='sum';cur.i=cur.cards.length;setSpot(null);
  const list=[...cur.cards].reverse();const tot=list.reduce((a,x)=>a+valOf(x),0);const bulk=list.filter(x=>valOf(x)<100).reduce((a,x)=>a+valOf(x),0);
- const canBuy=queue.length||S.coins>=PRODUCTS.pack.price;const promos=!queue.length&&promoQ.length?promoQ.splice(0):[];
+ const canBuy=queue.length||S.coins>=priceOf('pack',cur.set);const promos=!queue.length&&promoQ.length?promoQ.splice(0):[];
  $('#openc').innerHTML=`<div class="posum">
   <div class="ret"><div class="reth"><span>EST. PACK RETURN (${money==='u'?'USD':'COINS'})</span><select id="cursel" aria-label="Currency"><option value="c"${money==='c'?' selected':''}>COINS</option><option value="u"${money==='u'?' selected':''}>USD</option></select></div>
    <div class="bulk">Bulk est: <b>${esc(money$(bulk))}</b></div><div class="tot"><small>~</small>${esc(money$(tot))}</div></div>
-  ${cur.god?`<div class="godtag">${esc(cur.god.label.toUpperCase())}</div>`:''}<h2 class="pct">PACK CONTENTS</h2>
+  ${cur.god?`<div class="godtag">${esc(cur.god.label.toUpperCase())}</div>`:''}${cur.tag||''}<h2 class="pct">PACK CONTENTS</h2>
   <button class="popbtn shr" id="share"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>SHARE PACK</span></button>
   <div class="acts"><button class="oap" id="another" ${canBuy?'':'disabled'}>OPEN ANOTHER PACK</button>${queue.length>1?`<button class="popbtn allb" id="openall">OPEN ALL ${queue.length} LEFT</button>`:''}<button class="cls" data-close="m-open">CLOSE</button></div>
-  <p class="pohint">${queue.length?`${queue.length} more pack${queue.length>1?'s':''} waiting from this product`:canBuy?`Buys another ${esc(cur.set.name)} pack for ${fmt(PRODUCTS.pack.price)} coins`:'Not enough coins for another pack'}</p>
+  <p class="pohint">${queue.length?`${queue.length} more pack${queue.length>1?'s':''} waiting from this product`:canBuy?`Buys another ${esc(cur.set.name)} pack for ${fmt(priceOf('pack',cur.set))} coins`:'Not enough coins for another pack'}</p>
   <div class="sgrid tilt">${list.map(x=>`<div class="sc">${cardHTML(x.c,{rev:x.rev,foil:x.foil,cosmos:x.cosmos,ball:x.ball,master:x.master,attr:x.energy?'':`data-cid="${x.c.id}"`})}${x.isNew?'<span class="newb">NEW!</span>':''}<span class="pp">${esc(money$(valOf(x)))}</span></div>`).join('')}</div>
   <p class="extra">Also in the pack: a TCG Live code card.</p>
   ${promos.length?`<h2 class="pct sm">PROMO CARDS</h2><div class="sgrid tilt">${promos.map(c=>`<div class="sc">${cardHTML(c,{foil:true,attr:`data-cid="${c.id}"`})}<span class="pp">${esc(money$(c.p))}</span></div>`).join('')}</div>`:''}
@@ -887,10 +1112,10 @@ function showSummary(){cur.stage='sum';cur.i=cur.cards.length;setSpot(null);
  $('#cursel').onchange=e=>{money=e.target.value;try{localStorage.setItem('pcs_money',money)}catch(_){}if(promos.length)promoQ.push(...promos);showSummary()};
  $('#share').onclick=async()=>{const best=[...cur.cards].sort((a,b)=>valOf(b)-valOf(a))[0];const txt=`${cur.set.name} pack: ${cur.cards.filter(x=>!x.energy).map(x=>x.c.nm).join(', ')}. Best pull: ${best.c.nm}. Est. return ~${money$(tot)} (PokéCoin Card Shop)`;
   try{await navigator.clipboard.writeText(txt);$('#share span').textContent='COPIED!'}catch(_){$('#share span').textContent='COPY FAILED'}};
- if($('#openall'))$('#openall').onclick=()=>{cur.stage='sum';openAll()};$('#another').onclick=()=>{if(!queue.length){if(S.coins<PRODUCTS.pack.price)return;S.coins-=PRODUCTS.pack.price;S.stats.spent+=PRODUCTS.pack.price;SFX.coin();save();renderCoins();queue.push(cur.set.id)}nextPack()};
+ if($('#openall'))$('#openall').onclick=()=>{cur.stage='sum';openAll()};$('#another').onclick=()=>{if(!queue.length){const pr=priceOf('pack',cur.set);if(S.coins<pr)return;S.coins-=pr;S.stats.spent+=pr;SFX.coin();save();renderCoins();queue.push(cur.set.id)}nextPack()};
  $('#openc').onclick=e=>{const c=e.target.closest('.sgrid [data-cid]');if(c)showCard(c.dataset.cid)}}
 function closeModal(id){$('#'+id).classList.remove('on');if(id==='m-open'){document.body.style.overflow='';cur=null;
-  if(queue.length){queue.forEach(s=>S.inv.push({id:Date.now()+Math.random().toString(36).slice(2,7),pid:'pack',s}));queue=[];save();toast('Unopened packs were saved to Sealed')}
+  if(queue.length){queue.forEach(s=>{if(s.startsWith('wk:')){wkState().left++;return}S.inv.push({id:Date.now()+Math.random().toString(36).slice(2,7),pid:'pack',s,at:Date.now()})});queue=[];save();toast('Unopened packs were saved to Sealed')}
   promoQ=[];renderCoins();renderView()}}
 document.addEventListener('click',e=>{const c=e.target.closest('[data-close]');if(c)closeModal(c.dataset.close)});
 $$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m&&m.id!=='m-open'&&m.id!=='m-login')closeModal(m.id)}));
@@ -898,7 +1123,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of['m-
  if(e.key===' '&&$('#m-open').classList.contains('on')&&cur&&!$('#m-card').classList.contains('on')&&!['BUTTON','SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();advance()}});
 
 /* ================= website auto-update ================= */
-const BUILD='ea19ef75b5';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
+const BUILD='7e61aac96b';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
 function busyNow(){return $('#m-open').classList.contains('on')||$('#m-trade').classList.contains('on')||$('#m-login')?.classList.contains('on')}
 function applyUpdate(){try{saveNow()}catch(_){}location.replace(location.pathname+'?v='+newBuild)}
 async function checkUpdate(){if(!WEB||BUILD.startsWith('__'))return;try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
@@ -925,8 +1150,8 @@ function renderTrade(){if(S.npc?.v!==2||Date.now()>S.npc.until||!S.npc.list?.len
   <div class="vgrid tilt">${[...v.stock].sort((a,b)=>(CARDS[a]&&CARDS[b])?rRank(CARDS[a])-rRank(CARDS[b])||CARDS[a].p-CARDS[b].p:0).map(id=>{const c=CARDS[id];if(!c)return'';const sold=v.sold.includes(id);return`<div class="vcard${sold?' sold':''}">${cardHTML(c,{attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${esc(SETBY[c.s]?.code||'')}</span></div><div class="ccap"><span><span class="coin s"></span> ${fmt(c.p)}</span><span>${esc(CAT[c.k].n)}</span></div>${sold?'<span class="chip ok">✓ Yours now</span>':`<button class="ybtn vask" data-act="ask" data-v="${vi}" data-c="${id}">Ask for it</button>`}</div>`}).join('')}</div></div>`).join('')}</div>`}
 let TR=null;
 function openTrade(vi,cid){TR={vi,cid,g:{},cards:{},coins:0,q:''};drawTrade();$('#m-trade').classList.add('on')}
-const invVal=it=>PRODUCTS[it.pid]?.price||0;
-function offerVal(){let v=TR.coins;for(const [g,n] of Object.entries(TR.g)){const [s,pid]=g.split('|');v+=n*(PRODUCTS[pid]?.price||0)}for(const [k,n] of Object.entries(TR.cards))v+=n*(CARDS[k]?.p||0);return v}
+const invVal=it=>PRODUCTS[it.pid]&&SETBY[it.s]?priceOf(it.pid,SETBY[it.s]):0;
+function offerVal(){let v=TR.coins;for(const [g,n] of Object.entries(TR.g)){const [s,pid]=g.split('|');v+=n*(PRODUCTS[pid]&&SETBY[s]?priceOf(pid,SETBY[s]):0)}for(const [k,n] of Object.entries(TR.cards))v+=n*(CARDS[k]?.p||0);return v}
 function sealedThumb(it){const set=SETBY[it.s];const key=it.pid==='box'?'box':it.pid;return (set.sealed||[]).includes(key)?EMB(`s:${set.id}:${key}`)||packImg(set):packImg(set)}
 function invGroups(){const m={};for(const it of S.inv){const k=it.s+'|'+it.pid;(m[k]=m[k]||{k,it,n:0}).n++}return Object.values(m).sort((a,b)=>invVal(b.it)-invVal(a.it))}
 function drawTrade(){const mt=$('#m-trade').scrollTop;const v=S.npc.list[TR.vi],c=CARDS[TR.cid],need=c.p,mood=MOODS[v.mood];const off=offerVal(),r=off/need;
@@ -960,14 +1185,14 @@ function renderEarn(){
  $('#main').innerHTML=`<h2 class="sec">Earn PokéCoins</h2><div class="kpis" id="earnk"></div><div class="games">${renderMissions()}
   <div class="panel"><h3>Daily stipend</h3><p class="note">Claim once every 20 hours. Consecutive days add +150 (up to +1,500).</p><button class="ybtn" id="daily" ${left>0?'disabled':''}>${left>0?'Claimed':`Claim ${fmt(1000+bonus)} coins`}</button> <span class="note">${left>0?`Next in ${Math.floor(left/36e5)}h ${Math.ceil(left%36e5/6e4)}m · streak ${S.daily.streak}`:`Streak: ${S.daily.streak}`}</span></div>
   <div class="panel"><h3>Collection income</h3><p class="note">Your binder earns 0.1% of its market value every minute (max 2,000/min), even while you're away for up to 8 hours.</p><p style="font:400 26px 'Lilita One';margin:6px 0 0">+${fmt(perMin())} / min</p></div>
-  <div class="panel" id="battle"></div><div class="panel" id="shift"></div><div class="panel" id="mem"></div><div class="panel" id="blur"></div><div class="panel" id="guess"></div></div>
+  <div class="panel wide" id="route"></div><div class="panel" id="expd"></div><div class="panel" id="booth"></div><div class="panel" id="dig"></div><div class="panel" id="battle"></div><div class="panel" id="shift"></div><div class="panel" id="mem"></div><div class="panel" id="blur"></div><div class="panel" id="guess"></div></div>
   <h2 class="sec">Achievements <small>One-time rewards · ${ACH.filter(d=>S.ach?.got?.[d.id]).length}/${ACH.length} unlocked</small></h2><div class="achg">${ACH.map(d=>{const got=S.ach?.got?.[d.id],ok=!got&&d.ok();return`<div class="ach${got?' got':ok?' ready':''}"><b>${got?'✓ ':''}${esc(d.t)}</b><div class="note">${esc(d.d)} · +${fmt(d.r)}</div>${ok?`<button class="ybtn" style="margin-top:8px;height:36px" data-act="aclaim" data-a="${d.id}">Claim</button>`:''}</div>`}).join('')}</div>`;
- renderEarnK();$('#daily').onclick=claimDaily;B.active?drawBattle():renderBattleIdle();SH.active?shiftRound():renderShiftIdle();MM.active?drawMem():renderMemIdle();BL.active?blurRound():renderBlurIdle();GS.active?guessRound():renderGuessIdle()}
+ renderEarnK();$('#daily').onclick=claimDaily;B.active?drawBattle():renderBattleIdle();SH.active?shiftRound():renderShiftIdle();MM.active?drawMem():renderMemIdle();BL.active?blurRound():renderBlurIdle();GS.active?guessRound():renderGuessIdle();RUN.active||renderRouteIdle();renderExpedition();DIG.active||renderDigIdle();renderBooth()}
 function renderEarnK(){const k=$('#earnk');if(!k)return;k.innerHTML=`<div class="kpi"><span>PokéCoins</span><b>${fmt(S.coins)}</b></div><div class="kpi"><span>Collection value</span><b>${fmt(colValue())}</b></div><div class="kpi"><span>Passive income</span><b>+${fmt(perMin())}/min</b></div><div class="kpi"><span>League record</span><b>${S.games.wins}–${S.games.battles-S.games.wins}</b></div>`}
 function claimDaily(){if(S.daily.last+20*36e5>Date.now())return;const ok=Date.now()-S.daily.last<48*36e5;S.daily.streak=ok?S.daily.streak+1:1;const amt=1000+Math.min(1500,(S.daily.streak-1)*150);S.daily.last=Date.now();addCoins(amt);SFX.coin();toast(`+${fmt(amt)} daily stipend`);renderEarn()}
 const OPP=['Mega Lucario ex','Mega Gardevoir ex','Mega Charizard X ex','Mega Gengar ex','Mega Dragonite ex','Mega Rayquaza ex','Mega Greninja ex'];
 function myFighter(){const ids=Object.keys(S.col).filter(k=>CARDS[k]&&!['T','E'].includes(CARDS[k].ty)).sort((a,b)=>CARDS[b].p-CARDS[a].p);const c=ids[0]?CARDS[ids[0]]:BYSET.me1[0];return{c,bonus:ids[0]?Math.min(40,Math.floor(Math.log10(c.p+1)*8)):0}}
-function renderBattleIdle(){const f=myFighter();$('#battle').innerHTML=`<h3>Local League Battle</h3><p class="note">A quick prize race at league night. Your most valuable Pokémon leads (<b>${esc(f.c.nm)}</b>, +${f.bonus} damage). Win 350–600 coins; a loss still pays 75.</p><button class="ybtn" id="bstart">Find an opponent</button>`;$('#bstart').onclick=startBattle}
+function renderBattleIdle(){const f=myFighter();$('#battle').innerHTML=`<h3>Local League Battle</h3><p class="note">A quick prize race at league night. Your most valuable Pokémon leads (<b>${esc(f.c.nm)}</b>, +${f.bonus} damage). Win 350–600 coins; a loss still pays 75. For deck battles, use the Battle tab.</p><button class="ybtn" id="bstart">Find an opponent</button>`;$('#bstart').onclick=startBattle}
 function startBattle(){const f=myFighter();const on=rnd(OPP);const oc=SETS.flatMap(s=>s.pools?.DR||[]).find(c=>c.nm===on)||rnd(SETBY.me1.pools.DR);Object.assign(B,{active:true,me:{c:f.c,hp:180,max:180,bonus:f.bonus,charge:0},op:{nm:on+' deck',c:oc,hp:180,max:180,charge:0},log:[`You face a ${on} deck.`]});drawBattle()}
 function drawBattle(){const m=B.me,o=B.op;$('#battle').innerHTML=`<h3>League Battle</h3><div class="battle"><div class="fighter">${cardHTML(m.c)}<div style="flex:1"><b>You · ${esc(m.c.nm)}</b><div class="hp"><i style="width:${m.hp/m.max*100}%"></i></div><span class="note">${m.hp} HP${m.charge?` · +${m.charge}`:''}</span></div></div><div class="fighter">${cardHTML(o.c)}<div style="flex:1"><b>${esc(o.nm)}</b><div class="hp"><i style="width:${o.hp/o.max*100}%;background:var(--red)"></i></div><span class="note">${o.hp} HP${o.charge?` · +${o.charge}`:''}</span></div></div></div>
  <div class="log" id="blog">${B.log.map(esc).join('<br>')}</div><div class="moves">${B.active?`<button class="ghost" data-m="jab">Quick Attack (40)</button><button class="ghost" data-m="flip">Coin-flip Blast (100 or 0)</button><button class="ghost" data-m="charge">Attach &amp; Heal</button>`:`<button class="ybtn" id="bagain">Battle again</button>`}</div>`;
@@ -975,14 +1200,14 @@ function drawBattle(){const m=B.me,o=B.op;$('#battle').innerHTML=`<h3>League Bat
 function hitWith(att,def,mv,me){let d=0;if(mv==='jab')d=40;else if(mv==='flip')d=Math.random()<.5?100:0;else{att.charge+=40;att.hp=Math.min(att.max,att.hp+30);B.log.push(me?'You attach an Energy and heal 30.':'Opponent attaches an Energy and heals 30.');return}
  if(d>0){d+=att.charge+(att.bonus||0);att.charge=0}def.hp=Math.max(0,def.hp-d);B.log.push(d?`${me?'You hit':'Opponent hits'} for ${d}!`:`${me?'You flip':'Opponent flips'} tails, no damage.`);if(d)tone(180,0,.15,'square',.08)}
 function turn(mv){if(!B.active)return;hitWith(B.me,B.op,mv,1);if(B.op.hp<=0)return endBattle(true);const r=Math.random();hitWith(B.op,B.me,B.op.hp<70&&r<.3?'charge':r<.5?'jab':r<.85?'flip':'charge',0);if(B.me.hp<=0)return endBattle(false);drawBattle()}
-function endBattle(win){B.active=false;S.games.battles++;if(win){S.games.wins++;bump('win');const amt=350+Math.floor(Math.random()*6)*50;addCoins(amt);SFX.hit();B.log.push(`You win! +${amt} coins.`)}else{addCoins(75);SFX.bad();B.log.push('You lost this one. +75 coins for showing up.')}save();drawBattle();renderEarnK()}
+function endBattle(win){B.active=false;S.games.battles++;if(win){S.games.wins++;bump('win');const amt=gEarn('league',350+Math.floor(Math.random()*6)*50);SFX.hit();B.log.push(`You win! +${amt} coins.`)}else{gEarn('league',75);SFX.bad();B.log.push('You lost this one. +75 coins for showing up.')}save();drawBattle();renderEarnK()}
 function renderShiftIdle(){$('#shift').innerHTML=`<h3>Card Shop Shift: Price Check</h3><p class="note">Work the counter. A customer shows two real cards: pick the one worth more. 8 rounds, 60 coins per correct call, +250 for a perfect shift.</p><button class="ybtn" id="sstart">Start shift</button>`;$('#sstart').onclick=startShift}
 function startShift(){const pool=Object.values(CARDS).filter(c=>c.p>=150&&!c.s.startsWith('promo'));Object.assign(SH,{active:true,pool,round:0,score:0});shiftRound()}
 function shiftRound(){if(SH.round>=8)return endShift();let a,b,g=0;do{a=rnd(SH.pool);b=rnd(SH.pool);g++}while((a.id===b.id||Math.abs(a.p-b.p)<a.p*.1)&&g<60);SH.pair=[a,b];
  $('#shift').innerHTML=`<h3>Price Check · round ${SH.round+1}/8 · ${SH.score} correct</h3><div class="pc">${[a,b].map((c,i)=>`<button data-p="${i}">${cardHTML(c)}<b style="font-size:13px">${esc(c.nm)}</b><div class="note">${esc(SETBY[c.s]?.name||'')} ${esc(c.num)}</div></button>`).join('')}</div>`;
- $$('#shift [data-p]').forEach(bt=>bt.onclick=()=>{const i=+bt.dataset.p,[x,y]=SH.pair;const ok=i===0?x.p>=y.p:y.p>=x.p;if(ok){SH.score++;addCoins(60);SFX.coin()}else SFX.bad();
+ $$('#shift [data-p]').forEach(bt=>bt.onclick=()=>{const i=+bt.dataset.p,[x,y]=SH.pair;const ok=i===0?x.p>=y.p:y.p>=x.p;if(ok){SH.score++;gEarn('shift',60);SFX.coin()}else SFX.bad();
   $$('#shift [data-p]').forEach((q,j)=>{q.disabled=true;q.classList.add(SH.pair[j].p>=SH.pair[1-j].p?'ok':'bad');q.insertAdjacentHTML('beforeend',`<div style="font-weight:800;margin-top:4px">${fmt(SH.pair[j].p)} coins</div>`)});SH.round++;setTimeout(()=>{if(view==='earn')shiftRound()},1300)})}
-function endShift(){SH.active=false;S.games.shifts++;bump('shift');let msg=`Shift over: ${SH.score}/8 correct, earned ${SH.score*60} coins.`;if(SH.score===8){addCoins(250);msg+=' Perfect shift bonus +250!';SFX.hit()}save();
+function endShift(){SH.active=false;S.games.shifts++;bump('shift');let msg=`Shift over: ${SH.score}/8 correct, earned ${SH.score*60} coins.`;if(SH.score===8){gEarn('shift',250);msg+=' Perfect shift bonus +250!';SFX.hit()}save();
  $('#shift').innerHTML=`<h3>Card Shop Shift</h3><p>${esc(msg)}</p><button class="ybtn" id="sstart">Work another shift</button>`;$('#sstart').onclick=startShift;renderEarnK()}
 
 /* ================= STATS ================= */
@@ -996,12 +1221,12 @@ function renderStats(){const st=S.stats;
  </tbody></table></div></div>
  <h2 class="sec">Best pulls</h2><div class="cgrid tilt">${best.length?best.map(b=>{const c=CARDS[b.id];return`<div>${cardHTML(c,{rev:b.rev,attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${fmt(c.p)}</span></div></div>`}).join(''):'<p class="note">Your 1,000+ coin pulls show up here.</p>'}</div>
  <h2 class="sec">Packs by set</h2><div class="panel">${SETS.filter(s=>st.bySet[s.id]).map(s=>`<div style="display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 50px;gap:10px;align-items:center;margin:6px 0"><span>${esc(s.name)}</span><div class="bar"><i style="width:${st.bySet[s.id]/Math.max(...Object.values(st.bySet))*100}%"></i></div><b>${st.bySet[s.id]}</b></div>`).join('')||'<p class="note">No packs opened yet.</p>'}</div>
- <p style="margin-top:24px"><button class="ghost" id="reset" style="color:#ff9aa5">Reset all progress</button></p>`;
+ ${histPanel()}<p style="margin-top:24px"><button class="ghost" id="reset" style="color:#ff9aa5">Reset all progress</button></p>`;
  $('#reset').onclick=()=>{$('#confc').innerHTML=`<h3 class="disp" style="font-size:24px">Reset everything?</h3><p class="note">This wipes your coins, binder, sealed products and stats.</p><div style="display:flex;gap:8px"><button class="ybtn" id="ry" style="background:#ff5d6c;box-shadow:0 4px 0 #a2283a;color:#fff">Reset</button><button class="ghost" data-close="m-confirm">Cancel</button></div>`;$('#m-confirm').classList.add('on');
   $('#ry').onclick=()=>{S=fresh();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}closeModal('m-confirm');renderCoins();go('sets');toast('Progress reset')}}}
 
 /* ================= missions & achievements ================= */
-const MISS=[{id:'p5',t:'Open 5 packs',ev:'pack',n:5,r:600},{id:'p15',t:'Open 15 packs',ev:'pack',n:15,r:1500},{id:'bw',t:'Win 2 League Battles',ev:'win',n:2,r:500},{id:'tr',t:'Complete a vendor trade',ev:'trade',n:1,r:500},{id:'sg',t:'Buy a single',ev:'single',n:1,r:300},{id:'mm',t:'Finish a Memory Match',ev:'memory',n:1,r:300},{id:'bl',t:'Play Who’s That Card?',ev:'blur',n:1,r:300},{id:'gs',t:'Play Guess the Set',ev:'guess',n:1,r:300},{id:'sh',t:'Work a shop shift',ev:'shift',n:1,r:300},{id:'sl',t:'Sell 3 cards',ev:'sell',n:3,r:250},{id:'hit',t:'Pull an Illustration Rare or better',ev:'ir',n:1,r:700}];
+const MISS=[{id:'rr',t:'Finish a Route Run',ev:'route',n:1,r:300},{id:'dg',t:'Play Bulk Bin Dig',ev:'dig',n:1,r:250},{id:'bo',t:'Sell 2 cards at the Card Show Booth',ev:'booth',n:2,r:400},{id:'gr',t:'Send a card to grading',ev:'grade',n:1,r:400},{id:'bt',t:'Win a Card Battle',ev:'bwin',n:1,r:600},{id:'ex',t:'Finish an expedition',ev:'exped',n:1,r:300},{id:'p5',t:'Open 5 packs',ev:'pack',n:5,r:600},{id:'p15',t:'Open 15 packs',ev:'pack',n:15,r:1500},{id:'bw',t:'Win 2 League Battles',ev:'win',n:2,r:500},{id:'tr',t:'Complete a vendor trade',ev:'trade',n:1,r:500},{id:'sg',t:'Buy a single',ev:'single',n:1,r:300},{id:'mm',t:'Finish a Memory Match',ev:'memory',n:1,r:300},{id:'bl',t:'Play Who’s That Card?',ev:'blur',n:1,r:300},{id:'gs',t:'Play Guess the Set',ev:'guess',n:1,r:300},{id:'sh',t:'Work a shop shift',ev:'shift',n:1,r:300},{id:'sl',t:'Sell 3 cards',ev:'sell',n:3,r:250},{id:'hit',t:'Pull an Illustration Rare or better',ev:'ir',n:1,r:700}];
 const dayKey=()=>{const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`};
 function missions(){const d=dayKey();if(!S.miss||S.miss.day!==d){const ids=[...MISS].sort((x,y)=>hash(d+(ME?.id||'')+x.id)-hash(d+(ME?.id||'')+y.id)).slice(0,4).map(m=>m.id);S.miss={day:d,ids,prog:{},done:{}}}return S.miss}
 function bump(ev,n=1){const m=missions();for(const id of m.ids){const d=MISS.find(x=>x.id===id);if(d&&d.ev===ev)m.prog[id]=(m.prog[id]||0)+n}S.ach=S.ach||{c:{},got:{}};S.ach.c[ev]=(S.ach.c[ev]||0)+n;save()}
@@ -1013,7 +1238,12 @@ const ACH=[{id:'a1',t:'First Rip',d:'Open your first pack',ok:()=>S.stats.packs>
  {id:'a6',t:'Halfway There',d:'Complete 50% of any set',ok:()=>SETS.some(s=>ownedIn(s.id)/s.total>=.5),r:3000},{id:'a7',t:'Master Set',d:'Complete 100% of any set',ok:()=>SETS.some(s=>ownedIn(s.id)>=s.total),r:25000},
  {id:'a8',t:'Special Delivery',d:'Pull a Special Illustration Rare',ok:()=>(S.stats.gotK.SIR||0)>0,r:1000},{id:'a9',t:'Mega Hyper!',d:'Pull a Mega Hyper Rare',ok:()=>(S.stats.gotK.MHR||0)>0,r:5000},{id:'a10',t:'Divine Luck',d:'Open a God Pack',ok:()=>(S.stats.gotK.GOD||0)>0,r:5000},
  {id:'a11',t:'Wheeler-Dealer',d:'Complete 5 vendor trades',ok:()=>(S.ach?.c?.trade||0)>=5,r:2000},{id:'a12',t:'League Regular',d:'Win 10 League Battles',ok:()=>S.games.wins>=10,r:2000},{id:'a13',t:'Memory Master',d:'Finish 10 Memory Matches',ok:()=>(S.ach?.c?.memory||0)>=10,r:1500},
- {id:'a14',t:'Promo Hunter',d:'Own 10 different promo cards',ok:()=>ownedIn('promo-mep')>=10,r:1500},{id:'a15',t:'Regular Customer',d:'Buy 10 singles',ok:()=>(S.ach?.c?.single||0)>=10,r:1000}];
+ {id:'a14',t:'Promo Hunter',d:'Own 10 different promo cards',ok:()=>ownedIn('promo-mep')>=10,r:1500},{id:'a15',t:'Regular Customer',d:'Buy 10 singles',ok:()=>(S.ach?.c?.single||0)>=10,r:1000},
+ {id:'a16',t:'Hot Streak',d:'Illustration Rare or better in 3 packs in a row',ok:()=>(S.ach?.c?.streak3||0)>0,r:2000},{id:'a17',t:'On Fire',d:'Illustration Rare or better in 5 packs in a row',ok:()=>(S.ach?.c?.streak5||0)>0,r:6000},
+ {id:'a18',t:'Double Trouble',d:'Two Illustration Rares or better in one pack',ok:()=>(S.ach?.c?.double||0)>0,r:1500},{id:'a19',t:'Gem Mint',d:'Get a PCG 10',ok:()=>(S.ach?.c?.gem10||0)>0,r:3000},
+ {id:'a20',t:'Regular at the Grader',d:'Send 10 cards to grading',ok:()=>(S.ach?.c?.grade||0)>=10,r:2000},{id:'a21',t:'Rising Star',d:'Beat Ace Trainer Dev in Card Battles',ok:()=>!!S.beat?.t3,r:2500},
+ {id:'a22',t:'League Champion',d:'Beat Champion Orion in Card Battles',ok:()=>!!S.beat?.t5,r:10000},{id:'a23',t:'Show-off',d:'Fill your showcase with 9 cards',ok:()=>(S.show||[]).length>=9,r:1000},
+ {id:'a24',t:'Silver Tongue',d:'Sell 20 cards at the Card Show Booth',ok:()=>(S.ach?.c?.booth||0)>=20,r:2500},{id:'a25',t:'Explorer',d:'Finish 10 expeditions',ok:()=>(S.ach?.c?.exped||0)>=10,r:2500}];
 
 /* ================= more games ================= */
 const MM={active:false},BL={active:false},GS={active:false};
@@ -1027,39 +1257,39 @@ function flipMem(i){const x=MM.deck[i];if(MM.lock||x.up||x.done)return;x.up=true
  if(MM.open.length<2)return;MM.moves++;$('#mmv').textContent=MM.moves;const [ia,ib]=MM.open;const A=MM.deck[ia],Bc=MM.deck[ib];MM.open=[];
  if(A.c.id===Bc.c.id){A.done=Bc.done=true;setTimeout(()=>{el(ia)?.classList.add('done');el(ib)?.classList.add('done')},450);SFX.coin();if(MM.deck.every(d=>d.done))setTimeout(endMem,700);return}
  MM.lock=true;setTimeout(()=>{A.up=Bc.up=false;el(ia)?.querySelector('.cflip').classList.remove('flipped');el(ib)?.querySelector('.cflip').classList.remove('flipped');MM.lock=false},900)}
-function endMem(){MM.active=false;const r=Math.max(100,600-Math.max(0,MM.moves-6)*40);addCoins(r);bump('memory');SFX.hit();
+function endMem(){MM.active=false;const r=gEarn('memory',Math.max(100,600-Math.max(0,MM.moves-6)*40));bump('memory');SFX.hit();
  if(view!=='earn')return;$('#mem').innerHTML=`<h3>Memory Match</h3><p>All pairs found in ${MM.moves} moves: <b>+${fmt(r)} coins!</b></p><button class="ybtn" id="mstart">Play again</button>`;$('#mstart').onclick=startMem;renderEarnK()}
 function renderBlurIdle(){$('#blur').innerHTML=`<h3>Who’s That Card?</h3><p class="note">A real card starts blurry and slowly sharpens. Name the Pokémon from 4 choices. Answer fast for up to 150 coins a round (5 rounds, +200 for a perfect game).</p><button class="ybtn" id="bls">Start</button>`;$('#bls').onclick=()=>{Object.assign(BL,{active:true,round:0,score:0});blurRound()}}
 function blurRound(){clearInterval(BL.timer);if(BL.round>=5)return endBlur();const pool=SETS.flatMap(s=>BYSET[s.id]).filter(c=>!['T','E'].includes(c.ty)&&c.k!=='E');const ans=rnd(pool);const names=new Set([ans.nm]);while(names.size<4)names.add(rnd(pool).nm);const opts=[...names].sort(()=>Math.random()-.5);BL.t0=Date.now();
  $('#blur').innerHTML=`<h3>Who’s That Card? · ${BL.round+1}/5 · ${BL.score} right</h3><div class="blurw"><div class="blurc" id="blc" style="filter:blur(22px)">${cardHTML(ans)}</div><div class="bopts">${opts.map(n=>`<button class="ghost" data-b="${esc(n)}">${esc(n)}</button>`).join('')}</div></div>`;
  const el=$('#blc');let b=22;BL.timer=setInterval(()=>{b=Math.max(0,b-1);el.style.filter=`blur(${b}px)`;if(b<=0)clearInterval(BL.timer)},450);
- $$('#blur [data-b]').forEach(btn=>btn.onclick=()=>{clearInterval(BL.timer);const ok=btn.dataset.b===ans.nm;const r=ok?Math.max(30,Math.round(150-(Date.now()-BL.t0)/1000*12)):0;if(ok){BL.score++;addCoins(r);SFX.coin()}else SFX.bad();el.style.filter='none';
+ $$('#blur [data-b]').forEach(btn=>btn.onclick=()=>{clearInterval(BL.timer);const ok=btn.dataset.b===ans.nm;const r=ok?Math.max(30,Math.round(150-(Date.now()-BL.t0)/1000*12)):0;if(ok){BL.score++;gEarn('blur',r);SFX.coin()}else SFX.bad();el.style.filter='none';
   $$('#blur [data-b]').forEach(q=>{q.disabled=true;if(q.dataset.b===ans.nm)q.classList.add('right');else if(q===btn)q.classList.add('wrong')});if(ok)btn.textContent+=` +${r}`;BL.round++;setTimeout(()=>{if(view==='earn'&&BL.active)blurRound()},1400)})}
-function endBlur(){BL.active=false;bump('blur');let msg=`${BL.score}/5 right.`;if(BL.score===5){addCoins(200);msg+=' Perfect! +200 bonus.';SFX.hit()}$('#blur').innerHTML=`<h3>Who’s That Card?</h3><p>${esc(msg)}</p><button class="ybtn" id="bls">Play again</button>`;$('#bls').onclick=()=>{Object.assign(BL,{active:true,round:0,score:0});blurRound()};renderEarnK()}
+function endBlur(){BL.active=false;bump('blur');let msg=`${BL.score}/5 right.`;if(BL.score===5){gEarn('blur',200);msg+=' Perfect! +200 bonus.';SFX.hit()}$('#blur').innerHTML=`<h3>Who’s That Card?</h3><p>${esc(msg)}</p><button class="ybtn" id="bls">Play again</button>`;$('#bls').onclick=()=>{Object.assign(BL,{active:true,round:0,score:0});blurRound()};renderEarnK()}
 function renderGuessIdle(){$('#guess').innerHTML=`<h3>Guess the Set</h3><p class="note">Which expansion is this card from? 6 rounds, 70 coins per right answer, +200 for a perfect game.</p><button class="ybtn" id="gstart">Start</button>`;$('#gstart').onclick=()=>{Object.assign(GS,{active:true,round:0,score:0});guessRound()}}
 function guessRound(){if(GS.round>=6)return endGuess();const set=rnd(SETS);const c=rnd(BYSET[set.id].filter(c=>c.k!=='E'));const opts=[set,...SETS.filter(s=>s!==set).sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5);
  $('#guess').innerHTML=`<h3>Guess the Set · ${GS.round+1}/6 · ${GS.score} right</h3><div class="blurw"><div>${cardHTML(c)}</div><div class="bopts">${opts.map(s=>`<button class="ghost" data-g="${s.id}">${esc(s.name)}</button>`).join('')}</div></div>`;
- $$('#guess [data-g]').forEach(b=>b.onclick=()=>{const ok=b.dataset.g===set.id;if(ok){GS.score++;addCoins(70);SFX.coin()}else SFX.bad();$$('#guess [data-g]').forEach(q=>{q.disabled=true;if(q.dataset.g===set.id)q.classList.add('right');else if(q===b)q.classList.add('wrong')});GS.round++;setTimeout(()=>{if(view==='earn'&&GS.active)guessRound()},1200)})}
-function endGuess(){GS.active=false;bump('guess');let msg=`${GS.score}/6 right: +${GS.score*70} coins.`;if(GS.score===6){addCoins(200);msg+=' Perfect! +200 bonus.';SFX.hit()}$('#guess').innerHTML=`<h3>Guess the Set</h3><p>${esc(msg)}</p><button class="ybtn" id="gstart">Play again</button>`;$('#gstart').onclick=()=>{Object.assign(GS,{active:true,round:0,score:0});guessRound()};renderEarnK()}
+ $$('#guess [data-g]').forEach(b=>b.onclick=()=>{const ok=b.dataset.g===set.id;if(ok){GS.score++;gEarn('guess',70);SFX.coin()}else SFX.bad();$$('#guess [data-g]').forEach(q=>{q.disabled=true;if(q.dataset.g===set.id)q.classList.add('right');else if(q===b)q.classList.add('wrong')});GS.round++;setTimeout(()=>{if(view==='earn'&&GS.active)guessRound()},1200)})}
+function endGuess(){GS.active=false;bump('guess');let msg=`${GS.score}/6 right: +${GS.score*70} coins.`;if(GS.score===6){gEarn('guess',200);msg+=' Perfect! +200 bonus.';SFX.hit()}$('#guess').innerHTML=`<h3>Guess the Set</h3><p>${esc(msg)}</p><button class="ybtn" id="gstart">Play again</button>`;$('#gstart').onclick=()=>{Object.assign(GS,{active:true,round:0,score:0});guessRound()};renderEarnK()}
 
 /* ================= singles ================= */
 // Any card can be bought, but stock is limited: each card is in stock with a chance based on rarity, and the counter restocks every 20 minutes.
 const STOCKP={C:.97,U:.95,R:.9,E:.9,H:.5,DR:.7,ACE:.6,UR:.45,IR:.5,PIKA:.8,CC:.35,MAR:.3,SIR:.2,HR:.1,MHR:.06,FUT:.1,RGB:.04,SEC:.1,P:.5};
 const RESTOCK=20*60e3;
-function stockState(){if(!S.stock||Date.now()>S.stock.until){S.stock={until:Date.now()+RESTOCK,seed:Math.random().toString(36).slice(2),sold:{}};save()}return S.stock}
+function stockState(){if(!S.stock||Date.now()>S.stock.until){S.stock={until:Date.now()+RESTOCK,seed:Math.random().toString(36).slice(2),sold:{}};save();wishCheck()}return S.stock}
 function inStock(c){if(!c||c.energy)return false;const st=stockState();if(st.sold[c.id])return false;let p=STOCKP[c.k]??.4;if(SETBY[c.s]?.type==='vintage'&&c.k==='H')p=.3;if(c.p>=20000)p*=.5;return hash(st.seed+c.id)<p}
 const buyPrice=c=>Math.max(10,Math.ceil(c.p*1.15/5)*5);
 function buySingle(cid){const c=CARDS[cid];if(!inStock(c))return toast('Sold out until the next restock');const pr=buyPrice(c);if(S.coins<pr){SFX.bad();return toast('Not enough PokéCoins')}
  S.coins-=pr;S.stats.spent+=pr;addCard(c);S.stock.sold[cid]=1;bump('single');SFX.coin();save();renderCoins();toast(`Bought ${c.nm} for ${fmt(pr)} coins`)}
-let sgSet='me6',sgQ='',sgOnly=true,sgHits=false,sgMax=250;
+let sgSet='me6',sgQ='',sgOnly=true,sgHits=false,sgMax=250,sgWish=false;
 function renderSingles(){const st=stockState();const left=Math.max(0,st.until-Date.now());const all=BYSET[sgSet]||[];const instock=all.filter(inStock).length;
- const list=all.filter(c=>(!sgOnly||inStock(c))&&(!sgHits||!['C','U','R','E','H','PIKA'].includes(c.k))&&(!sgQ||c.nm.toLowerCase().includes(sgQ.toLowerCase())));
+ const list=(sgWish?Object.keys(S.wish||{}).map(id=>CARDS[id]).filter(Boolean):all).filter(c=>(!sgOnly||inStock(c))&&(!sgHits||!['C','U','R','E','H','PIKA'].includes(c.k))&&(!sgQ||c.nm.toLowerCase().includes(sgQ.toLowerCase())));
  $('#main').innerHTML=`<h2 class="sec">Singles counter <small>Buy any card at market price + 15%. Rarer cards are in stock less often · restock in ${Math.ceil(left/6e4)} min</small></h2>
  <div class="toolbar"><div class="seg">${[...SETS,SETBY['promo-mep']].map(s=>`<button data-act="sgset" data-s="${s.id}" class="${sgSet===s.id?'on':''}">${esc(s.pools?s.name:'Promos')}</button>`).join('')}</div></div>
- <div class="toolbar"><input id="sgq" placeholder="Search cards" value="${esc(sgQ)}" aria-label="Search cards"><label class="chk"><input type="checkbox" id="sgonly" ${sgOnly?'checked':''}> In stock only</label><label class="chk"><input type="checkbox" id="sghits" ${sgHits?'checked':''}> Hits only</label><span class="note">${instock}/${all.length} in stock</span></div>
- <div class="cgrid tilt">${list.slice(0,sgMax).map(c=>{const ok=inStock(c);const e=S.col[c.id];return`<div class="sgc${ok?'':' out'}">${cardHTML(c,{attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${e?`own ${e.n}`:esc(c.num)}</span></div><div class="ccap"><span>${esc(CAT[c.k]?.n||'')}</span></div>${ok?`<button class="gbtn sgb" data-act="buy1" data-c="${c.id}" ${S.coins<buyPrice(c)?'disabled':''}><span class="coin s"></span> ${fmt(buyPrice(c))}</button>`:`<button class="ghost sgb" disabled>Sold out</button>`}</div>`}).join('')||'<p class="note">Nothing matches right now. Check back after the restock.</p>'}</div>${list.length>sgMax?`<p style="text-align:center"><button class="ghost" data-act="sgmore">Show more</button></p>`:''}`;
+ <div class="toolbar"><input id="sgq" placeholder="Search cards" value="${esc(sgQ)}" aria-label="Search cards"><label class="chk"><input type="checkbox" id="sgonly" ${sgOnly?'checked':''}> In stock only</label><label class="chk"><input type="checkbox" id="sghits" ${sgHits?'checked':''}> Hits only</label><label class="chk"><input type="checkbox" id="sgwish" ${sgWish?'checked':''}> My wishlist (all sets)</label><span class="note">${instock}/${all.length} in stock</span></div>
+ <div class="cgrid tilt">${list.slice(0,sgMax).map(c=>{const ok=inStock(c);const e=S.col[c.id];return`<div class="sgc${ok?'':' out'}">${cardHTML(c,{attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${S.wish?.[c.id]?'♥ ':''}${esc(c.nm)}</b><span>${e?`own ${e.n}`:esc(c.num)}</span></div><div class="ccap"><span>${esc(CAT[c.k]?.n||'')}</span>${chgHTML(c)}</div>${ok?`<button class="gbtn sgb" data-act="buy1" data-c="${c.id}" ${S.coins<buyPrice(c)?'disabled':''}><span class="coin s"></span> ${fmt(buyPrice(c))}</button>`:`<button class="ghost sgb" disabled>Sold out</button>`}</div>`}).join('')||'<p class="note">Nothing matches right now. Check back after the restock.</p>'}</div>${list.length>sgMax?`<p style="text-align:center"><button class="ghost" data-act="sgmore">Show more</button></p>`:''}`;
  const q=$('#sgq');q.oninput=()=>{sgQ=q.value;sgMax=250;renderSingles();const t=$('#sgq');t.focus();t.setSelectionRange(t.value.length,t.value.length)};
- $('#sgonly').onchange=e=>{sgOnly=e.target.checked;renderSingles()};$('#sghits').onchange=e=>{sgHits=e.target.checked;renderSingles()}}
+ $('#sgonly').onchange=e=>{sgOnly=e.target.checked;renderSingles()};$('#sghits').onchange=e=>{sgHits=e.target.checked;renderSingles()};$('#sgwish').onchange=e=>{sgWish=e.target.checked;renderSingles()}}
 
 /* ================= login / profile / backups ================= */
 const AVC=['#ff9ad5','#9ad0ff','#ffd23f','#a6ff9a','#ffb37a','#c9a6ff','#7ef0e0'];
@@ -1067,16 +1297,16 @@ function avatarHTML(a,sz=44){return`<div class="ava" style="background:${a.color
 function peek(a){try{const d=JSON.parse(localStorage.getItem('pokecoin_acct_'+a.id));return d?`${fmt(d.coins)} coins · ${fmt(d.stats?.packs||0)} packs opened`:'New trainer'}catch(e){return''}}
 function showLogin(mode){const has=ACC.list.length;mode=mode||(has?'pick':'new');let legacy=false;try{legacy=!!(localStorage.getItem(LEGACY)||localStorage.getItem(OLD))&&!ACC.legacyTaken}catch(e){}
  let h;
- if(mode==='pick')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">Who’s playing?</h2><p class="note">Every trainer has their own coins, cards and progress.</p><div class="accl">${ACC.list.map(a=>`<button class="accb" data-acc="${a.id}">${avatarHTML(a)}<span><b>${esc(a.name)}</b><br><small class="note">${esc(peek(a))}${a.pin?' · PIN locked':''}</small></span></button>`).join('')}</div><button class="ghost" id="newacc" style="margin-top:12px">+ New trainer account</button>`;
+ if(mode==='pick')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">Who’s playing?</h2><p class="note">Every trainer has their own coins, cards and progress.</p><div class="accl">${ACC.list.map(a=>`<button class="accb" data-acc="${a.id}">${avatarHTML(a)}<span><b>${esc(a.name)}</b><br><small class="note">${esc(peek(a))}${a.pin?' · PIN locked':''}</small></span></button>`).join('')}</div><button class="ghost" id="newacc" style="margin-top:12px">+ New trainer account</button>${ONLINE()?'<button class="ghost" id="onl" style="margin:12px 0 0 8px">Log in with an online account</button>':''}`;
  else if(mode==='new')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">${has?'New trainer':'Welcome, Trainer!'}</h2><p class="note">Create your account. It’s saved on this device and kept separate from anyone else who plays here. You start with 2,500 PokéCoins.</p>
   <label class="fl">Trainer name<input id="an" maxlength="16" autocomplete="off" placeholder="e.g. Ash"></label>
   <label class="fl">PIN (optional, 4–8 digits)<input id="ap" inputmode="numeric" maxlength="8" placeholder="Leave empty for no PIN" autocomplete="off"></label>
   ${legacy?`<label class="chk" style="margin:12px 0 4px"><input type="checkbox" id="aleg" checked> Bring over the progress already saved in this browser</label>`:''}
-  <p class="note" id="aerr" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="acreate">Create account</button>${has?'<button class="ghost" id="aback">Back</button>':''}</div>`;
+  <p class="note" id="aerr" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="acreate">Create account</button>${has?'<button class="ghost" id="aback">Back</button>':''}</div>${ONLINE()?`<p class="note" style="margin-top:14px">Want to play on more than one device? <button class="lnk" id="onsu">Create an online account</button> or <button class="lnk" id="onl">log in</button> instead.</p>`:''}`;
  else{const a=ACC.list.find(x=>x.id===mode);h=`<div style="display:flex;gap:12px;align-items:center;margin-bottom:6px">${avatarHTML(a)}<h2 class="disp" style="font-size:28px">${esc(a.name)}</h2></div><label class="fl">Enter your PIN<input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label><p class="note" id="aerr" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="pinok">Log in</button><button class="ghost" id="aback">Back</button></div>`}
  $('#loginc').innerHTML=h;$('#m-login').classList.add('on');
  $$('#loginc [data-acc]').forEach(b=>b.onclick=()=>{const a=ACC.list.find(x=>x.id===b.dataset.acc);a.pin?showLogin(a.id):login(a)});
- const nb=$('#newacc');if(nb)nb.onclick=()=>showLogin('new');const bb=$('#aback');if(bb)bb.onclick=()=>showLogin('pick');
+ const nb=$('#newacc');if(nb)nb.onclick=()=>showLogin('new');const ol=$('#onl');if(ol)ol.onclick=()=>onlineForm('login');const os=$('#onsu');if(os)os.onclick=()=>onlineForm('signup');const bb=$('#aback');if(bb)bb.onclick=()=>showLogin('pick');
  if($('#acreate')){$('#an').focus();const create=()=>{const name=$('#an').value.trim();const pin=$('#ap').value.trim();const err=t=>{$('#aerr').textContent=t;SFX.bad()};
   if(!name)return err('Pick a trainer name.');if(ACC.list.some(a=>a.name.toLowerCase()===name.toLowerCase()))return err('That name is already used on this device.');if(pin&&!/^\d{4,8}$/.test(pin))return err('The PIN must be 4 to 8 digits.');
   const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);const a={id,name,color:AVC[ACC.list.length%AVC.length],created:Date.now()};if(pin)a.pin=pinHash(id,pin);
@@ -1097,14 +1327,15 @@ function importSave(txt){let o;try{txt=txt.trim();if(!txt.startsWith('{'))txt=de
 function renderProfile(){if(!ME)return showLogin();const bk=S.backupAt?new Date(S.backupAt).toLocaleString():'never';const others=ACC.list.length-1;
  $('#main').innerHTML=`<section style="display:flex;gap:16px;align-items:center;padding:26px 0 10px">${avatarHTML(ME,68)}<div><h1 class="sp-title" style="font-size:clamp(36px,6vw,52px)">${esc(ME.name)}</h1><div class="sp-sub">TRAINER SINCE ${esc(new Date(ME.created).toLocaleDateString().toUpperCase())}</div></div></section>
  <div class="kpis"><div class="kpi"><span>PokéCoins</span><b>${fmt(S.coins)}</b></div><div class="kpi"><span>Packs opened</span><b>${fmt(S.stats.packs)}</b></div><div class="kpi"><span>Different cards</span><b>${fmt(Object.keys(S.col).length)}</b></div><div class="kpi"><span>Collection value</span><b>${fmt(colValue())}</b></div></div>
- <div class="games">
+ <h2 class="sec">Showcase <small>Up to 9 favorite cards or slabs. Friends see this online</small></h2>${showcaseHTML(showItems())}
+ <div class="games">${onlinePanel()}${settingsPanel()}
   <div class="panel"><h3>Save &amp; backup</h3><p class="note">Your progress saves automatically ${WEB?"in this browser":"on this device"} after every action. Clearing your browser data, or switching to a different browser or device, starts fresh. Keep a backup file somewhere safe (it’s also how you move your account to a new device).</p><p>Last backup: <b>${esc(bk)}</b></p>
    <div class="acts" style="justify-content:flex-start"><button class="ybtn" id="bdl">Download backup file</button><button class="ghost" id="bul">Load backup file</button><input type="file" id="bfile" accept=".json,application/json" hidden></div>
    <div class="acts" style="justify-content:flex-start;margin-top:10px"><button class="ghost" id="bcode">Copy save code</button><button class="ghost" id="bpaste">Paste save code</button></div></div>
   <div class="panel"><h3>Account</h3><p class="note">${others>0?`${others} other trainer account${others>1?'s':''} on this device.`:'You’re the only trainer on this device.'} ${ME.pin?'Your account is locked with a PIN.':'Add a PIN so nobody else on this device can open your account.'}</p>
    <div class="acts" style="justify-content:flex-start"><button class="ghost" id="aswitch">Switch account / log out</button><button class="ghost" id="apin">${ME.pin?'Change or remove PIN':'Add a PIN'}</button><button class="ghost" id="aren">Rename</button></div>
    <p style="margin-top:14px"><button class="ghost" id="adel" style="color:#ff9aa5">Delete this account</button></p></div>
-  <div class="panel" style="grid-column:1/-1"><h3>Playing with friends</h3><p class="note" style="font-size:14px;color:#c9d0c6">${WEB?`Send your friends the link to this website: <b>${esc(location.origin+location.pathname)}</b>. When they open it, they make`:`Send your friends this same game file. When they open it, they make`} their own trainer account on their own device and start with their own 2,500 coins. Nothing you do shows up in their game, and nothing they do shows up in yours. If you share one computer, each person makes their own account on the “Who’s playing?” screen (add a PIN to keep yours private).</p></div>
+  <div class="panel" style="grid-column:1/-1"><h3>Playing with friends</h3><p class="note" style="font-size:14px;color:#c9d0c6">${WEB?`Send your friends the link to this website: <b>${esc(location.origin+location.pathname)}</b>. When they open it, they make`:`Send your friends this same game file. When they open it, they make`} their own trainer account on their own device and start with their own 2,500 coins. Nothing you do shows up in their game, and nothing they do shows up in yours. If you share one computer, each person makes their own account on the “Who’s playing?” screen (add a PIN to keep yours private). ${ONLINE()?'With an online account you can also log in on any device, show up on the leaderboards and trade with friends.':''}</p></div>
  </div>`;
  $('#bdl').onclick=()=>{try{const blob=new Blob([JSON.stringify(exportObj())],{type:'application/json'});const u=URL.createObjectURL(blob);const l=document.createElement('a');l.href=u;l.download=`pokecoin-${ME.name.replace(/[^\w-]+/g,'_')}-${new Date().toISOString().slice(0,10)}.json`;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);markBackup();toast('Backup downloaded');renderProfile()}catch(e){toast('Download blocked here. Use “Copy save code” instead')}};
  $('#bul').onclick=()=>$('#bfile').click();$('#bfile').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>importSave(String(r.result));r.readAsText(f)};
@@ -1113,13 +1344,369 @@ function renderProfile(){if(!ME)return showLogin();const bk=S.backupAt?new Date(
  $('#aswitch').onclick=logout;
  $('#aren').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">Rename trainer</h3><label class="fl">New name<input id="rn" maxlength="16" value="${esc(ME.name)}"></label>`,()=>{const n=$('#rn').value.trim();if(!n||ACC.list.some(a=>a!==ME&&a.name.toLowerCase()===n.toLowerCase()))return toast('Pick a different name');ME.name=n;saveAcc();closeModal('m-confirm');setMe();renderProfile()},'Save');
  $('#apin').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">${ME.pin?'Change PIN':'Add a PIN'}</h3><label class="fl">New PIN (4–8 digits${ME.pin?', or leave empty to remove it':''})<input id="np" inputmode="numeric" maxlength="8" type="password"></label>`,()=>{const v=$('#np').value.trim();if(v&&!/^\d{4,8}$/.test(v))return toast('The PIN must be 4 to 8 digits');if(v)ME.pin=pinHash(ME.id,v);else delete ME.pin;saveAcc();closeModal('m-confirm');toast(v?'PIN saved':'PIN removed');renderProfile()},'Save');
- $('#adel').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">Delete ${esc(ME.name)}?</h3><p class="note">This permanently deletes this account’s coins, cards and progress on this device. Download a backup first if you might want it back. Type the trainer name to confirm.</p><input id="dn" autocomplete="off">`,()=>{if($('#dn').value.trim()!==ME.name)return toast('Type the trainer name exactly');noSave=true;clearTimeout(saveT);try{localStorage.removeItem(KEY)}catch(e){}ACC.list=ACC.list.filter(a=>a.id!==ME.id);ACC.last=null;saveAcc();try{sessionStorage.removeItem('pcs_session')}catch(e){}location.reload()},'Delete forever',true)}
+ $('#adel').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">Delete ${esc(ME.name)}?</h3><p class="note">This permanently deletes this account’s coins, cards and progress on this device. Download a backup first if you might want it back. Type the trainer name to confirm.</p><input id="dn" autocomplete="off">`,()=>{if($('#dn').value.trim()!==ME.name)return toast('Type the trainer name exactly');noSave=true;clearTimeout(saveT);try{localStorage.removeItem(KEY)}catch(e){}ACC.list=ACC.list.filter(a=>a.id!==ME.id);ACC.last=null;saveAcc();try{sessionStorage.removeItem('pcs_session')}catch(e){}location.reload()},'Delete forever',true);bindSettings();bindOnlinePanel()}
 function setMe(){const b=$('#mebtn');if(!ME){b.hidden=true;return}b.hidden=false;b.innerHTML=`${avatarHTML(ME,24)}<span>${esc(ME.name)}</span>`;b.onclick=()=>go('profile')}
 
 /* ================= passive income ================= */
 function passiveTick(){const now=Date.now();const mins=Math.min(480,Math.floor((now-S.lastPassive)/6e4));if(mins>=1){const amt=perMin()*mins;S.lastPassive+=mins*6e4;if(S.lastPassive<now-480*6e4)S.lastPassive=now;if(amt>0){addCoins(amt);if(mins>2)toast(`Your collection earned ${fmt(amt)} coins while you were away`)}else save()}
- if(view==='earn')renderEarnK()}
+ marketDayCheck();if(view==='earn'){renderEarnK();renderExpedition()}}
 setInterval(passiveTick,15e3);
+
+/* ================= daily game bonus caps ================= */
+// Each game pays full coins up to a daily amount, then 20% until tomorrow, so grinding one game doesn't break the economy.
+const GCAP={league:2000,shift:900,memory:1200,blur:1000,guess:900,route:1200,dig:700,battle:4000};
+const GNAME={league:'League Battle',shift:'Price Check',memory:'Memory Match',blur:'Who’s That Card?',guess:'Guess the Set',route:'Route Run',dig:'Bulk Bin Dig',battle:'Card Battles'};
+function gday(){const d=dayKey();if(!S.gday||S.gday.d!==d)S.gday={d,e:{},w:{}};return S.gday}
+function gEarn(g,n){if(n<=0)return 0;const D=gday();const cap=GCAP[g]??1000;const had=D.e[g]||0;const full=Math.max(0,Math.min(n,cap-had));const amt=full+Math.round((n-full)*.2);D.e[g]=had+n;
+ addCoins(amt);if(full<n&&!D.w[g]){D.w[g]=1;toast(`Daily bonus for ${GNAME[g]||'this game'} used up: it pays 20% until tomorrow`)}return amt}
+const capChip=g=>{const D=gday();const left=Math.max(0,(GCAP[g]||0)-(D.e[g]||0));return`<span class="capc${left?'':' out'}">${left?`${fmt(left)} bonus coins left today`:'Daily bonus used · pays 20%'}</span>`};
+
+/* ================= partner (Pikachu or Charizard) ================= */
+const PARTNERS={pika:{n:'Pikachu',speed:250,ab:'Thunder Magnet',abd:'Pulls in nearby coins for 3 seconds'},zard:{n:'Charizard',speed:205,ab:'Flame Dash',abd:'A fast, unstoppable dash'}};
+const partner=()=>S.partner==='zard'?'zard':'pika';
+function drawPartner(g,kind,x,y,r,face,t,fx){g.save();g.translate(x,y);if(face<0)g.scale(-1,1);const bob=Math.sin(t*12)*r*.06;g.translate(0,bob);
+ g.fillStyle='rgba(0,0,0,.25)';g.beginPath();g.ellipse(0,r*.95-bob,r*.8,r*.22,0,0,7);g.fill();
+ if(kind==='pika'){
+  // tail
+  g.fillStyle='#f2c230';g.strokeStyle='#7a5418';g.lineWidth=r*.06;g.beginPath();g.moveTo(-r*.55,r*.3);g.lineTo(-r*1.05,-r*.05);g.lineTo(-r*.85,-r*.15);g.lineTo(-r*1.3,-r*.7);g.lineTo(-r*.7,-r*.35);g.lineTo(-r*.85,-r*.25);g.lineTo(-r*.45,r*.05);g.closePath();g.fill();g.stroke();
+  g.fillStyle='#ffd83a';g.beginPath();g.ellipse(0,r*.35,r*.62,r*.55,0,0,7);g.fill();
+  // ears
+  for(const s of[-1,1]){g.save();g.rotate(s*.45);g.fillStyle='#ffd83a';g.beginPath();g.ellipse(0,-r*1.05,r*.16,r*.5,0,0,7);g.fill();g.fillStyle='#222';g.beginPath();g.ellipse(0,-r*1.38,r*.12,r*.2,0,0,7);g.fill();g.restore()}
+  g.fillStyle='#ffd83a';g.beginPath();g.arc(0,-r*.3,r*.58,0,7);g.fill();
+  g.fillStyle='#e8423c';for(const s of[-1,1]){g.beginPath();g.arc(s*r*.36+r*.08,-r*.12,r*.13,0,7);g.fill()}
+  g.fillStyle='#222';for(const s of[-1,1]){g.beginPath();g.arc(s*r*.22+r*.1,-r*.38,r*.08,0,7);g.fill()}g.fillStyle='#fff';for(const s of[-1,1]){g.beginPath();g.arc(s*r*.22+r*.12,-r*.41,r*.03,0,7);g.fill()}
+  g.strokeStyle='#5a3a10';g.lineWidth=r*.05;g.beginPath();g.arc(r*.1,-r*.2,r*.08,.2,2.9);g.stroke();
+  if(fx){g.strokeStyle='rgba(255,240,90,.9)';g.lineWidth=2;for(let i=0;i<5;i++){const a=t*9+i*1.3;g.beginPath();g.moveTo(Math.cos(a)*r*.7,Math.sin(a)*r*.7);g.lineTo(Math.cos(a+.3)*r*1.2,Math.sin(a+.3)*r*1.2);g.stroke()}}
+ }else{
+  // tail with flame
+  g.strokeStyle='#e8813a';g.lineWidth=r*.28;g.lineCap='round';g.beginPath();g.moveTo(-r*.4,r*.5);g.quadraticCurveTo(-r*1.1,r*.5,-r*1.05,-r*.1);g.stroke();
+  const fl=1+Math.sin(t*20)*.15;g.fillStyle='#ffb02e';g.beginPath();g.ellipse(-r*1.05,-r*.32,r*.2*fl,r*.34*fl,0,0,7);g.fill();g.fillStyle='#ff5a1f';g.beginPath();g.ellipse(-r*1.05,-r*.24,r*.11,r*.2*fl,0,0,7);g.fill();
+  // wings
+  g.fillStyle='#2f7d8f';g.beginPath();g.moveTo(-r*.1,-r*.1);g.lineTo(-r*.95,-r*.95);g.lineTo(-r*.7,-r*.35);g.lineTo(-r*.95,-r*.25);g.closePath();g.fill();
+  g.fillStyle='#e8813a';g.beginPath();g.ellipse(0,r*.35,r*.6,r*.6,0,0,7);g.fill();g.fillStyle='#f6dc9a';g.beginPath();g.ellipse(r*.12,r*.42,r*.36,r*.44,0,0,7);g.fill();
+  g.fillStyle='#e8813a';g.beginPath();g.ellipse(r*.25,-r*.45,r*.48,r*.42,0,0,7);g.fill();g.beginPath();g.ellipse(r*.62,-r*.35,r*.3,r*.2,0,0,7);g.fill();
+  g.beginPath();g.moveTo(-r*.05,-r*.7);g.lineTo(-r*.2,-r*1.15);g.lineTo(r*.15,-r*.78);g.fill();
+  g.fillStyle='#fff';g.beginPath();g.arc(r*.4,-r*.55,r*.1,0,7);g.fill();g.fillStyle='#1d3d7a';g.beginPath();g.arc(r*.43,-r*.55,r*.06,0,7);g.fill();
+  if(fx){g.fillStyle='rgba(255,120,30,.45)';for(let i=0;i<4;i++){g.beginPath();g.arc(-r*(1+i*.5),r*.2+Math.sin(t*30+i)*r*.2,r*(.5-i*.1),0,7);g.fill()}}
+ }
+ g.restore()}
+
+/* ================= Route Run ================= */
+const RUN={active:false};
+function renderRouteIdle(){const P=PARTNERS[partner()];$('#route').innerHTML=`<h3>Route Run ${capChip('route')}</h3><p class="note">Walk your partner through the tall grass collecting coins for 45 seconds. Dodge the Voltorb. Gold coins are worth 10. Arrow keys or WASD on a computer; on a phone, hold your finger where you want to go. <b>Space</b> or the ability button uses ${esc(P.ab)} (${esc(P.abd)}).</p>
+ <div class="pick">${Object.entries(PARTNERS).map(([k,v])=>`<button class="pkb${partner()===k?' on':''}" data-pk="${k}"><canvas width="90" height="90" data-pc="${k}"></canvas><b>${v.n}</b><small>${v.ab}</small></button>`).join('')}</div>
+ <button class="ybtn" id="rstart">Start run</button>`;
+ $$('#route [data-pc]').forEach(cv=>{const g=cv.getContext('2d');drawPartner(g,cv.dataset.pc,45,52,22,1,0,false)});
+ $$('#route [data-pk]').forEach(b=>b.onclick=()=>{S.partner=b.dataset.pk;save();renderRouteIdle();renderExpedition()});$('#rstart').onclick=startRoute}
+function startRoute(){const box=$('#route');box.innerHTML=`<h3>Route Run · <span id="rhud"></span></h3><div class="runw"><canvas id="rcv"></canvas><div class="runpad"><button class="ybtn" id="rab">${PARTNERS[partner()].ab}</button><button class="ghost" id="rquit">End run</button></div></div>`;
+ const cv=$('#rcv'),W=Math.min(760,box.clientWidth-4),H=Math.round(Math.min(420,W*.62));const dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';
+ const g=cv.getContext('2d');g.scale(dpr,dpr);const kind=partner(),P=PARTNERS[kind];
+ const grass=[];for(let i=0;i<7;i++)grass.push({x:Math.random()*W,y:Math.random()*H,r:30+Math.random()*40});
+ Object.assign(RUN,{active:true,W,H,g,kind,P,x:W/2,y:H/2,face:1,hp:3,coins:0,t:0,end:45,items:[],foes:[],grass,keys:{},ptr:null,abT:0,abCd:0,inv:0,spawn:0,fspawn:2,last:performance.now(),flash:[]});
+ const sp=()=>{RUN.items.push({x:20+Math.random()*(W-40),y:20+Math.random()*(H-40),v:Math.random()<.12?10:Math.random()<.08?'berry':3,life:9})};for(let i=0;i<8;i++)sp();RUN.spawnFn=sp;
+ const kd=e=>{if(!RUN.active)return;const k=e.key.toLowerCase();if(['arrowup','arrowdown','arrowleft','arrowright','w','a','s','d',' '].includes(k)){e.preventDefault();if(k===' ')useAbility();RUN.keys[k]=1}},ku=e=>{RUN.keys[e.key.toLowerCase()]=0};
+ addEventListener('keydown',kd);addEventListener('keyup',ku);RUN.unbind=()=>{removeEventListener('keydown',kd);removeEventListener('keyup',ku)};
+ const pos=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left),y:(e.clientY-r.top)}};
+ cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);RUN.ptr=pos(e);e.preventDefault()};cv.onpointermove=e=>{if(RUN.ptr)RUN.ptr=pos(e)};cv.onpointerup=cv.onpointercancel=()=>{RUN.ptr=null};
+ $('#rab').onclick=useAbility;$('#rquit').onclick=()=>endRoute(false);requestAnimationFrame(routeLoop)}
+function useAbility(){if(!RUN.active||RUN.abCd>0)return;RUN.abT=RUN.kind==='pika'?3:.7;RUN.abCd=RUN.kind==='pika'?9:6;tone(RUN.kind==='pika'?1200:300,0,.3,'sawtooth',.06)}
+function routeLoop(now){if(!RUN.active)return;if(view!=='earn'||!$('#rcv')){endRoute(false,true);return}
+ const dt=Math.min(.05,(now-RUN.last)/1000);RUN.last=now;RUN.t+=dt;const R=RUN,g=R.g,W=R.W,H=R.H;
+ R.abT=Math.max(0,R.abT-dt);R.abCd=Math.max(0,R.abCd-dt);R.inv=Math.max(0,R.inv-dt);
+ let dx=0,dy=0;const k=R.keys;if(k.arrowleft||k.a)dx--;if(k.arrowright||k.d)dx++;if(k.arrowup||k.w)dy--;if(k.arrowdown||k.s)dy++;
+ if(R.ptr){const vx=R.ptr.x-R.x,vy=R.ptr.y-R.y,d=Math.hypot(vx,vy);if(d>8){dx=vx/d;dy=vy/d}}
+ const len=Math.hypot(dx,dy)||1;let sp=R.P.speed;if(R.grass.some(q=>Math.hypot(q.x-R.x,q.y-R.y)<q.r))sp*=.6;if(R.kind==='zard'&&R.abT>0)sp*=2.6;
+ R.x=Math.max(16,Math.min(W-16,R.x+dx/len*sp*dt));R.y=Math.max(16,Math.min(H-16,R.y+dy/len*sp*dt));if(dx)R.face=dx>0?1:-1;
+ // spawns: faster and more dangerous over time
+ R.spawn-=dt;if(R.spawn<=0){R.spawnFn();R.spawn=.55}
+ R.fspawn-=dt;if(R.fspawn<=0){const side=Math.floor(Math.random()*4);const s=80+R.t*3+Math.random()*60;const f={x:side===0?-10:side===1?W+10:Math.random()*W,y:side===2?-10:side===3?H+10:Math.random()*H,r:13};const a=Math.atan2(R.y-f.y,R.x-f.x)+(Math.random()-.5)*.8;f.vx=Math.cos(a)*s;f.vy=Math.sin(a)*s;R.foes.push(f);R.fspawn=Math.max(.6,2.2-R.t*.035)}
+ for(const f of R.foes){f.x+=f.vx*dt;f.y+=f.vy*dt}R.foes=R.foes.filter(f=>f.x>-40&&f.x<W+40&&f.y>-40&&f.y<H+40);
+ for(const it of R.items){it.life-=dt;if(R.kind==='pika'&&R.abT>0){const vx=R.x-it.x,vy=R.y-it.y,d=Math.hypot(vx,vy);if(d<150&&d>1){it.x+=vx/d*320*dt;it.y+=vy/d*320*dt}}
+  if(Math.hypot(it.x-R.x,it.y-R.y)<22){it.got=1;if(it.v==='berry'){R.hp=Math.min(3,R.hp+1);tone(700,0,.15,'triangle',.08)}else{R.coins+=it.v;R.flash.push({x:it.x,y:it.y,t:.6,v:it.v});it.v===10?SFX.coin():tone(1300,0,.05,'square',.04)}}}
+ R.items=R.items.filter(it=>!it.got&&it.life>0);
+ if(!R.inv&&!(R.kind==='zard'&&R.abT>0))for(const f of R.foes)if(Math.hypot(f.x-R.x,f.y-R.y)<f.r+15){R.hp--;R.inv=1.2;f.dead=1;noise(.3,.4,900);if(R.hp<=0){endRoute(true);return}}
+ R.foes=R.foes.filter(f=>!f.dead);
+ // draw
+ g.fillStyle='#4f9a3f';g.fillRect(0,0,W,H);g.fillStyle='#5aa848';for(let i=0;i<W;i+=40)for(let j=(i/40%2)*20;j<H;j+=40)g.fillRect(i,j,20,20);
+ for(const q of R.grass){g.fillStyle='rgba(30,90,30,.55)';g.beginPath();g.arc(q.x,q.y,q.r,0,7);g.fill();g.strokeStyle='#1f6a22';g.lineWidth=2;for(let a=0;a<q.r;a+=7){g.beginPath();g.moveTo(q.x-q.r*.7+a*1.4,q.y+6);g.lineTo(q.x-q.r*.7+a*1.4+3,q.y-8);g.stroke()}}
+ for(const it of R.items){const blink=it.life<2&&Math.floor(it.life*8)%2;if(blink)continue;if(it.v==='berry'){g.fillStyle='#3d7bd6';g.beginPath();g.arc(it.x,it.y,8,0,7);g.fill();g.fillStyle='#2b8a3a';g.fillRect(it.x-2,it.y-12,4,5)}else{const r=it.v===10?10:7;g.fillStyle=it.v===10?'#ffcf3a':'#e8e0a0';g.beginPath();g.arc(it.x,it.y,r,0,7);g.fill();g.strokeStyle='#a87b10';g.lineWidth=2;g.stroke();g.fillStyle='#a87b10';g.font=`bold ${r}px Inter`;g.textAlign='center';g.textBaseline='middle';g.fillText('P',it.x,it.y+.5)}}
+ for(const f of R.foes){g.save();g.translate(f.x,f.y);g.rotate(R.t*8);g.fillStyle='#e23b3b';g.beginPath();g.arc(0,0,f.r,Math.PI,0);g.fill();g.fillStyle='#f4f4f4';g.beginPath();g.arc(0,0,f.r,0,Math.PI);g.fill();g.strokeStyle='#222';g.lineWidth=1.5;g.beginPath();g.arc(0,0,f.r,0,7);g.stroke();g.restore();
+  g.fillStyle='#222';g.beginPath();g.ellipse(f.x-4,f.y-3,2.5,3.5,0,0,7);g.ellipse(f.x+4,f.y-3,2.5,3.5,0,0,7);g.fill()}
+ if(!(R.inv&&Math.floor(R.inv*10)%2))drawPartner(g,R.kind,R.x,R.y,20,R.face,R.t,R.abT>0);
+ for(const fl of R.flash){fl.t-=dt;g.fillStyle=`rgba(255,240,150,${fl.t/.6})`;g.font='bold 14px Inter';g.textAlign='center';g.fillText('+'+fl.v,fl.x,fl.y-20+fl.t*20)}R.flash=R.flash.filter(f=>f.t>0);
+ const left=Math.max(0,R.end-R.t);$('#rhud').textContent=`${Math.ceil(left)}s · ${R.coins} coins · ${'❤'.repeat(R.hp)}${R.abCd>0?` · ability ${Math.ceil(R.abCd)}s`:' · ability ready'}`;
+ if(left<=0){endRoute(false);return}requestAnimationFrame(routeLoop)}
+function endRoute(fainted,silent){if(!RUN.active)return;RUN.active=false;RUN.unbind&&RUN.unbind();let c=RUN.coins;if(fainted)c=Math.floor(c/2);const amt=gEarn('route',c);bump('route');save();
+ if(silent){if(amt)toast(`Route Run: +${fmt(amt)} coins`);return}
+ $('#route').innerHTML=`<h3>Route Run ${capChip('route')}</h3><p>${fainted?`${PARTNERS[RUN.kind].n} fainted and dropped half the coins.`:'Time!'} You earned <b>${fmt(amt)} coins</b>.</p><button class="ybtn" id="ragain">Run again</button> <button class="ghost" id="rpick">Change partner</button>`;
+ $('#ragain').onclick=startRoute;$('#rpick').onclick=renderRouteIdle;renderEarnK()}
+
+/* ================= Expeditions ================= */
+const EXP={short:{n:'Quick walk',h:1,lo:120,hi:260,pack:0},mid:{n:'Day trip',h:4,lo:450,hi:850,pack:.25},long:{n:'Big expedition',h:8,lo:900,hi:1600,pack:.45}};
+const EXPTALE=['found a wallet at a card show and the owner gave a reward','helped a shop owner sort bulk','won a small tournament at the community center','dug up an old binder in an attic','tracked down a lost delivery box','guarded a sealed case at a convention'];
+function renderExpedition(){const el=$('#expd');if(!el)return;const P=PARTNERS[partner()];const x=S.exped;
+ if(x){const left=x.until-Date.now();el.innerHTML=`<h3>Expedition</h3><p class="note">${esc(PARTNERS[x.pk].n)} is on a ${esc(EXP[x.k].n.toLowerCase())}.</p>${left>0?`<p style="font:400 26px 'Lilita One';margin:6px 0">Back in ${left>36e5?Math.floor(left/36e5)+'h '+Math.ceil(left%36e5/6e4)+'m':Math.ceil(left/6e4)+' min'}</p>`:`<button class="ybtn" id="exclaim">See what ${esc(PARTNERS[x.pk].n)} found</button>`}`;const b=$('#exclaim');if(b)b.onclick=claimExpedition;return}
+ el.innerHTML=`<h3>Expedition</h3><p class="note">Send ${esc(P.n)} out while you do other things. Longer trips bring back more, sometimes a booster pack. One trip at a time.</p><div class="exopts">${Object.entries(EXP).map(([k,e])=>`<button class="ghost" data-ex="${k}"><b>${e.n}</b><small>${e.h}h · ${fmt(e.lo)}–${fmt(e.hi)} coins${e.pack?` · ${Math.round(e.pack*100)}% pack`:''}</small></button>`).join('')}</div>`;
+ $$('#expd [data-ex]').forEach(b=>b.onclick=()=>{S.exped={k:b.dataset.ex,pk:partner(),until:Date.now()+EXP[b.dataset.ex].h*36e5};save();renderExpedition()})}
+function claimExpedition(){const x=S.exped;if(!x||Date.now()<x.until)return;const e=EXP[x.k];S.exped=null;const c=Math.round((e.lo+Math.random()*(e.hi-e.lo))/10)*10;addCoins(c);let extra='';
+ if(Math.random()<e.pack){const s=rnd(SETS.filter(s=>s.type!=='vintage'));S.inv.push({id:Date.now().toString(36)+'x',pid:'pack',s:s.id,at:Date.now()});extra=` and a ${s.name} booster pack`}
+ bump('exped');SFX.hit();save();renderCoins();toast(`${PARTNERS[x.pk].n} ${rnd(EXPTALE)}: +${fmt(c)} coins${extra}`);renderExpedition();renderEarnK()}
+
+/* ================= Bulk Bin Dig ================= */
+const DIG={active:false};
+function renderDigIdle(){$('#dig').innerHTML=`<h3>Bulk Bin Dig ${capChip('dig')}</h3><p class="note">A shop dumps a bulk bin on the counter. For 30 seconds, call each card: <b>Bulk</b> (under 100 coins) or <b>Keeper</b> (100+). +6 for a right call, −8 for a wrong one, and every 5 in a row adds +10. Keys: ← bulk, → keeper.</p><button class="ybtn" id="dstart">Start digging</button>`;$('#dstart').onclick=startDig}
+function startDig(){const pool=allCards().filter(c=>c.k!=='E'&&!c.energy);Object.assign(DIG,{active:true,pool,score:0,run:0,n:0,t0:Date.now()});
+ $('#dig').innerHTML=`<h3>Bulk Bin Dig · <span id="dhud"></span></h3><div class="digw"><button class="ghost dbtn" data-d="0">← Bulk</button><div id="dcard"></div><button class="ybtn dbtn" data-d="1">Keeper →</button></div><p class="note" id="dlast">&nbsp;</p>`;
+ $$('#dig [data-d]').forEach(b=>b.onclick=()=>digCall(+b.dataset.d));DIG.kd=e=>{if(!DIG.active)return;if(e.key==='ArrowLeft'){e.preventDefault();digCall(0)}if(e.key==='ArrowRight'){e.preventDefault();digCall(1)}};addEventListener('keydown',DIG.kd);
+ digNext();DIG.tm=setInterval(()=>{if(view!=='earn'||!$('#dhud'))return endDig();const l=30-(Date.now()-DIG.t0)/1000;if(l<=0)return endDig();$('#dhud').textContent=`${Math.ceil(l)}s · ${DIG.score} coins · streak ${DIG.run}`},200)}
+function digNext(){let c;const keeper=Math.random()<.45;let g=0;do{c=rnd(DIG.pool);g++}while(((c.p>=100)!==keeper)&&g<50);DIG.c=c;const el=$('#dcard');if(el)el.innerHTML=cardHTML(c,{large:true,eager:true})+`<div class="note" style="text-align:center;margin-top:4px">${esc(c.nm)} · ${esc(SETBY[c.s]?.code||'')}</div>`}
+function digCall(k){if(!DIG.active)return;const c=DIG.c,ok=(c.p>=100)===!!k;DIG.n++;if(ok){DIG.run++;DIG.score+=6+(DIG.run%5===0?10:0);tone(1100,0,.05,'square',.04)}else{DIG.run=0;DIG.score=Math.max(0,DIG.score-8);tone(200,0,.12,'sawtooth',.06)}
+ const l=$('#dlast');if(l)l.innerHTML=`${ok?'✓':'✗'} ${esc(c.nm)} is worth <b>${fmt(c.p)}</b> coins`;digNext()}
+function endDig(){if(!DIG.active)return;DIG.active=false;clearInterval(DIG.tm);removeEventListener('keydown',DIG.kd);const amt=gEarn('dig',DIG.score);bump('dig');save();
+ if(view!=='earn'||!$('#dig'))return;$('#dig').innerHTML=`<h3>Bulk Bin Dig ${capChip('dig')}</h3><p>${DIG.n} cards sorted: <b>+${fmt(amt)} coins</b>.</p><button class="ybtn" id="dstart">Dig again</button>`;$('#dstart').onclick=startDig;renderEarnK()}
+
+/* ================= Card Show booth (haggling) ================= */
+const BOOTH_NPCS=['Collector Dana','Kid with allowance','Reseller Vic','Grandpa Lou','Streamer Kai','Set completionist Mo','Vintage fan Rosa','Tourist Ken'];
+const BOO={cur:null};
+function boothDay(){const d=dayKey();if(!S.booth||S.booth.d!==d)S.booth={d,n:0};return S.booth}
+function boothCard(){const own=Object.entries(S.col).map(([id,e])=>({c:CARDS[id],e})).filter(x=>x.c&&x.c.p>=100&&!x.c.energy);if(!own.length)return null;const d=own.filter(x=>x.e.n>1);const pool=d.length&&Math.random()<.7?d:own;return rnd(pool).c}
+function renderBooth(){const el=$('#booth');if(!el)return;const B0=boothDay();const left=8-B0.n;
+ if(!BOO.cur){el.innerHTML=`<h3>Card Show Booth</h3><p class="note">Customers walk up wanting a card from your binder. Haggle: they open low, but most will pay more if you counter well. Push too hard and they walk away. No selling fee here. ${left>0?`${left} customers left today.`:'The show is over for today.'}</p>${left>0?`<button class="ybtn" id="bnext">Next customer</button>`:''}`;const b=$('#bnext');if(b)b.onclick=nextCustomer;return}
+ const x=BOO.cur,c=x.c;el.innerHTML=`<h3>Card Show Booth</h3><div class="boothw"><div style="width:120px">${cardHTML(c,{attr:`data-cid="${c.id}"`})}</div><div><b>${esc(x.who)}</b> wants your <b>${esc(c.nm)}</b> (market ${fmt(c.p)}).<p class="note">“${esc(x.say)}”</p>
+ <p style="margin:6px 0">Offer: <b style="font-size:20px">${fmt(x.offer)}</b> coins <span class="note">· patience ${'●'.repeat(x.pat)}${'○'.repeat(3-x.pat)}</span></p>
+ <div class="hag"><button class="ybtn" id="hacc">Accept ${fmt(x.offer)}</button><input type="number" id="hval" value="${Math.round(Math.max(x.offer*1.15,c.p)/5)*5}" min="1"><button class="ghost" id="hctr">Counter</button><button class="ghost" id="hno">No deal</button></div></div></div>`;
+ $('#hacc').onclick=()=>boothSell(x.offer);$('#hno').onclick=()=>{BOO.cur=null;renderBooth()};
+ $('#hctr').onclick=()=>{const v=Math.round(+$('#hval').value||0);if(v<=x.offer)return boothSell(x.offer);if(v<=x.max){x.say=rnd(['Fine, you drive a hard bargain.','Deal. Don’t tell my friends what I paid.','Okay okay, it’s a deal!']);return boothSell(v)}
+  x.pat--;if(x.pat<=0){toast(`${x.who} walked away`);SFX.bad();BOO.cur=null;boothDay().n++;save();return renderBooth()}
+  x.offer=Math.round((x.offer+(Math.min(v,x.max)-x.offer)*(.35+Math.random()*.3))/5)*5;x.say=rnd(['That’s too much. How about this?','Hmm. I can go a little higher.','You’re killing me here.','Best I can do right now.']);renderBooth()}}
+function nextCustomer(){const c=boothCard();if(!c)return toast('You need cards worth 100+ coins in your binder first');const mood=Math.random();
+ BOO.cur={c,who:rnd(BOOTH_NPCS),max:Math.round(c.p*(.92+mood*.4)),offer:Math.round(c.p*(.55+Math.random()*.25)/5)*5,pat:mood>.6?3:2,say:rnd(['I’ve been looking for this one!','Would you take this for it?','Cash offer, right now.','Is this one for sale?'])};renderBooth()}
+function boothSell(v){const x=BOO.cur;if(!x)return;const e=S.col[x.c.id];if(!e){BOO.cur=null;return renderBooth()}if(e.n-e.rh<=0)e.rh--;e.n--;if(e.n<=0)delete S.col[x.c.id];addCoins(v);bump('sell');bump('booth');boothDay().n++;SFX.coin();
+ const pct=Math.round(v/x.c.p*100);toast(`Sold ${x.c.nm} for ${fmt(v)} coins (${pct}% of market)`);BOO.cur=null;save();renderBooth();renderEarnK()}
+
+/* ================= Card Battles ================= */
+// A simplified, original battle game played with the cards in your binder.
+// Power comes from each card's rarity: rarer cards have more HP and stronger attacks. ex cards are stronger but give up 2 prizes.
+const TIERB={C:0,U:1,R:2,H:2,PIKA:2,DR:3,IR:2,UR:3,CC:3,SIR:4,MAR:4,FUT:4,SEC:4,MHR:5,RGB:5,P:2,E:0};
+const WEAK={G:'R',W:'L',R:'W',L:'F',F:'P',P:'D',D:'F',M:'R',C:'F',N:'N',Y:'M'};
+const TYN={G:'Grass',W:'Water',R:'Fire',L:'Lightning',F:'Fighting',P:'Psychic',D:'Darkness',M:'Metal',C:'Colorless',N:'Dragon',Y:'Fairy'};
+const isMon=c=>c&&c.ty&&c.ty!=='T'&&c.ty!=='E'&&!c.energy;
+const isTrainer=c=>c&&c.ty==='T';
+function bst(c){let t=TIERB[c.k]??1;const ex=/ ex$/.test(c.nm);if(ex)t+=1;const h=hash('b:'+c.id),h2=hash('c:'+c.id);
+ return{hp:Math.min(340,60+t*40+Math.floor(h*3)*10),a1:10+t*10+Math.floor(h2*2)*10,a2:40+t*28+Math.floor(h*3)*10,c1:1,c2:t>=3?3:2,ex}}
+function trainerFx(c){const n=c.nm;if(/Potion|Heal|Center|Cream|Berry|Leftovers|Lillie/.test(n))return'heal';if(/Switch|Rope|Escape|Retreat|Cart|Air Balloon/.test(n))return'switch';if(/Professor|Research|Ball|Poffin|Nest|Iono|Judge|Order|Bargain|Determination|Compassion/.test(n))return'draw';return['heal','draw','energy'][Math.floor(hash('t:'+c.id)*3)]}
+const TFXD={heal:'Heal 50 damage from your Active Pokémon',draw:'Draw 2 cards',switch:'Switch your Active Pokémon with a Benched one (free)',energy:'Attach an extra Energy this turn'};
+const TRAINERS=[
+ {id:'t1',n:'Rookie Sam',lv:0,c:'#9ad0ff',r:300,d:'Commons and uncommons from Mega Evolution.'},
+ {id:'t2',n:'Picnicker Lia',lv:1,c:'#a6ff9a',r:500,d:'Uncommons and Rares, a few Double Rares.'},
+ {id:'t3',n:'Ace Trainer Dev',lv:2,c:'#ffd23f',r:800,d:'Double Rares and Ultra Rares.'},
+ {id:'t4',n:'Veteran Kira',lv:3,c:'#ffb37a',r:1300,d:'Ultra Rares and Illustration Rares.'},
+ {id:'t5',n:'Champion Orion',lv:4,c:'#c9a6ff',r:2200,d:'Special Illustration Rares and Mega Hyper Rares.'}];
+const LVPOOL=[['C','U'],['U','R','DR'],['DR','UR','R'],['UR','IR','DR','SIR'],['SIR','MHR','UR','MAR']];
+function npcDeck(lv){const sets=SETS.filter(s=>s.type!=='vintage');const mons=sets.flatMap(s=>LVPOOL[lv].flatMap(k=>(s.pools[k]||[]).filter(isMon)));const tr=sets.flatMap(s=>BYSET[s.id].filter(isTrainer));
+ const d=[];for(let i=0;i<15;i++)d.push(rnd(mons).id);for(let i=0;i<5;i++)d.push(rnd(tr).id);return d}
+const LOANERS=()=>BYSET.me1.filter(c=>isMon(c)&&c.k==='C').slice(0,15).map(c=>c.id);
+function ownedCount(id){return S.col[id]?.n||0}
+function deckList(){S.deck=(S.deck||[]).filter(id=>CARDS[id]);const cnt={};const out=[];for(const id of S.deck){cnt[id]=(cnt[id]||0)+1;if(cnt[id]<=ownedCount(id))out.push(id)}S.deck=out;return out}
+function autoDeck(){const own=Object.keys(S.col).filter(id=>CARDS[id]);const mons=own.filter(id=>isMon(CARDS[id])).sort((a,b)=>{const A=bst(CARDS[a]),B=bst(CARDS[b]);return(B.hp+B.a2)-(A.hp+A.a2)});const d=[];
+ for(const id of mons){for(let k=0;k<Math.min(2,ownedCount(id))&&d.length<15;k++)d.push(id);if(d.length>=15)break}
+ const tr=own.filter(id=>isTrainer(CARDS[id]));for(const id of tr){for(let k=0;k<Math.min(2,ownedCount(id))&&d.length<20;k++)d.push(id)}
+ for(const id of mons){if(d.length>=20)break;const have=d.filter(x=>x===id).length;if(have<ownedCount(id))d.push(id)}
+ S.deck=d;save()}
+let BTL=null,bdQ='';
+function renderBattle(){if(BTL&&BTL.live)return drawBoard();const dk=deckList();const need=Math.max(0,20-dk.length);S.beat=S.beat||{};
+ const own=Object.keys(S.col).filter(id=>CARDS[id]&&(isMon(CARDS[id])||isTrainer(CARDS[id]))).map(id=>CARDS[id]).filter(c=>!bdQ||c.nm.toLowerCase().includes(bdQ.toLowerCase())).sort((a,b)=>(isMon(b)-isMon(a))||((bst(b).hp+bst(b).a2)-(bst(a).hp+bst(a).a2)));
+ $('#main').innerHTML=`<h2 class="sec">Card Battles <small>Build a 20-card deck from your binder and take on the league ${capChip('battle')}</small></h2>
+ <div class="panel"><h3>How it works</h3><p class="note">Each player has an Active Pokémon and up to 3 on the Bench. Each turn you draw a card, may attach 1 Energy, play Trainers and Bench Pokémon, then attack. Attacks need Energy on that Pokémon. Knock out a Pokémon to take a prize (2 for an ex). First to 3 prizes wins. Weakness doubles damage. Rarer cards hit harder, so pulls matter here.</p></div>
+ <h2 class="sec">League ladder</h2><div class="ladder">${TRAINERS.map((t,i)=>{const open=i===0||S.beat[TRAINERS[i-1].id];return`<div class="panel lad${S.beat[t.id]?' won':''}"><div class="npch"><div class="ava" style="background:${t.c}">${t.n[0]}</div><div><b>${esc(t.n)}</b><div class="note">${esc(t.d)}</div></div></div><p class="note">Win: +${fmt(t.r)} coins${S.beat[t.id]?'':' · first win also gives a promo card'}</p>${open?`<button class="ybtn" data-act="bfight" data-t="${i}">${S.beat[t.id]?'Rematch':'Challenge'}</button>`:'<span class="chip">Beat the previous trainer first</span>'}</div>`}).join('')}</div>
+ <h2 class="sec">Your deck · ${dk.length}/20 <small>${need?`${need} loaner commons will fill the empty slots`:'Ready to battle'}</small></h2>
+ <div class="toolbar"><button class="ybtn" data-act="bauto">Auto-build best deck</button><button class="ghost" data-act="bclear">Clear deck</button><input id="bdq" placeholder="Search your cards" value="${esc(bdQ)}"></div>
+ <div class="deckg">${dk.map((id,i)=>{const c=CARDS[id];const b=bst(c);return`<button class="dk" data-act="bdel" data-i="${i}" title="Remove">${cardHTML(c)}<small>${isMon(c)?`${b.hp} HP · ${b.a2}`:esc(TFXD[trainerFx(c)].split(' ')[0])}</small></button>`}).join('')||'<p class="note">Empty. Use Auto-build or tap cards below.</p>'}</div>
+ <h2 class="sec">Your cards <small>Tap to add to your deck</small></h2><div class="deckg">${own.slice(0,200).map(c=>{const b=bst(c);const inD=dk.filter(x=>x===c.id).length;return`<button class="dk${inD>=ownedCount(c.id)?' used':''}" data-act="badd" data-c="${c.id}">${cardHTML(c)}<small>${isMon(c)?`${TYN[c.ty]||''} · ${b.hp} HP · ${b.a2}${b.ex?' · ex':''}`:'Trainer · '+esc(TFXD[trainerFx(c)])}</small>${inD?`<i class="dkn">${inD}/${ownedCount(c.id)}</i>`:''}</button>`}).join('')||'<p class="note">No Pokémon yet. Open some packs!</p>'}</div>`;
+ const q=$('#bdq');q.oninput=()=>{bdQ=q.value;renderBattle();const t=$('#bdq');t.focus();t.setSelectionRange(t.value.length,t.value.length)}}
+function mkSide(ids){const deck=ids.map(id=>CARDS[id]).filter(Boolean).sort(()=>Math.random()-.5);return{deck,hand:[],active:null,bench:[],prizes:0,disc:0}}
+const inst=c=>{const b=bst(c);return{c,b,hp:b.hp,en:0}};
+function drawN(s,n){for(let i=0;i<n;i++){if(!s.deck.length)return false;s.hand.push(s.deck.pop())}return true}
+function setup(s){let g=0;do{s.deck.push(...s.hand);s.hand=[];s.deck.sort(()=>Math.random()-.5);drawN(s,5);g++}while(!s.hand.some(isMon)&&g<20);
+ const best=s.hand.filter(isMon).sort((a,b)=>bst(b).hp-bst(a).hp)[0];s.hand.splice(s.hand.indexOf(best),1);s.active=inst(best)}
+function startFight(ti){let ids=deckList();if(ids.length<20)ids=[...ids,...LOANERS()].slice(0,20);if(!ids.some(id=>isMon(CARDS[id])))ids=LOANERS().concat(ids).slice(0,20);
+ const T=TRAINERS[ti];BTL={live:true,ti,T,me:mkSide(ids),op:mkSide(npcDeck(T.lv)),turn:'me',log:[`${T.n} wants to battle!`],attached:false,retreated:false,sel:null,first:true};
+ setup(BTL.me);setup(BTL.op);beginTurn('me');go('battle')}
+function blog(m){BTL.log.push(m);if(BTL.log.length>40)BTL.log.shift()}
+function beginTurn(who){BTL.turn=who;BTL.attached=false;BTL.retreated=false;BTL.extraEn=0;const s=BTL[who];if(!drawN(s,1)){blog(`${who==='me'?'You have':BTL.T.n+' has'} no cards left to draw.`);return finish(who==='me'?'op':'me')}}
+function canAttack(p,n){return p&&p.en>=(n===1?p.b.c1:p.b.c2)}
+function dmgOf(att,def,n){let d=n===1?att.b.a1:att.b.a2;if(WEAK[def.c.ty]===att.c.ty)d*=2;return d}
+function doAttack(side,n){const me=BTL[side],foe=BTL[side==='me'?'op':'me'];const a=me.active,d=foe.active;if(!canAttack(a,n))return;if(BTL.first&&side==='me'){blog('The player who goes first can’t attack on their first turn.');return drawBoard()}
+ const dmg=dmgOf(a,d,n);d.hp=Math.max(0,d.hp-dmg);blog(`${side==='me'?'Your':BTL.T.n+'’s'} ${a.c.nm} hits for ${dmg}${WEAK[d.c.ty]===a.c.ty?' (weakness!)':''}.`);tone(dmg>=150?140:220,0,.15,'square',.08);
+ if(d.hp<=0){const pr=d.b.ex?2:1;me.prizes+=pr;blog(`${d.c.nm} is knocked out! ${side==='me'?'You take':BTL.T.n+' takes'} ${pr} prize${pr>1?'s':''}.`);foe.active=null;foe.disc++;
+  if(me.prizes>=3)return finish(side);if(!foe.bench.length)return finish(side);
+  if(side==='me'){const nb=foe.bench.sort((x,y)=>y.hp-x.hp).shift();foe.active=nb;blog(`${BTL.T.n} sends out ${nb.c.nm}.`)}else{BTL.needPromote=true}}
+ endTurn(side)}
+function endTurn(side){if(!BTL.live)return;BTL.first=false;if(side==='me'){BTL.turn='op';drawBoard();setTimeout(aiTurn,650)}else{beginTurn('me');drawBoard()}}
+function aiTurn(){if(!BTL||!BTL.live)return;beginTurn('op');if(!BTL.live)return;const s=BTL.op;
+ for(const c of [...s.hand])if(isMon(c)&&s.bench.length<3){s.hand.splice(s.hand.indexOf(c),1);s.bench.push(inst(c));blog(`${BTL.T.n} benches ${c.nm}.`)}
+ for(const c of [...s.hand])if(isTrainer(c)){const fx=trainerFx(c);if(fx==='heal'&&s.active.hp<=s.active.b.hp-50||fx==='draw'||fx==='energy'){s.hand.splice(s.hand.indexOf(c),1);useTrainerFx(s,fx,c,'op')}}
+ const tgt=s.active.en<s.active.b.c2?s.active:(s.bench.find(p=>p.en<p.b.c2)||s.active);for(let i=0;i<1+BTL.extraEn;i++)tgt.en++;
+ if(canAttack(s.active,2)&&dmgOf(s.active,BTL.me.active,2)>=dmgOf(s.active,BTL.me.active,1))return doAttack('op',2);if(canAttack(s.active,1))return doAttack('op',1);blog(`${BTL.T.n} ends the turn.`);endTurn('op')}
+function useTrainerFx(s,fx,c,who){blog(`${who==='me'?'You play':BTL.T.n+' plays'} ${c.nm}: ${TFXD[fx]}.`);s.disc++;
+ if(fx==='heal')s.active.hp=Math.min(s.active.b.hp,s.active.hp+50);else if(fx==='draw')drawN(s,2);else if(fx==='energy')BTL.extraEn=(BTL.extraEn||0)+1;else if(fx==='switch'&&s.bench.length){const i=s.bench.reduce((bi,p,k,a)=>p.hp>a[bi].hp?k:bi,0);[s.active,s.bench[i]]=[s.bench[i],s.active]}}
+function finish(win){const T=BTL.T;BTL.live=false;BTL.over=win;S.games.battles++;S.beat=S.beat||{};
+ if(win==='me'){S.games.bwins=(S.games.bwins||0)+1;const first=!S.beat[T.id];S.beat[T.id]=1;const amt=gEarn('battle',T.r);bump('bwin');let promo=null;
+  if(first){const pool=PROMOS.mep||[];promo=rnd(pool);if(promo)addCard(promo)}BTL.res=`You beat ${T.n}! +${fmt(amt)} coins${promo?` and a promo card: ${promo.nm}`:''}.`;SFX.big()}
+ else{const amt=gEarn('battle',60);BTL.res=`${T.n} wins this time. +${amt} coins for playing.`;SFX.bad()}save();renderCoins();drawBoard()}
+function pHTML(p,o={}){if(!p)return'<div class="bslot empty"></div>';const pct=p.hp/p.b.hp*100;return`<div class="bslot${o.act?' act':''}${o.sel?' sel':''}" ${o.attr||''}>${cardHTML(p.c)}<div class="bhp"><i style="width:${pct}%;background:${pct>50?'#5ee08a':pct>25?'#ffd23f':'#ff6b6b'}"></i></div><div class="bmeta"><b>${p.hp}/${p.b.hp}</b><span class="ben">${p.en?`${p.en} Energy`:'no Energy'}</span></div></div>`}
+function drawBoard(){if(view!=='battle')return;const B0=BTL,me=B0.me,op=B0.op,myT=B0.turn==='me'&&B0.live&&!B0.needPromote;const a=me.active;
+ $('#main').innerHTML=`<div class="board"><div class="bside op"><div class="binfo"><b>${esc(B0.T.n)}</b><span>Prizes ${op.prizes}/3 · Hand ${op.hand.length} · Deck ${op.deck.length}</span></div>
+  <div class="brow">${pHTML(op.active,{act:1})}<span class="bsep"></span>${op.bench.map(p=>pHTML(p)).join('')}${'<div class="bslot empty"></div>'.repeat(3-op.bench.length)}</div></div>
+ <div class="bmid"><div class="blog" id="blogb">${B0.log.map(esc).join('<br>')}</div>
+  ${B0.live?`<div class="bacts">${B0.needPromote?'<b>Pick a Benched Pokémon to become Active</b>':myT&&a?`<button class="ybtn" data-act="batk" data-n="1" ${canAttack(a,1)&&!B0.first?'':'disabled'}>${esc(a.c.nm.split(' ').slice(-2).join(' '))}: Quick Hit ${a.b.a1} · ${a.b.c1} Energy</button><button class="ybtn" data-act="batk" data-n="2" ${canAttack(a,2)&&!B0.first?'':'disabled'}>Big Attack ${a.b.a2} · ${a.b.c2} Energy</button><button class="ghost" data-act="bret" ${me.bench.length&&a.en>=1&&!B0.retreated?'':'disabled'}>Retreat · 1 Energy</button><button class="ghost" data-act="bend">End turn</button>`:`<span class="note">${B0.T.n} is thinking…</span>`}<button class="lnk" data-act="bquit">Forfeit</button></div>`:`<div class="bacts"><b>${esc(B0.res||'')}</b><button class="ybtn" data-act="bback">Back to the league</button></div>`}
+  ${myT?`<p class="note" style="margin:4px 0 0">${B0.attached&&!B0.extraEn?'Energy attached this turn.':`Tap one of your Pokémon to attach Energy${B0.extraEn?` (${1+B0.extraEn-(B0.attached?1:0)} left)`:''}.`} Tap a Pokémon in your hand to Bench it, or a Trainer to play it.</p>`:''}</div>
+ <div class="bside me"><div class="brow">${pHTML(me.active,{act:1,attr:'data-act="ben" data-w="a"'})}<span class="bsep"></span>${me.bench.map((p,i)=>pHTML(p,{attr:`data-act="ben" data-w="${i}" data-bench="1"`})).join('')}${'<div class="bslot empty"></div>'.repeat(3-me.bench.length)}</div>
+  <div class="binfo"><b>You</b><span>Prizes ${me.prizes}/3 · Deck ${me.deck.length}</span></div></div>
+ <div class="bhand">${me.hand.map((c,i)=>`<button class="bh" data-act="bplay" data-i="${i}" ${myT?'':'disabled'}>${cardHTML(c)}<small>${isMon(c)?`${bst(c).hp} HP`:esc(TFXD[trainerFx(c)])}</small></button>`).join('')}</div></div>`;
+ const l=$('#blogb');if(l)l.scrollTop=l.scrollHeight}
+const BACT={
+ bfight:a=>startFight(+a.dataset.t),bauto:()=>{autoDeck();renderBattle()},bclear:()=>{S.deck=[];save();renderBattle()},
+ badd:a=>{const id=a.dataset.c;const dk=deckList();if(dk.length>=20)return toast('Your deck already has 20 cards');if(dk.filter(x=>x===id).length>=ownedCount(id))return toast('You don’t own another copy');S.deck.push(id);save();renderBattle()},
+ bdel:a=>{S.deck.splice(+a.dataset.i,1);save();renderBattle()},
+ batk:a=>{if(BTL?.turn==='me')doAttack('me',+a.dataset.n)},bend:()=>{if(BTL?.turn!=='me')return;blog('You end your turn.');endTurn('me')},
+ bret:()=>{const me=BTL.me;if(!me.bench.length||me.active.en<1||BTL.retreated)return;me.active.en--;BTL.retreated=true;BTL.sel='ret';blog('Pick a Benched Pokémon to switch in.');drawBoard()},
+ ben:a=>{const me=BTL.me,w=a.dataset.w;if(BTL.needPromote||BTL.sel==='ret'){if(w==='a')return;const i=+w;const p=me.bench.splice(i,1)[0];if(me.active)me.bench.push(me.active);me.active=p;blog(`You send out ${p.c.nm}.`);
+   BTL.needPromote=false;BTL.sel=null;return drawBoard()}
+  if(BTL.turn!=='me')return;const left=1+(BTL.extraEn||0)-(BTL.attached?1:0);if(left<=0)return toast('Only one Energy per turn');const p=w==='a'?me.active:me.bench[+w];p.en++;if(!BTL.attached)BTL.attached=true;else BTL.extraEn--;tone(880,0,.08,'triangle',.06);drawBoard()},
+ bplay:a=>{const me=BTL.me;const i=+a.dataset.i;const c=me.hand[i];if(isMon(c)){if(me.bench.length>=3)return toast('Your Bench is full (3)');me.hand.splice(i,1);me.bench.push(inst(c));blog(`You bench ${c.nm}.`)}else{me.hand.splice(i,1);useTrainerFx(me,trainerFx(c),c,'me')}drawBoard()},
+ bquit:()=>{if(BTL?.live){blog('You forfeit.');finish('op')}},bback:()=>{BTL=null;renderBattle()}};
+Object.assign(ACT,BACT);
+
+/* ================= online: accounts on any device, leaderboards, feed, trades ================= */
+// Talks to a Supabase project through a few database functions (see supabase-setup.sql in the repo).
+// Accounts are a trainer name + password; no email needed. Until SUPA is filled in, everything else still works offline.
+const SUPA={url:'',key:''};
+const ONLINE=()=>/^https:\/\//.test(SUPA.url)&&SUPA.key.length>20;
+async function rpc(fn,args){const r=await fetch(`${SUPA.url}/rest/v1/rpc/${fn}`,{method:'POST',headers:{apikey:SUPA.key,'Content-Type':'application/json'},body:JSON.stringify(args||{})});
+ const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch(e){}if(!r.ok){const m=j&&(j.message||j.hint||j.details)||`Server error ${r.status}`;throw new Error(m)}return j}
+const CL=()=>ME&&ME.cloud;
+const weekKey=()=>Math.floor((Date.now()/DAYMS+3)/7);
+function cloudStats(){const best=(S.stats.best||[])[0];const have=Object.entries(S.col).map(([id,e])=>CARDS[id]&&e.n>0?CARDS[id]:null).filter(c=>c&&c.p>=100).sort((a,b)=>b.p-a.p).slice(0,300).map(c=>c.id);
+ const w=S.wk&&S.wk.k===weekKey()?S.wk:null;const bw=S.bestwk&&S.bestwk.k===weekKey()?S.bestwk:null;
+ return{value:colValue(),packs:S.stats.packs,cards:Object.keys(S.col).length,color:ME.color,best:best?{cid:best.id,v:CARDS[best.id]?.p||0}:null,
+  week:w?{k:w.k,score:w.score,opened:w.opened}:null,bestwk:bw,show:(S.show||[]).map(k=>{if(k.startsWith('slab:')){const s=(S.slabs||[]).find(x=>'slab:'+x.id===k);return s?{cid:s.cid,g:s.g}:null}return{cid:k}}).filter(Boolean),have,slabs:(S.slabs||[]).length}}
+let cloudT=null,cloudBusy=false,cloudErr=0;
+function cloudQueue(ms=6000){if(!ONLINE()||!CL())return;clearTimeout(cloudT);cloudT=setTimeout(cloudSave,ms)}
+async function cloudSave(){if(!ONLINE()||!CL()||cloudBusy)return;cloudBusy=true;try{S.savedAt=S.savedAt||Date.now();await rpc('pc_save',{p_token:ME.cloud.token,p_save:JSON.stringify(S),p_saved_at:S.savedAt,p_stats:cloudStats()});ME.cloud.at=Date.now();saveAcc();cloudErr=0}
+ catch(e){cloudErr++;if(/session/i.test(e.message)){toast('Your online login expired. Log in again from your profile.');delete ME.cloud;saveAcc()}}finally{cloudBusy=false}}
+const onlinePush=()=>cloudQueue(4000);
+addEventListener('pagehide',()=>{if(ONLINE()&&CL()&&cloudT){clearTimeout(cloudT);try{fetch(`${SUPA.url}/rest/v1/rpc/pc_save`,{method:'POST',keepalive:true,headers:{apikey:SUPA.key,'Content-Type':'application/json'},body:JSON.stringify({p_token:ME.cloud.token,p_save:JSON.stringify(S),p_saved_at:S.savedAt||Date.now(),p_stats:cloudStats()})})}catch(e){}}});
+async function cloudBoot(){if(!ONLINE()||!CL())return;try{const j=await rpc('pc_load',{p_token:ME.cloud.token});if(j&&j.save&&(+j.saved_at||0)>(S.savedAt||0)+2000){noSave=true;localStorage.setItem(KEY,j.save);sessionStorage.setItem('pcs_cloudmsg','1');location.reload();return}
+  cloudSave();processTrades(true)}catch(e){if(/session/i.test(e.message)){delete ME.cloud;saveAcc();toast('Your online login expired. Log in again from your profile.')}}}
+function feedPost(c,label,value){if(!ONLINE()||!CL())return;rpc('pc_post',{p_token:ME.cloud.token,p_card:c.id,p_label:label,p_value:Math.round(value)}).catch(()=>{})}
+
+/* ---- online login / sign-up (used by the login screen and the profile) ---- */
+function onlineForm(mode,fromProfile){const su=mode==='signup';
+ const h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:30px">${su?'Create an online account':'Log in online'}</h2>
+ <p class="note">${su?'Pick a trainer name and password. Use them to log in on any phone or computer, and your progress follows you. Friends can see your name, collection value and showcase on the leaderboards.':'Log in with your online trainer name and password to load your progress on this device.'}${fromProfile&&su?' Your current progress is uploaded to it.':''}</p>
+ <label class="fl">Trainer name<input id="on-n" maxlength="20" autocomplete="username" value="${fromProfile&&su?esc(ME.name):''}"></label><label class="fl">Password<input id="on-p" type="password" autocomplete="${su?'new-password':'current-password'}" maxlength="64"></label>
+ ${su?'<p class="note">Don’t use a password you use anywhere else. There is no password reset, so remember it.</p>':''}
+ <p class="note" id="on-err" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="on-go">${su?'Create account':'Log in'}</button><button class="ghost" id="on-sw">${su?'I already have one':'Create a new one'}</button><button class="ghost" id="on-back">Back</button></div>`;
+ if(fromProfile){$('#confc').innerHTML=h;$('#m-confirm').classList.add('on')}else{$('#loginc').innerHTML=h;$('#m-login').classList.add('on')}
+ $('#on-sw').onclick=()=>onlineForm(su?'login':'signup',fromProfile);$('#on-back').onclick=()=>fromProfile?closeModal('m-confirm'):showLogin();
+ const go_=async()=>{const n=$('#on-n').value.trim(),p=$('#on-p').value;const err=t=>{$('#on-err').textContent=t;SFX.bad()};if(n.length<2)return err('Your trainer name needs at least 2 characters.');if(p.length<4)return err('Your password needs at least 4 characters.');
+  $('#on-go').disabled=true;$('#on-err').textContent='Connecting…';try{const j=await rpc(su?'pc_signup':'pc_login',{p_name:n,p_pass:p});await onlineDone(j,su,fromProfile)}catch(e){err(e.message.includes('Failed to fetch')?'Couldn’t reach the server. Check your internet connection.':e.message);$('#on-go').disabled=false}};
+ $('#on-go').onclick=go_;$('#on-p').onkeydown=e=>{if(e.key==='Enter')go_()};$('#on-n').focus()}
+async function onlineDone(j,signup,fromProfile){const cloud={id:j.id,token:j.token,name:j.name,at:Date.now()};
+ if(fromProfile){ME.cloud=cloud;saveAcc();if(signup){await cloudSave();closeModal('m-confirm');toast('Online account created. Your progress now syncs.');renderView();return}
+  if(j.save){closeModal('m-confirm');confirmBox(`<h3 class="disp" style="font-size:24px">Use your online progress?</h3><p class="note">Your online account <b>${esc(j.name)}</b> has saved progress. Loading it replaces what <b>${esc(ME.name)}</b> has on this device.</p>`,()=>{noSave=true;localStorage.setItem(KEY,j.save);location.reload()},'Load online progress');return}
+  await cloudSave();closeModal('m-confirm');toast('Logged in. Your progress now syncs.');renderView();return}
+ let a=ACC.list.find(x=>x.cloud&&x.cloud.id===j.id);
+ if(!a){const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);a={id,name:j.name,color:AVC[ACC.list.length%AVC.length],created:Date.now()};ACC.list.push(a)}
+ a.cloud=cloud;if(j.save)try{localStorage.setItem('pokecoin_acct_'+a.id,j.save)}catch(e){}saveAcc();login(a)}
+function onlinePanel(){if(!ONLINE())return`<div class="panel"><h3>Online account</h3><p class="note">Online accounts aren’t switched on for this copy of the game yet.</p></div>`;
+ const c=CL();return`<div class="panel"><h3>Online account</h3>${c?`<p class="note">Logged in online as <b>${esc(c.name)}</b>. Your progress syncs automatically, so you can log in on any device.${c.at?` Last synced ${esc(new Date(c.at).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}))}.`:''}</p><div class="acts" style="justify-content:flex-start"><button class="ghost" id="on-sync">Sync now</button><button class="ghost" id="on-out">Unlink from this device</button></div>`
+ :`<p class="note">Create an online account to keep your progress on any device, show up on the leaderboards, and trade with friends.</p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="on-su">Create online account</button><button class="ghost" id="on-li">Log in to an existing one</button></div>`}</div>`}
+function bindOnlinePanel(){const b=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};b('on-su',()=>onlineForm('signup',true));b('on-li',()=>onlineForm('login',true));
+ b('on-sync',async()=>{await cloudSave();toast(cloudErr?'Sync failed. Check your connection.':'Synced');renderProfile()});b('on-out',()=>confirmBox(`<h3 class="disp" style="font-size:24px">Unlink online account?</h3><p class="note">Progress stays on this device and online, but stops syncing here.</p>`,()=>{delete ME.cloud;saveAcc();closeModal('m-confirm');renderProfile()},'Unlink'))}
+
+/* ---- weekly challenge (works offline; scores go on the leaderboard when online) ---- */
+function wkState(){const k=weekKey();if(!S.wk||S.wk.k!==k)S.wk={k,left:10,score:0,opened:0,best:null};return S.wk}
+function wkSet(){const m=SETS.filter(s=>s.type!=='vintage');return m[Math.floor(hash('week:'+weekKey())*m.length)]}
+function wkPanel(){const w=wkState(),set=wkSet();const ends=((weekKey()+1)*7-3)*DAYMS-Date.now();
+ return`<div class="panel wkp"><h3>Weekly Challenge: ${esc(set.name)}</h3><p class="note">Everyone gets the same 10 free ${esc(set.name)} packs this week. Your score is the total value of what you pull. You keep the cards. Ends in ${Math.floor(ends/DAYMS)}d ${Math.floor(ends%DAYMS/36e5)}h.</p>
+ <div class="kpis" style="margin:8px 0"><div class="kpi"><span>Your score</span><b>${fmt(w.score)}</b></div><div class="kpi"><span>Packs left</span><b>${w.left}/10</b></div>${w.best&&CARDS[w.best.cid]?`<div class="kpi"><span>Best pull</span><b style="font-size:16px">${esc(CARDS[w.best.cid].nm)}</b></div>`:''}</div>
+ ${w.left?`<button class="ybtn" data-act="wkopen">Open ${w.left} challenge pack${w.left>1?'s':''}</button>`:'<span class="chip ok">✓ Done for this week</span>'}</div>`}
+function wkOpen(){const w=wkState();if(!w.left)return;const set=wkSet();for(let i=0;i<w.left;i++)queue.push('wk:'+set.id);w.left=0;save();$('#m-open').classList.add('on');document.body.style.overflow='hidden';document.activeElement?.blur?.();if(!cur)nextPack()}
+
+/* ---- friends page ---- */
+let FR={tab:'board',board:null,feed:null,trades:null,err:'',sort:'value',nt:null};
+async function frLoad(){if(!ONLINE())return;try{const [b,f]=await Promise.all([rpc('pc_board',{}),rpc('pc_feed',{})]);FR.board=b||[];FR.feed=f||[];if(CL())FR.trades=await rpc('pc_trades',{p_token:ME.cloud.token})||[];FR.err=''}catch(e){FR.err=e.message.includes('Failed to fetch')?'Couldn’t reach the server.':e.message}if(view==='friends')renderFriends(true)}
+function renderFriends(noload){if(!noload)frLoad();const on=ONLINE(),c=CL();
+ const tabs={board:'Leaderboards',feed:'Pull feed',trades:'Trades'};
+ let body='';
+ if(!on)body=`<div class="panel"><h3>Online features are almost ready</h3><p class="note">Leaderboards, the pull feed and trading with friends turn on once this copy of the game is connected to its online database.</p></div>`;
+ else if(!c)body=`<div class="panel"><h3>Join the online league</h3><p class="note">Create a free online trainer account (just a name and password) to show up on the leaderboards, see your friends’ pulls and trade cards with them. It also lets you log in on any device.</p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="fr-su">Create online account</button><button class="ghost" id="fr-li">Log in</button></div></div>`;
+ else if(FR.err)body=`<div class="panel"><p class="note">${esc(FR.err)}</p><button class="ghost" id="fr-re">Try again</button></div>`;
+ else if(!FR.board)body='<p class="note">Loading…</p>';
+ else body=FR.tab==='board'?boardHTML():FR.tab==='feed'?feedHTML():tradesHTML();
+ $('#main').innerHTML=`<h2 class="sec">Friends <small>${c?`Online as ${esc(c.name)}`:'Leaderboards, pull feed and trades'}</small></h2>${wkPanel()}
+ ${on&&c?`<div class="toolbar"><div class="seg">${Object.entries(tabs).map(([k,l])=>`<button data-act="frtab" data-t="${k}" class="${FR.tab===k?'on':''}">${l}${k==='trades'&&FR.trades?.some(t=>t.status==='pending'&&t.to_id===c.id)?' •':''}</button>`).join('')}</div><button class="ghost" data-act="frref">Refresh</button></div>`:''}${body}`;
+ const b=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};b('fr-su',()=>onlineForm('signup',true));b('fr-li',()=>onlineForm('login',true));b('fr-re',()=>renderFriends())}
+const pname=p=>esc(p.name)+(CL()&&p.id===ME.cloud.id?' <span class="chip">you</span>':'');
+function boardHTML(){const B=FR.board;const wk=weekKey();const boards=[
+ ['value','Collection value',p=>p.stats?.value||0,v=>fmt(v)],['packs','Packs opened',p=>p.stats?.packs||0,v=>fmt(v)],
+ ['week','Weekly Challenge',p=>p.stats?.week?.k===wk?p.stats.week.score:0,v=>fmt(v)],['bestwk','Best pull this week',p=>p.stats?.bestwk?.k===wk?p.stats.bestwk.v:0,(v,p)=>`${esc(CARDS[p.stats.bestwk.cid]?.nm||'')} · ${fmt(v)}`]];
+ const cur_=boards.find(b=>b[0]===FR.sort)||boards[0];const rows=B.map(p=>({p,v:cur_[2](p)})).filter(r=>r.v>0).sort((a,b)=>b.v-a.v).slice(0,50);
+ return`<div class="toolbar"><div class="seg">${boards.map(b=>`<button data-act="frsort" data-s="${b[0]}" class="${FR.sort===b[0]?'on':''}">${b[1]}</button>`).join('')}</div></div>
+ <div class="panel"><table class="lb"><tbody>${rows.map((r,i)=>`<tr class="${CL()&&r.p.id===ME.cloud.id?'me':''}"><td class="n">${i<3?['🥇','🥈','🥉'][i]:i+1}</td><td><button class="lnk" data-act="frp" data-p="${r.p.id}"><span class="dot" style="background:${esc(r.p.stats?.color||'#9ad0ff')}"></span>${pname(r.p)}</button></td><td class="n">${cur_[3](r.v,r.p)}</td></tr>`).join('')||'<tr><td class="note">Nobody on this board yet.</td></tr>'}</tbody></table></div>`}
+function feedHTML(){const F=FR.feed||[];return`<div class="panel feed">${F.length?F.map(f=>{const c=CARDS[f.card];return`<div class="fi">${c?cardHTML(c,{attr:`data-cid="${c.id}"`}):''}<div><b>${esc(f.name)}</b> pulled <b>${esc(c?.nm||'a card')}</b>${f.label?` <span class="chip">${esc(f.label)}</span>`:''}<div class="note">${fmt(f.value)} coins · ${esc(ago(f.at))}</div></div></div>`}).join(''):'<p class="note">No big pulls yet. Anything worth 2,500+ coins shows up here.</p>'}</div>`}
+const ago=t=>{const s=(Date.now()-Date.parse(t))/1000;return s<60?'just now':s<3600?`${Math.floor(s/60)} min ago`:s<86400?`${Math.floor(s/3600)}h ago`:`${Math.floor(s/86400)}d ago`};
+function showPlayer(id){const p=(FR.board||[]).find(x=>x.id===id);if(!p)return;const st=p.stats||{};const items=(st.show||[]).map(x=>CARDS[x.cid]?x.g?{slab:{cid:x.cid,g:x.g}}:{c:CARDS[x.cid]}:null).filter(Boolean);const me=CL()&&id===ME.cloud.id;
+ $('#confc').innerHTML=`<h3 class="disp" style="font-size:26px">${esc(p.name)}</h3><div class="kpis" style="margin:8px 0"><div class="kpi"><span>Collection</span><b>${fmt(st.value||0)}</b></div><div class="kpi"><span>Packs</span><b>${fmt(st.packs||0)}</b></div><div class="kpi"><span>Cards</span><b>${fmt(st.cards||0)}</b></div></div><h3>Showcase</h3>${showcaseHTML(items)}
+ <div class="acts" style="justify-content:flex-start;margin-top:12px">${me?'':`<button class="ybtn" data-act="frnt" data-p="${p.id}">Propose a trade</button>`}<button class="ghost" data-close="m-confirm">Close</button></div>`;$('#m-confirm').classList.add('on');$('#m-confirm .mbox').style.maxWidth='760px'}
+
+/* ---- trades between players ---- */
+// Your offered cards and coins are held (taken out of your binder) while the offer is open. If it is declined or cancelled, you get them back.
+const tcards=l=>(l||[]).map(id=>CARDS[id]).filter(Boolean);
+const tval=o=>tcards(o.cards).reduce((a,c)=>a+c.p,0)+(o.coins||0);
+function takeCard(id){const e=S.col[id];if(!e||e.n<1)return false;if(e.n-e.rh<=0)e.rh--;e.n--;if(e.n<=0)delete S.col[id];return true}
+function tradesHTML(){const T=FR.trades||[],me=ME.cloud.id;const side=(o,lab)=>`<div class="tside"><small>${lab}</small><div class="tcards">${tcards(o.cards).map(c=>cardHTML(c,{attr:`data-cid="${c.id}"`})).join('')}${o.coins?`<span class="chip"><span class="coin s"></span> ${fmt(o.coins)}</span>`:''}</div><span class="note">worth ${fmt(tval(o))}</span></div>`;
+ const st={pending:'Waiting',accepted:'Accepted',declined:'Declined',cancelled:'Cancelled',done:'Completed',closed:'Declined'};
+ return`<div class="panel"><p class="note">Open a player from the leaderboard and choose “Propose a trade”. Cards and coins you offer are held until the trade is accepted, declined or cancelled.</p></div>${T.length?T.map(t=>{const out=t.from_id===me;return`<div class="panel trd"><div class="trh"><b>${out?`To ${esc(t.to_name)}`:`From ${esc(t.from_name)}`}</b><span class="chip">${st[t.status]||t.status}</span><span class="note">${esc(ago(t.created_at))}</span></div>
+ <div class="tgrid">${side(t.give,out?'You give':'You get')}${side(t.want,out?'You get':'You give')}</div>
+ ${t.status==='pending'?out?`<button class="ghost" data-act="trcan" data-t="${t.id}">Cancel offer</button>`:`<button class="ybtn" data-act="tracc" data-t="${t.id}">Accept</button> <button class="ghost" data-act="trdec" data-t="${t.id}">Decline</button>`:''}</div>`}).join(''):'<p class="note">No trades yet.</p>'}`}
+function newTrade(pid){const p=(FR.board||[]).find(x=>x.id===pid);if(!p)return;FR.nt={p,want:[],give:[],coins:0,q:''};closeModal('m-confirm');drawNewTrade()}
+function drawNewTrade(){const N=FR.nt;const theirs=tcards(N.p.stats?.have);const mine=Object.entries(S.col).map(([id,e])=>CARDS[id]&&e.n>0?CARDS[id]:null).filter(Boolean).filter(c=>!N.q||c.nm.toLowerCase().includes(N.q.toLowerCase())).sort((a,b)=>b.p-a.p).slice(0,120);
+ const wv=N.want.reduce((a,id)=>a+(CARDS[id]?.p||0),0),gv=N.give.reduce((a,id)=>a+(CARDS[id]?.p||0),0)+N.coins;
+ $('#tradec').innerHTML=`<h3 class="disp" style="font-size:24px">Trade with ${esc(N.p.name)}</h3><p class="note">Pick what you want from their binder and what you’ll give. They decide whether to accept.</p>
+ <div class="tbar"><span>You get <b>${fmt(wv)}</b></span><span>You give <b>${fmt(gv)}</b></span></div>
+ <h4>Their cards (worth 100+ coins)</h4><div class="tpick">${theirs.map(c=>`<button class="${N.want.includes(c.id)?'on':''}" data-tw="${c.id}">${cardHTML(c)}<small>${esc(c.nm)} · ${fmt(c.p)}</small></button>`).join('')||'<p class="note">They have no cards worth 100+ coins yet.</p>'}</div>
+ <h4>Your cards</h4><input id="ntq" placeholder="Search your cards" value="${esc(N.q)}"><div class="tpick">${mine.map(c=>`<button class="${N.give.includes(c.id)?'on':''}" data-tg="${c.id}">${cardHTML(c)}<small>${esc(c.nm)} · ${fmt(c.p)}</small></button>`).join('')}</div>
+ <label class="fl">Add coins<input id="ntc" type="number" min="0" max="${S.coins}" value="${N.coins}"></label>
+ <div class="acts" style="justify-content:flex-start;margin-top:10px"><button class="ybtn" id="ntsend" ${N.want.length&&(N.give.length||N.coins)?'':'disabled'}>Send offer</button><button class="ghost" data-close="m-trade">Cancel</button></div>`;
+ $('#m-trade').classList.add('on');
+ $$('#tradec [data-tw]').forEach(b=>b.onclick=()=>{const id=b.dataset.tw;N.want=N.want.includes(id)?N.want.filter(x=>x!==id):[...N.want,id];drawNewTrade()});
+ $$('#tradec [data-tg]').forEach(b=>b.onclick=()=>{const id=b.dataset.tg;N.give=N.give.includes(id)?N.give.filter(x=>x!==id):[...N.give,id];drawNewTrade()});
+ const q=$('#ntq');q.oninput=()=>{N.q=q.value;const y=$('#m-trade').scrollTop;drawNewTrade();$('#m-trade').scrollTop=y;const t=$('#ntq');t.focus();t.setSelectionRange(t.value.length,t.value.length)};
+ $('#ntc').onchange=e=>{N.coins=Math.max(0,Math.min(S.coins,Math.floor(+e.target.value||0)));drawNewTrade()};$('#ntsend').onclick=sendTrade}
+async function sendTrade(){const N=FR.nt;if(!N)return;const give={cards:[...N.give],coins:N.coins},want={cards:[...N.want]};if(S.coins<give.coins)return toast('Not enough coins');
+ for(const id of give.cards)if(!S.col[id])return toast('You no longer have one of those cards');
+ give.cards.forEach(takeCard);S.coins-=give.coins;saveNow();renderCoins();
+ try{await rpc('pc_trade_send',{p_token:ME.cloud.token,p_to:N.p.id,p_give:give,p_want:want});closeModal('m-trade');toast('Offer sent. Your cards are held until they answer.');FR.tab='trades';await cloudSave();frLoad()}
+ catch(e){give.cards.forEach(id=>addCard(CARDS[id]));S.coins+=give.coins;save();renderCoins();toast('Couldn’t send: '+e.message)}}
+async function tradeSet(id,status){return!!(await rpc('pc_trade_set',{p_token:ME.cloud.token,p_id:+id,p_status:status}))}
+async function acceptTrade(id){const t=(FR.trades||[]).find(x=>x.id==id);if(!t)return;for(const cid of t.want.cards)if(!S.col[cid])return toast(`You don’t have ${CARDS[cid]?.nm||'a wanted card'} any more`);
+ t.want.cards.forEach(takeCard);let ok=false;try{ok=await tradeSet(id,'accepted')}catch(e){}
+ if(!ok){t.want.cards.forEach(c=>addCard(CARDS[c]));save();toast('That offer isn’t available any more');return frLoad()}
+ tcards(t.give.cards).forEach(c=>addCard(c));if(t.give.coins)S.coins+=t.give.coins;bump('trade');SFX.hit();saveNow();renderCoins();toast('Trade complete!');await cloudSave();frLoad()}
+async function processTrades(quiet){if(!ONLINE()||!CL())return;let T;try{T=await rpc('pc_trades',{p_token:ME.cloud.token})||[]}catch(e){return}const me=ME.cloud.id;let n=0;
+ for(const t of T){if(t.from_id!==me)continue;
+  if(t.status==='accepted'&&await tradeSet(t.id,'done').catch(()=>false)){tcards(t.want.cards).forEach(c=>addCard(c));bump('trade');n++;toast(`${t.to_name} accepted your trade!`)}
+  else if(t.status==='declined'&&await tradeSet(t.id,'closed').catch(()=>false)){tcards(t.give.cards).forEach(c=>addCard(c));S.coins+=t.give.coins||0;toast(`${t.to_name} declined your trade. Your cards are back.`)}}
+ if(T.some(t=>t.to_id===me&&t.status==='pending')&&quiet)toast('You have a trade offer waiting in Friends');
+ saveNow();renderCoins();if(n)cloudSave();FR.trades=T}
+async function cancelTrade(id){const t=(FR.trades||[]).find(x=>x.id==id);if(!t)return;let ok=false;try{ok=await tradeSet(id,'cancelled')}catch(e){}if(!ok)return toast('Couldn’t cancel. It may already be answered.'),frLoad();
+ tcards(t.give.cards).forEach(c=>addCard(c));S.coins+=t.give.coins||0;saveNow();renderCoins();toast('Offer cancelled. Your cards are back.');await cloudSave();frLoad()}
+Object.assign(ACT,{frtab:a=>{FR.tab=a.dataset.t;renderFriends(true)},frref:()=>{FR.board=null;renderFriends()},frsort:a=>{FR.sort=a.dataset.s;renderFriends(true)},frp:a=>showPlayer(a.dataset.p),
+ trcan:a=>cancelTrade(a.dataset.t),tracc:a=>acceptTrade(a.dataset.t),trdec:async a=>{try{await tradeSet(a.dataset.t,'declined')}catch(e){}frLoad()},wkopen:()=>wkOpen()});
+document.addEventListener('click',e=>{const b=e.target.closest('#m-confirm [data-act="frnt"]');if(b)newTrade(b.dataset.p)});
 
 /* ================= boot ================= */
 {let ref=0;const OLDK={};for(const [s,rows] of Object.entries(typeof OLDDB!=='undefined'?OLDDB:{}))for(const [n,k] of rows)OLDK[`${s}-${n}`]=k;
@@ -1127,7 +1714,7 @@ setInterval(passiveTick,15e3);
  S.inv=S.inv.filter(it=>{if(BYSET[it.s]&&PRODUCTS[it.pid])return true;ref+=PRODUCTS[it.pid]?.price||0;return false});
  for(const k in S.stats.bySet)if(!SETBY[k])delete S.stats.bySet[k];S.stats.best=(S.stats.best||[]).filter(b=>CARDS[b.id]);
  if(ref){S.coins+=ref;migrated+=ref;save()}}
-passiveTick();renderCoins();setMe();go('sets');if(!ME)showLogin();
+passiveTick();renderCoins();setMe();go('sets');if(!ME)showLogin();musicSync();cloudBoot();try{if(sessionStorage.getItem('pcs_cloudmsg')){sessionStorage.removeItem('pcs_cloudmsg');setTimeout(()=>toast('Loaded your latest progress from your online account'),600)}}catch(e){}
 if(migrated)toast(`Save updated: cards and sealed product from retired sets were refunded (+${fmt(migrated)} coins)`);
 }
 </script>
