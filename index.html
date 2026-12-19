@@ -387,7 +387,9 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
 .gauge .gn{position:absolute;top:-2px;bottom:-2px;width:5px;margin-left:-2px;background:#fff;border-radius:3px;box-shadow:0 0 8px #fff}.gauge .gn.hot{background:var(--red)}
 .slab.gA .slab-g b{color:#ff5d6c}
 
-.rring{position:absolute;width:32px;height:32px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 10px rgba(255,200,61,.7);pointer-events:none;z-index:4}.rring.in{border-color:var(--green);box-shadow:0 0 14px rgba(34,197,94,.9)}
+.rring{position:absolute;width:60px;height:60px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 10px rgba(255,200,61,.7);pointer-events:none;z-index:4}.rring.in{border-color:var(--green);box-shadow:0 0 14px rgba(34,197,94,.9)}
+
+.rring.near{border-color:#ffb35c}
 
 .slabg,.showg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .grq{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.grqi{display:flex;gap:10px;align-items:center;padding:10px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.grqi .card{width:64px;flex:none}
@@ -1146,17 +1148,17 @@ function nearLine(f,x,y,r){const W=r.width,H=r.height;const px=x/100*W,py=y/100*
 
 /* ---- restoration: keep your tool inside the moving ring ---- */
 function startRestore(){const b=benchOf(wsel);if(!b)return;const f=b.cd.fl.find(x=>(x.t==='white'||x.t==='ding')&&x.f);if(!f)return toast('Inspect the card to find whitening or dings first');stopWork();wmode='rest';
- $('#wgame').innerHTML=`<div class="wg"><p class="note"><b>Restoring: ${esc(FLT[f.t].n)}.</b> Hold down inside the gold ring and follow it as it drifts. Progress fills while you stay inside. Slip outside while holding and the slip bar rises; if it fills, you’ll ding the card. Let go any time to rest.</p>
+ $('#wgame').innerHTML=`<div class="wg"><p class="note"><b>Restoring: ${esc(FLT[f.t].n)}.</b> Hold down inside the gold ring and follow it as it drifts. Progress fills while you stay inside. Being just outside the ring is safe, but straying far while holding raises the slip bar; if it fills, you’ll ding the card. Let go any time to rest.</p>
  <div class="wgb"><div class="wbig lamp">${wcardHTML(b).replace('id="wcard"','id="wcard2"')}</div><div style="min-width:160px"><div class="note">Progress</div><div class="pbar"><i id="wpg" style="background:var(--gold)"></i></div><div class="note" style="margin-top:8px">Slip</div><div class="pbar"><i id="wsl" class="hot"></i></div><button class="lnk" data-act="wcleandone" style="margin-top:10px">Stop</button></div></div></div>`;
  const box=$('#wcard2');box.insertAdjacentHTML('beforeend','<div class="rring" id="rring"></div>');const ring=$('#rring');box.style.touchAction='none';
- let down=false,px=-1,py=-1,prog=0,slip=0,t0=performance.now(),last=t0;const R=16;
+ let down=false,px=-1,py=-1,prog=0,slip=0,t0=performance.now(),last=t0;const R=30;
  box.onpointerdown=e=>{down=true;box.setPointerCapture(e.pointerId);mv(e)};box.onpointerup=box.onpointercancel=()=>down=false;
  const mv=e=>{const r=box.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top};box.onpointermove=mv;
- const step=now=>{if(!$('#rring'))return stopWork();const dt=Math.min(.05,(now-last)/1000);last=now;const W=box.clientWidth,H=box.clientHeight,k=(now-t0)/1000,sp=.8+prog/60;
-  const cx=Math.max(R,Math.min(W-R,f.x/100*W+Math.sin(k*1.3*sp)*W*.09+Math.sin(k*2.9*sp)*W*.03)),cy=Math.max(R,Math.min(H-R,f.y/100*H+Math.cos(k*1.1*sp)*H*.07+Math.sin(k*2.3*sp)*H*.03));
-  ring.style.left=cx-R+'px';ring.style.top=cy-R+'px';const inside=Math.hypot(px-cx,py-cy)<R;
-  if(down&&inside){prog+=dt*14;slip=Math.max(0,slip-dt*8)}else if(down){slip+=dt*55}else slip=Math.max(0,slip-dt*15);
-  ring.classList.toggle('in',down&&inside);$('#wpg').style.width=Math.min(100,prog)+'%';$('#wsl').style.width=Math.min(100,slip)+'%';
+ const step=now=>{if(!$('#rring'))return stopWork();const dt=Math.min(.05,(now-last)/1000);last=now;const W=box.clientWidth,H=box.clientHeight,k=(now-t0)/1000,sp=.45+prog/400;
+  const cx=Math.max(R,Math.min(W-R,f.x/100*W+Math.sin(k*1.3*sp)*W*.06+Math.sin(k*2.9*sp)*W*.01)),cy=Math.max(R,Math.min(H-R,f.y/100*H+Math.cos(k*1.1*sp)*H*.045+Math.sin(k*2.3*sp)*H*.01));
+  ring.style.left=cx-R+'px';ring.style.top=cy-R+'px';const dist=Math.hypot(px-cx,py-cy),inside=dist<R,close=dist<R*1.8;
+  if(down&&inside){prog+=dt*20;slip=Math.max(0,slip-dt*20)}else if(down&&close){slip=Math.max(0,slip-dt*5)}else if(down){slip+=dt*22}else slip=Math.max(0,slip-dt*25);
+  ring.classList.toggle('in',down&&inside);ring.classList.toggle('near',down&&!inside&&close);$('#wpg').style.width=Math.min(100,prog)+'%';$('#wsl').style.width=Math.min(100,slip)+'%';
   if(slip>=100){stopWork();const d=newFlaw('ding');d.f=1;b.cd.fl.push(d);save();SFX.bad();toast('Your hand slipped and dinged the card (−1)');return renderWork()}
   if(prog>=100){stopWork();b.cd.fl=b.cd.fl.filter(x=>x!==f);save();SFX.coin();toast(`Restored: ${FLT[f.t].n}`);return renderWork()}
   wloop=requestAnimationFrame(step)};wshow();wloop=requestAnimationFrame(step)}
@@ -1350,7 +1352,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of['m-
  if(e.key===' '&&$('#m-open').classList.contains('on')&&cur&&!$('#m-card').classList.contains('on')&&!['BUTTON','SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();advance()}});
 
 /* ================= website auto-update ================= */
-const BUILD='b779300c5b';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
+const BUILD='dbd29e8f5b';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
 function busyNow(){return $('#m-open').classList.contains('on')||$('#m-trade').classList.contains('on')||$('#m-login')?.classList.contains('on')}
 function applyUpdate(){try{saveNow()}catch(_){}location.replace(location.pathname+'?v='+newBuild)}
 async function checkUpdate(){if(!WEB||BUILD.startsWith('__'))return;try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
