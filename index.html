@@ -352,6 +352,41 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
 .slab-g{text-align:center;flex:none}.slab-g b{font:400 22px "Lilita One";line-height:1;color:#b8141e}.slab-g small{font-size:7.5px}
 .slab.g10 .slab-lb{background:linear-gradient(180deg,#fff6cf,#f0d37a)}.slab.g10{border-color:#ffd66b;box-shadow:0 0 22px rgba(255,200,61,.35)}
 .slab-in .card{border-radius:8px}
+.wkhow p{margin:6px 0 0}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}.tool{display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.tool.own{border-color:rgba(34,197,94,.35)}.tool .note{flex:1;margin:0}
+.wgrid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px;align-items:start}@media(max-width:820px){.wgrid{grid-template-columns:1fr}}
+.bench{display:flex;flex-direction:column;gap:8px}.bslot{display:flex!important;flex-direction:row!important;width:100%;gap:10px;align-items:center;text-align:left;padding:8px;border-radius:12px;background:var(--p1);border:1px solid var(--ln);color:var(--ink);cursor:pointer}.bslot.on{border-color:var(--gold);background:rgba(255,200,61,.08)}.bslot .card{width:48px;flex:none}.bslot>span{flex:1;min-width:0}.bslot small{display:block;color:var(--mute)}
+.crl{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow:auto}.cri{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;background:var(--p1)}
+.wa{display:flex;gap:18px;flex-wrap:wrap}.wleft{flex:none}.wright{flex:1;min-width:220px}
+.wcard{position:relative;width:240px;aspect-ratio:733/1024;border-radius:4.5%/3.3%;overflow:hidden;background:#222;user-select:none}.wcard img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.wrev{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.18) 45%,transparent 60%);mix-blend-mode:screen;pointer-events:none}
+.fls{position:absolute;inset:0;pointer-events:none}.fl{position:absolute;display:block;opacity:var(--o);transform:translate(-50%,-50%)}
+.fl-dust{width:11%;aspect-ratio:1;background:radial-gradient(circle at 30% 40%,#cfcfcf 0 6%,transparent 8%),radial-gradient(circle at 70% 30%,#bbb 0 5%,transparent 7%),radial-gradient(circle at 55% 70%,#ddd 0 7%,transparent 9%),radial-gradient(circle at 20% 75%,#aaa 0 4%,transparent 6%),radial-gradient(circle,rgba(200,200,200,.35),transparent 70%);border-radius:50%}
+.fl-grime{width:13%;aspect-ratio:1.3;border-radius:45% 55% 50% 40%;background:radial-gradient(circle,rgba(140,100,40,.8),rgba(120,90,30,.35) 60%,transparent 72%)}
+.fl-dent{width:8%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.9),transparent 35%),radial-gradient(circle at 60% 65%,rgba(0,0,0,.8),transparent 55%)}
+.fl-white{width:6%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0 30%,rgba(255,255,255,.6) 45%,transparent 70%)}
+.fl-ding{width:7%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0 35%,#ddd 50%,transparent 70%)}
+.fl-print{left:0!important;width:100%;height:2px;transform:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9) 10%,rgba(255,255,255,.9) 90%,transparent)}
+.fl-scratch{height:1.5px;background:linear-gradient(90deg,transparent,#fff 20%,#fff 80%,transparent)}
+.fl-crease{height:3px;background:linear-gradient(90deg,transparent,#fff 10%,rgba(0,0,0,.6) 50%,#fff 90%,transparent);box-shadow:0 0 4px rgba(255,255,255,.7)}
+.fl-bend{height:4px;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(0,0,0,.6));filter:blur(1px)}
+.fl-warp{height:10px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.5) 0 6px,rgba(0,0,0,.4) 6px 12px);filter:blur(2px)}
+.fl-alt{width:5%;aspect-ratio:1;border-radius:50%;background:rgba(30,30,60,.5);--o:.4}
+.fl.seen{opacity:1;outline:2px solid var(--gold);outline-offset:3px;border-radius:50%}.fl-print.seen,.fl-scratch.seen,.fl-crease.seen,.fl-bend.seen,.fl-warp.seen{border-radius:2px}
+.wleft .fl{opacity:calc(var(--o)*.8)}
+.west{display:flex;gap:10px;margin:12px 0}.west>div{flex:1;padding:10px;border-radius:12px;background:var(--p2);display:flex;flex-direction:column}.west small{color:var(--mute);font-size:12px}.west b{font:400 30px "Lilita One";color:var(--gold)}.west span{font-size:12px;color:var(--mute)}
+.wfl{list-style:none;padding:0;margin:8px 0;display:flex;flex-direction:column;gap:6px}.wfl li{padding:8px 10px;border-radius:10px;background:var(--p1)}
+.wbtns{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}.wbtns button[disabled]{opacity:.4;cursor:not-allowed}
+.wg{margin-top:16px;padding-top:14px;border-top:1px solid var(--ln)}.wgb{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.wbig .wcard{width:min(330px,82vw);touch-action:none;cursor:none}
+.lp{position:absolute;width:140px;height:140px;border-radius:50%;overflow:hidden;border:3px solid #d9b45a;box-shadow:0 6px 20px rgba(0,0,0,.6),inset 0 0 18px rgba(0,0,0,.6);opacity:0;pointer-events:none;z-index:5;background:#111}
+.lpi{position:absolute}.lpi .wcard{width:100%!important;height:100%;border-radius:0;cursor:none}.lpi .fl{opacity:.95}.lpi .lp{display:none}
+.lamp .wcard{cursor:grab;box-shadow:0 0 0 2px rgba(255,240,200,.25),0 0 40px rgba(255,230,170,.25)}.lamp .wcard::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,240,200,.12),transparent 60%);pointer-events:none}
+.pbar{height:12px;border-radius:6px;background:var(--p2);overflow:hidden;margin-top:4px}.pbar i{display:block;height:100%;width:0;background:var(--green);transition:background .2s}.pbar i.hot{background:var(--red)}
+.gauge{position:relative;height:34px;border-radius:17px;background:linear-gradient(90deg,#2b4a7a,#3a3f4a 40%,#5a3a2a);margin:14px 0;overflow:hidden}.gauge .gz{position:absolute;top:0;bottom:0;background:rgba(34,197,94,.55)}.gauge .gy{position:absolute;top:0;bottom:0;background:rgba(255,200,61,.35)}.gauge .gr{position:absolute;top:0;bottom:0;background:rgba(255,93,108,.55)}
+.gauge .gn{position:absolute;top:-2px;bottom:-2px;width:5px;margin-left:-2px;background:#fff;border-radius:3px;box-shadow:0 0 8px #fff}.gauge .gn.hot{background:var(--red)}
+.slab.gA .slab-g b{color:#ff5d6c}
+
 .slabg,.showg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .grq{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.grqi{display:flex;gap:10px;align-items:center;padding:10px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.grqi .card{width:64px;flex:none}
 .grrev{text-align:center}.grbox{position:relative;width:200px;margin:14px auto}.grcover{position:absolute;inset:0;z-index:2;border-radius:12px;background:repeating-linear-gradient(45deg,#2a2f3a 0 12px,#232832 12px 24px);display:grid;place-items:center;font:400 64px "Lilita One";color:#ffc83d;transition:transform .6s,opacity .6s}
@@ -414,7 +449,7 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
  <button class="pill" id="back" hidden>&lt; Sets</button>
  <div class="brand" id="brand"><span class="ball"></span>PokéCoin<b>Shop</b></div>
  <nav class="navg" id="nav">
-  <button data-v="sets">SETS</button><button data-v="inv">SEALED<i id="invb"></i></button><button data-v="binder">BINDER<i id="grb" class="gr"></i></button><button data-v="singles">SINGLES</button><button data-v="market">MARKET</button><button data-v="trade">TRADE</button><button data-v="earn">EARN</button><button data-v="battle">BATTLE</button><button data-v="stats">STATS</button>
+  <button data-v="sets">SETS</button><button data-v="inv">SEALED<i id="invb"></i></button><button data-v="binder">BINDER<i id="grb" class="gr"></i></button><button data-v="work">WORKSHOP</button><button data-v="singles">SINGLES</button><button data-v="market">MARKET</button><button data-v="trade">TRADE</button><button data-v="earn">EARN</button><button data-v="battle">BATTLE</button><button data-v="stats">STATS</button>
  </nav>
  <button class="pill mepill" id="mebtn" hidden></button>
  <div class="coinpill" title="PokéCoins: fictional, in-game only"><span class="coin"></span><span id="coinv">0</span><small id="passv"></small></div>
@@ -578,23 +613,24 @@ function rollGrade(fresh){const w=fresh?[[10,.14],[9,.38],[8,.26],[7,.11],[6,.05
 const slabBase=s=>{const c=CARDS[s.cid];return c?(s.rev?c.rp:c.p):0};
 const slabVal=s=>Math.round(slabBase(s)*GMULT[s.g]);
 function sendGrade(cid,tier){const c=CARDS[cid],e=S.col[cid],T=GTIER[tier];if(!c||!e)return;const fee=T.fee(c);if(S.coins<fee){SFX.bad();return toast('Not enough PokéCoins for the grading fee')}
- const rev=e.n-e.rh<=0;if(rev)e.rh--;e.n--;const fresh=!!(e.pt&&Date.now()-e.pt<48*36e5);if(e.n<=0)delete S.col[cid];
- S.coins-=fee;S.stats.spent+=fee;S.grq=S.grq||[];S.grq.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),cid,rev,g:rollGrade(fresh),fresh,at:Date.now(),ready:Date.now()+T.ms,tier});
+ const rev=e.n-e.rh<=0;if(rev)e.rh--;e.n--;const fresh=!!(e.pt&&Date.now()-e.pt<48*36e5);if(e.n<=0)delete S.col[cid];const cd=takeCond(cid,rev,fresh);
+ S.coins-=fee;S.stats.spent+=fee;S.grq=S.grq||[];S.grq.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),cid,rev,cd,g:gradeOf(cd),fresh,at:Date.now(),ready:Date.now()+T.ms,tier});
  bump('grade');SFX.coin();save();renderCoins();toast(`${c.nm} is at PCG grading. It’s safe: you’ll see an “AT PCG” tag on it in your binder until it’s back (${T.t})`)}
 function slabHTML(s,o={}){const c=CARDS[s.cid];if(!c)return'';return`<div class="slab g${s.g}" ${o.attr||''}><div class="slab-lb"><div><small>PCG · ${esc(SETBY[c.s]?.code||'')} ${esc(c.num)}${s.rev?' · REV':''}</small><b>${esc(c.nm)}</b></div><div class="slab-g"><b>${s.g}</b><small>${GLABEL[s.g]}</small></div></div><div class="slab-in">${cardHTML(c,{rev:s.rev})}</div></div>`}
 function revealGrade(qid){const i=(S.grq||[]).findIndex(q=>q.id===qid);if(i<0)return;const q=S.grq[i];if(Date.now()<q.ready)return;S.grq.splice(i,1);
- const s={id:q.id,cid:q.cid,rev:q.rev,g:q.g,at:Date.now()};S.slabs=S.slabs||[];S.slabs.push(s);S.ach=S.ach||{c:{},got:{}};if(q.g===10)bump('gem10');save();
+ const s={id:q.id,cid:q.cid,rev:q.rev,g:q.g,cd:q.cd,at:Date.now()};S.slabs=S.slabs||[];S.slabs.push(s);S.ach=S.ach||{c:{},got:{}};if(q.g===10)bump('gem10');save();
  const c=CARDS[q.cid];$('#confc').innerHTML=`<div class="grrev"><p class="note">Your ${esc(c.nm)} is back from PCG…</p><div class="grbox" id="grbox"><div class="grcover">?</div>${slabHTML(s)}</div>
-  <p id="grmsg" class="note" style="visibility:hidden">Grade ${q.g} ${GLABEL[q.g]} · worth about <b>${fmt(slabVal(s))}</b> coins (raw: ${fmt(slabBase(s))})</p><button class="ybtn" data-close="m-confirm">Nice</button></div>`;
+  <p id="grmsg" class="note" style="visibility:hidden">${q.g==='A'?'The grader found the touch-up. ALTERED':'Grade '+q.g+' '+GLABEL[q.g]} · worth about <b>${fmt(slabVal(s))}</b> coins (raw: ${fmt(slabBase(s))})</p><button class="ybtn" data-close="m-confirm">Nice</button></div>`;
  $('#m-confirm').classList.add('on');setTimeout(()=>{$('#grbox')?.classList.add('open');if(q.g>=9)SFX.big();else if(q.g>=7)SFX.hit();else SFX.bad();const m=$('#grmsg');if(m)m.style.visibility='visible'},1200);
  if(q.g===10)feedPost(c,'PCG 10',slabVal(s));refresh()}
 function gradeNote(cid){const q=(S.grq||[]).filter(x=>x.cid===cid),sl=(S.slabs||[]).filter(x=>x.cid===cid);let h='';
  if(q.length)h+=`<dt>At the grader</dt><dd class="gnote">${q.map(x=>{const l=x.ready-Date.now();return l>0?`1 copy, back in ${l>36e5?Math.ceil(l/36e5)+'h':Math.ceil(l/6e4)+' min'}`:'1 copy is back. Reveal it in the Binder tab'}).join('<br>')}</dd>`;
+ const bn=(S.bench||[]).filter(x=>x.cid===cid);if(bn.length)h+=`<dt>Workshop</dt><dd class="gnote">${bn.length} cop${bn.length>1?'ies':'y'} on your workshop bench</dd>`;
  if(sl.length)h+=`<dt>Graded</dt><dd>${sl.map(x=>`PCG ${x.g}`).join(', ')}</dd>`;return h}
 function gradeReadyCheck(){let n=0;for(const q of (S.grq||[]))if(Date.now()>=q.ready&&!q.told){q.told=1;n++}if(n){toast(`${n} graded card${n>1?'s are':' is'} back from PCG! Open the Binder tab to reveal ${n>1?'them':'it'}`);save()}renderCoins()}
 function sellSlab(id){const i=(S.slabs||[]).findIndex(s=>s.id===id);if(i<0)return;const v=net(slabVal(S.slabs[i]));S.slabs.splice(i,1);S.show=(S.show||[]).filter(x=>x!=='slab:'+id);addCoins(v);SFX.coin();toast(`Sold the slab for ${fmt(v)} coins (after the 13% fee)`);refresh()}
 function gradingPanel(){const q=S.grq||[],sl=S.slabs||[];
- return`<div class="panel" style="margin-bottom:18px"><h3>PCG Grading</h3><p class="note">Open any card you own and choose “Send to grading”. Grades come back 1 to 10. Fresh pulls (opened in the last 48 hours) grade better. A 10 is worth about 4× the raw card, a 9 about 1.7×, but a 6 is worth less than raw.</p>
+ return`<div class="panel" style="margin-bottom:18px"><h3>PCG Grading</h3><p class="note">Open any card you own and choose “Send to grading”. Grades come back 1 to 10, based on centering, corners, edges and surface. Fresh pulls (opened in the last 48 hours) grade better. Use the Workshop tab to inspect, clean or press a card first, or to crack a slab and try again. A 10 is worth about 4× the raw card, a 9 about 1.7×, but a 6 is worth less than raw.</p>
  ${q.length?`<div class="grq">${q.map(x=>{const c=CARDS[x.cid];const left=x.ready-Date.now();return`<div class="grqi">${c?cardHTML(c,{rev:x.rev}):''}<div><b>${esc(c?.nm||'')}</b><div class="note">${GTIER[x.tier]?.n||''} grading</div>${left>0?`<span class="chip">Back in ${left>36e5?Math.ceil(left/36e5)+'h':Math.ceil(left/6e4)+' min'}</span>`:`<button class="ybtn" data-act="grrev" data-q="${x.id}">Reveal grade</button>`}</div></div>`}).join('')}</div>`:'<p class="note">Nothing at the grader right now.</p>'}
  ${sl.length?`<h3 style="margin-top:16px">Your slabs (${sl.length})</h3><div class="slabg tilt">${[...sl].sort((a,b)=>slabVal(b)-slabVal(a)).map(s=>`<div>${slabHTML(s)}<div class="ccap"><span><span class="coin s"></span> ${fmt(slabVal(s))}</span><span><button class="lnk" data-act="slabshow" data-s="${s.id}">${(S.show||[]).includes('slab:'+s.id)?'★ Shown':'☆ Showcase'}</button> <button class="lnk" data-act="slabsell" data-s="${s.id}">Sell ${fmt(net(slabVal(s)))}</button></span></div></div>`).join('')}</div>`:''}</div>`}
 
@@ -638,7 +674,7 @@ function renderMarket(){const pool=Object.values(CARDS).filter(c=>c.p>=300&&!c.e
 function sellSealed(iid){const i=S.inv.findIndex(x=>x.id===iid);if(i<0)return;const v=net(sealedVal(S.inv[i]));S.inv.splice(i,1);addCoins(v);SFX.coin();toast(`Sold for ${fmt(v)} coins (after the 13% fee)`);renderMarket()}
 
 /* ================= collection goals ================= */
-const ownsAny=c=>!!(S.col[c.id]||(S.slabs||[]).some(s=>s.cid===c.id));
+const ownsAny=c=>!!(S.col[c.id]||(S.slabs||[]).some(s=>s.cid===c.id)||(S.grq||[]).some(s=>s.cid===c.id)||(S.bench||[]).some(s=>s.cid===c.id));
 const allCards=()=>SETS.flatMap(s=>BYSET[s.id]);
 const GOALS=[
  {id:'g1',t:'Base Set holo page',d:'All 16 Base Set holo rares',cards:()=>BYSET.base1.filter(c=>c.k==='H'),r:15000},
@@ -853,7 +889,7 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 function go(v,id){view=v;try{clearInterval(BL.timer)}catch(e){}if(id)curSet=id;$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v||(v==='set'&&b.dataset.v==='sets')||(v==='cards'&&b.dataset.v==='binder')));
  $('#back').hidden=!(v==='set'||v==='cards');document.documentElement.style.setProperty('--glow',(curSet&&(v==='set'||v==='cards')?SETBY[curSet].glow:'#2a6b4f'));
  renderView();window.scrollTo({top:0})}
-function renderView(){({sets:renderSets,set:renderSet,cards:renderCards,inv:renderInv,binder:renderBinder,trade:renderTrade,earn:renderEarn,stats:renderStats,singles:renderSingles,profile:renderProfile,market:renderMarket,battle:renderBattle,friends:renderFriends})[view]()}
+function renderView(){({sets:renderSets,set:renderSet,cards:renderCards,inv:renderInv,binder:renderBinder,trade:renderTrade,earn:renderEarn,stats:renderStats,singles:renderSingles,profile:renderProfile,market:renderMarket,battle:renderBattle,friends:renderFriends,work:renderWork})[view]()}
 $('#nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)});
 $('#back').onclick=()=>{if(view==='cards'){if(SETBY[binderSet]?.pools){curSet=binderSet;go('set')}else go('binder')}else go('sets')};
 $('#brand').onclick=()=>go('sets');
@@ -971,17 +1007,170 @@ function showCard(cid){const c=CARDS[cid];if(!c)return;const e=S.col[cid];const 
  ${p>0?`<div class="oddbox"><h4>About 1 in ${oneIn(p)} packs</h4><div class="note" style="color:#cfd5cc">Chance to pull this exact card at least once within…</div>${marks.map(([k,l])=>{const q=atLeast(p,k);return`<div class="orow"><span>${esc(l)}</span><div class="bar"><i style="width:${q*100}%"></i></div><b>${pctS(q)}</b></div>`}).join('')}<div class="note" style="margin-top:6px">Every pack is independent. You can get it early, but the odds are low.</div></div>`:''}
  ${c.energy?'':`<div class="mkbox"><div class="note">Last 30 days${c.spike?' · <b style="color:#ffb35c">spiking today</b>':''}</div>${sparkSVG(mktSeries(c))}</div>`}
  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${c.energy?'':inStock(c)?`<button class="gbtn" id="buy1m" style="width:auto;padding:0 18px">Buy single · ${fmt(buyPrice(c))}</button>`:'<span class="chip">Singles: sold out until restock</span>'}${e&&e.n>1?`<button class="ybtn" id="selld">Sell ${e.n-1} duplicate${e.n>2?'s':''} (+${fmt(net(dupVal(cid)))})</button>`:''}${e?`<button class="ghost" id="sell1">Sell 1 (+${fmt(net(e.n-e.rh>0?c.p:c.rp))})</button>`:''}</div>
- ${c.energy?'':`<div class="cacts">${e?`<button class="ghost" id="gr-std">Send to grading · ${fmt(GTIER.std.fee(c))} (${GTIER.std.t})</button><button class="ghost" id="gr-exp">Express grading · ${fmt(GTIER.exp.fee(c))}</button><button class="ghost" id="shw">${(S.show||[]).includes(cid)?'★ In showcase':'☆ Showcase'}</button>`:''}<button class="ghost" id="wsh">${S.wish?.[cid]?'♥ On wishlist':'♡ Wishlist'}</button></div><p class="note" style="margin:4px 0 0">Selling to the shop has a 13% fee.</p>`}</div></div>`;
+ ${c.energy?'':`<div class="cacts">${e?`<button class="ghost" id="gr-std">Send to grading · ${fmt(GTIER.std.fee(c))} (${GTIER.std.t})</button><button class="ghost" id="gr-exp">Express grading · ${fmt(GTIER.exp.fee(c))}</button><button class="ghost" id="tow">🔧 Workshop</button><button class="ghost" id="shw">${(S.show||[]).includes(cid)?'★ In showcase':'☆ Showcase'}</button>`:''}<button class="ghost" id="wsh">${S.wish?.[cid]?'♥ On wishlist':'♡ Wishlist'}</button></div><p class="note" style="margin:4px 0 0">Selling to the shop has a 13% fee.</p>`}</div></div>`;
  $('#m-card').classList.add('on');
  const bm=$('#buy1m');if(bm)bm.onclick=()=>{buySingle(cid);showCard(cid);refresh()};
  const sd=$('#selld');if(sd)sd.onclick=()=>{const v=sellDupes(cid);toast(`Sold duplicates for ${fmt(v)} coins`);showCard(cid);refresh()};
  const s1=$('#sell1');if(s1)s1.onclick=()=>{const v=sellN(cid);toast(`Sold for ${fmt(v)} coins`);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()};
  const gb=(id,t)=>{const b=$('#'+id);if(b)b.onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">${GTIER[t].n} grading</h3><p class="note">Send one ${esc(c.nm)} to PCG for ${fmt(GTIER[t].fee(c))} coins. It comes back in ${GTIER[t].t} with a grade from 1 to 10.${S.col[cid]?.pt&&Date.now()-S.col[cid].pt<48*36e5?' It’s a fresh pull, so it has a better shot at a 10.':' It isn’t a fresh pull, so a 10 is less likely.'}</p>`,()=>{closeModal('m-confirm');sendGrade(cid,t);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()},'Send it')};gb('gr-std','std');gb('gr-exp','exp');
+ const tw=$('#tow');if(tw)tw.onclick=()=>{if(toBench(cid)){closeModal('m-card');go('work');toast(`${c.nm} is on your workshop bench`)}};
  const sw=$('#shw');if(sw)sw.onclick=()=>{toggleShow(cid);showCard(cid)};const ws=$('#wsh');if(ws)ws.onclick=()=>{toggleWish(cid);showCard(cid)}}
 function dupVal(cid){const e=S.col[cid],c=CARDS[cid];if(!e||e.n<2)return 0;const k=e.n-1;const normals=Math.min(k,Math.max(0,e.n-e.rh-1));return normals*c.p+(k-normals)*c.rp}
 function sellN(cid){const e=S.col[cid],c=CARDS[cid];if(!e)return 0;let v;if(e.n-e.rh>0)v=c.p;else{v=c.rp;e.rh--}e.n--;if(e.n<=0)delete S.col[cid];v=net(v);addCoins(v);bump('sell');SFX.coin();return v}
 function sellDupes(cid){const v=dupVal(cid);const e=S.col[cid];if(!v)return 0;const k=e.n-1;const normals=Math.min(k,Math.max(0,e.n-e.rh-1));e.rh-=k-normals;e.n=1;bump('sell',k);if(e.rh<0)e.rh=0;const nv=net(v);addCoins(nv);SFX.coin();return nv}
 function refresh(){renderCoins();if(['cards','stats','earn','binder','set'].includes(view))renderView()}
+
+/* ================= card condition & workshop ================= */
+// A card's grade comes from its condition: 10 minus its flaws, capped by centering.
+const FLT={
+ dust:{n:'Dust and fingerprints',pen:1,fix:'Clean it with the cloth',o:.16},
+ grime:{n:'Sticky residue',pen:1,fix:'Clean it with the cloth and card cleaner',o:.22},
+ dent:{n:'Dent',pen:2,fix:'Card press',o:.12},
+ bend:{n:'Light bend',pen:2,fix:'Card press',o:.22},
+ white:{n:'Edge whitening',pen:1,fix:'Can’t be fixed (a touch-up marker hides it, but graders check)',o:.14},
+ scratch:{n:'Surface scratch',pen:2,fix:'Can’t be fixed',o:.18},
+ ding:{n:'Corner ding',pen:1,fix:'Can’t be fixed',o:.2},
+ print:{n:'Print line (factory)',pen:1,fix:'Can’t be fixed',o:.1},
+ crease:{n:'Crease',pen:4,fix:'Can’t be fixed',o:.55},
+ warp:{n:'Heat warp',pen:2,fix:'Can’t be fixed',o:.35}};
+const CENT={10:'52/48',9:'60/40',8:'65/35',7:'70/30',6:'75/25',5:'80/20',4:'85/15',3:'88/12',2:'90/10',1:'92/8'};
+const rr=(a,b)=>a+Math.random()*(b-a);
+function newFlaw(t){const f={t,id:Math.random().toString(36).slice(2,7)};
+ if(t==='white'){const e=Math.floor(Math.random()*4);f.x=e<2?rr(10,90):e===2?3:97;f.y=e<2?(e?97:3):rr(10,90)}
+ else if(t==='ding'){f.x=Math.random()<.5?4:96;f.y=Math.random()<.5?3:97}
+ else if(t==='print'){f.x=50;f.y=rr(15,85)}
+ else{f.x=rr(14,86);f.y=rr(10,90);f.a=rr(-70,70);f.l=t==='crease'?rr(45,75):t==='bend'?rr(35,55):rr(10,22)}
+ return f}
+function makeCond(T,fresh){const cap=T>=10?10:Math.random()<(T>=8?.35:.25)?T:Math.min(10,T+1+Math.floor(Math.random()*2));
+ let rem=cap===T?Math.floor(Math.random()*(10-T)):10-T;const fl=[];
+ const W=fresh?{dust:4,grime:1,print:2,white:2.5,dent:.8,bend:.5,scratch:1,ding:1.2,crease:.3}:{dust:3,grime:2,print:1,white:3,dent:1.5,bend:1,scratch:1.5,ding:2,crease:.8};
+ let guard=0;while(rem>0&&guard++<40){const ok=Object.entries(W).filter(([t])=>FLT[t].pen<=rem);const tot=ok.reduce((a,[,w])=>a+w,0);let r=Math.random()*tot,pick=ok[0][0];for(const [t,w] of ok){if(r<w){pick=t;break}r-=w}fl.push(newFlaw(pick));rem-=FLT[pick].pen}
+ return{cap,fl}}
+const condRaw=cd=>Math.max(1,Math.min(cd.cap,10-cd.fl.filter(f=>!f.alt).reduce((a,f)=>a+FLT[f.t].pen,0)));
+function gradeOf(cd){if(cd.fl.some(f=>f.alt&&Math.random()<.75))return'A';let g=condRaw(cd);const r=Math.random();if(r<.1)g--;else if(r>.92)g++;return Math.max(1,Math.min(10,g))}
+// Copies in the binder keep the condition they had when they left the workshop.
+const ckey=(cid,rev)=>cid+(rev?'|r':'');
+function takeCond(cid,rev,fresh){S.cnd=S.cnd||{};const k=ckey(cid,rev),a=S.cnd[k];if(a&&a.length){const cd=a.pop();if(!a.length)delete S.cnd[k];return cd}return makeCond(rollGrade(fresh),fresh)}
+function keepCond(cid,rev,cd){S.cnd=S.cnd||{};(S.cnd[ckey(cid,rev)]=S.cnd[ckey(cid,rev)]||[]).push(cd)}
+GMULT.A=.5;GLABEL.A='ALTERED';
+
+const TOOLS={loupe:{n:'Jeweler’s loupe',p:0,d:'Find flaws up close. Free.'},cloth:{n:'Microfiber cloth',p:400,d:'Wipes off dust and fingerprints.'},sol:{n:'Card cleaner ×5',p:300,d:'Needed for sticky residue. 5 uses.'},press:{n:'Card press',p:4500,d:'Gentle heat flattens dents and bends.'},crack:{n:'Slab cracker',p:600,d:'Opens a PCG slab so you can work on the card.'},marker:{n:'Touch-up marker',p:250,d:'Hides edge whitening. Graders usually catch it.'}};
+const tool=k=>k==='loupe'||(S.tools||{})[k]>0;
+function buyTool(k){const T=TOOLS[k];if(!T)return;S.tools=S.tools||{};if(k!=='sol'&&S.tools[k])return;if(S.coins<T.p){SFX.bad();return toast('Not enough PokéCoins')}S.coins-=T.p;S.stats.spent+=T.p;S.tools[k]=(S.tools[k]||0)+(k==='sol'?5:1);SFX.coin();save();toast(`Bought: ${T.n}`);renderCoins();renderView()}
+const BENCHMAX=3;let wsel=null,wmode=null,wloop=null;
+const benchOf=id=>(S.bench||[]).find(b=>b.id===id);
+function toBench(cid){const c=CARDS[cid],e=S.col[cid];if(!c||!e)return;S.bench=S.bench||[];if(S.bench.length>=BENCHMAX){SFX.bad();toast(`Your bench holds ${BENCHMAX} cards. Finish one first.`);return false}
+ const rev=e.n-e.rh<=0;if(rev)e.rh--;e.n--;const fresh=!!(e.pt&&Date.now()-e.pt<48*36e5);if(e.n<=0)delete S.col[cid];
+ const b={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),cid,rev,cd:takeCond(cid,rev,fresh),fresh};S.bench.push(b);wsel=b.id;save();return true}
+function benchBack(id){const i=(S.bench||[]).findIndex(b=>b.id===id);if(i<0)return;const b=S.bench[i];S.bench.splice(i,1);const e=S.col[b.cid]||(S.col[b.cid]={n:0,rh:0});e.n++;if(b.rev)e.rh++;keepCond(b.cid,b.rev,b.cd);if(wsel===id)wsel=null;save();toast(`${CARDS[b.cid]?.nm} is back in your binder`);refresh()}
+function benchGrade(id,tier){const b=benchOf(id),c=CARDS[b?.cid],T=GTIER[tier];if(!b||!c)return;if(b.until>Date.now())return toast('It’s still resting in the press');const fee=T.fee(c);if(S.coins<fee){SFX.bad();return toast('Not enough PokéCoins for the grading fee')}
+ S.bench=S.bench.filter(x=>x!==b);S.coins-=fee;S.stats.spent+=fee;S.grq=S.grq||[];S.grq.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),cid:b.cid,rev:b.rev,cd:b.cd,g:gradeOf(b.cd),at:Date.now(),ready:Date.now()+T.ms,tier});
+ if(wsel===id)wsel=null;bump('grade');SFX.coin();save();renderCoins();toast(`${c.nm} is at PCG grading (${T.t}). It shows as “AT PCG” in your binder.`);renderView()}
+
+/* flaw drawing: positions are % of the card */
+function flawHTML(f){const s=`left:${f.x}%;top:${f.y}%;--o:${FLT[f.t].o}`;const ln=`width:${f.l}%;transform:translate(-50%,-50%) rotate(${f.a}deg)`;
+ if(f.alt)return`<i class="fl fl-alt" style="${s}"></i>`;
+ if(['crease','bend','scratch','warp'].includes(f.t))return`<i class="fl fl-${f.t}" data-f="${f.id}" style="${s};${ln}"></i>`;
+ return`<i class="fl fl-${f.t}" data-f="${f.id}" style="${s}"></i>`}
+const flawLayer=cd=>`<div class="fls">${cd.fl.map(flawHTML).join('')}</div>`;
+function wcardHTML(b,extra=''){const c=CARDS[b.cid];return`<div class="wcard" id="wcard"><img src="${imgURL(c.src,c.num)}" data-hi="${cdnURL(c.src,c.num,1)}" alt="${esc(c.nm)}" draggable="false">${b.rev?'<div class="wrev"></div>':''}${flawLayer(b.cd)}${extra}</div>`}
+function hiSwap(){const im=$('#wcard img');if(!im||!im.dataset.hi)return;const h=new Image();h.onload=()=>{$$('.wcard img,.lpi img').forEach(x=>x.src=h.src)};h.src=im.dataset.hi}
+
+function estHTML(b){const cd=b.cd;const found=cd.fl.filter(f=>f.f&&!f.alt);const est=Math.max(1,Math.min(cd.cap,10-found.reduce((a,f)=>a+FLT[f.t].pen,0)));
+ return b.insp?`<div class="west"><div><small>Centering</small><b>${CENT[cd.cap]}</b><span>best possible: ${cd.cap}</span></div><div><small>Your pre-grade</small><b>${est}</b><span>if you found everything</span></div></div>`:'<p class="note">Inspect it with the loupe to see its centering and find its flaws.</p>'}
+function flawList(b){const f=b.cd.fl.filter(x=>x.f||x.alt);return f.length?`<ul class="wfl">${f.map(x=>`<li><b>${x.alt?'Touched up (hidden whitening)':esc(FLT[x.t].n)}</b> <span class="chip">−${FLT[x.t].pen}</span><br><span class="note">${x.alt?'A grader may spot this and mark the slab ALTERED.':esc(FLT[x.t].fix)}</span></li>`).join('')}</ul>`:b.insp?'<p class="note">You didn’t find any flaws.</p>':''}
+
+function renderWork(){stopWork();S.bench=S.bench||[];if(wsel&&!benchOf(wsel))wsel=null;if(!wsel&&S.bench.length)wsel=S.bench[0].id;const b=benchOf(wsel);
+ const sl=S.slabs||[];
+ $('#main').innerHTML=`<h2 class="sec">Card Workshop <small>Inspect, clean and press cards, or crack a slab to try for a better grade</small></h2>
+ <div class="panel wkhow"><h3>How PCG grades a card</h3><p class="note">Graders look at four things: <b>centering</b> (how even the borders are), <b>corners</b>, <b>edges</b> and the <b>surface</b>. A card starts at 10 and loses points for each flaw: dust −1, whitening −1, a dent or bend −2, a scratch −2, a crease −4. Centering sets the best grade it can get (60/40 can’t go above a 9). Graders also differ a little, so the same card can come back one grade higher or lower. Fresh pulls have fewer flaws.</p></div>
+ <div class="panel" style="margin:16px 0"><h3>Your tools</h3><div class="tools">${Object.entries(TOOLS).map(([k,T])=>{const own=tool(k);const n=k==='sol'?(S.tools?.sol||0):0;return`<div class="tool${own?' own':''}"><b>${esc(T.n)}</b><span class="note">${esc(T.d)}</span>${k==='sol'?`<span class="chip">${n} use${n===1?'':'s'} left</span><button class="ghost" data-act="tbuy" data-k="${k}">Buy · ${fmt(T.p)}</button>`:own?'<span class="chip ok">✓ Owned</span>':`<button class="ybtn" data-act="tbuy" data-k="${k}">Buy · ${fmt(T.p)}</button>`}</div>`}).join('')}</div></div>
+ <div class="wgrid"><div class="panel"><h3>Bench (${S.bench.length}/${BENCHMAX})</h3>
+  ${S.bench.length?`<div class="bench">${S.bench.map(x=>{const c=CARDS[x.cid];const left=(x.until||0)-Date.now();return`<button class="bslot${x.id===wsel?' on':''}" data-act="wsel" data-b="${x.id}">${cardHTML(c,{rev:x.rev})}<span><b>${esc(c.nm)}</b><small>${left>0?`In the press · ${Math.ceil(left/6e4)} min`:x.insp?'Inspected':'Not inspected'}</small></span></button>`}).join('')}</div>`:'<p class="note">Open a card from your binder and choose “🔧 Workshop” to put it on the bench.</p>'}
+  ${sl.length?`<h3 style="margin-top:16px">Crack a slab</h3><p class="note">Take a graded card out of its slab to fix it and send it again. Prying it open can ding a corner if you’re careless.</p><div class="crl">${[...sl].sort((a,b)=>slabVal(b)-slabVal(a)).slice(0,30).map(s=>`<div class="cri"><span><b>${esc(CARDS[s.cid]?.nm||'')}</b> <span class="chip">PCG ${s.g}</span></span><button class="ghost" data-act="wcrack" data-s="${s.id}">Crack</button></div>`).join('')}</div>`:''}
+ </div><div class="panel" id="warea">${b?workArea(b):'<p class="note">Pick a card on the bench to work on it.</p>'}</div></div>`;
+ hiSwap()}
+function workArea(b){const c=CARDS[b.cid];const left=(b.until||0)-Date.now();const busy=left>0;const has=t=>b.cd.fl.some(f=>f.t===t&&f.f&&!f.alt);
+ return`<div class="wa"><div class="wleft">${wcardHTML(b)}</div><div class="wright"><h3>${esc(c.nm)}${b.rev?' (reverse holo)':''}</h3><div class="note">Market ${fmt(b.rev?c.rp:c.p)} · a 10 is worth about ${fmt((b.rev?c.rp:c.p)*4)}</div>
+ ${estHTML(b)}${flawList(b)}
+ ${busy?`<p class="chip">Resting in the press · ${Math.ceil(left/6e4)} min left</p>`:`<div class="wbtns">
+  <button class="ybtn" data-act="winsp">🔍 Inspect</button>
+  <button class="ghost" data-act="wclean" ${tool('cloth')?'':'disabled title="Buy a microfiber cloth"'}>🧽 Clean</button>
+  <button class="ghost" data-act="wpress" ${tool('press')?'':'disabled title="Buy a card press"'}>🔥 Press</button>
+  ${has('white')?`<button class="ghost" data-act="wmark" ${tool('marker')?'':'disabled title="Buy a touch-up marker"'}>🖊 Touch up whitening</button>`:''}</div>
+ <div class="wbtns"><button class="gbtn" style="width:auto;padding:0 16px" data-act="wgrade" data-t="std">Send to grading · ${fmt(GTIER.std.fee(c))}</button><button class="ghost" data-act="wgrade" data-t="exp">Express · ${fmt(GTIER.exp.fee(c))}</button><button class="lnk" data-act="wback">Put back in binder</button></div>`}
+ </div></div><div id="wgame"></div>`}
+const wshow=()=>{const g=$('#wgame')?.firstElementChild||$('#warea');g?.scrollIntoView({block:'center'})};
+function stopWork(){if(wloop){cancelAnimationFrame(wloop);wloop=null}wmode=null;document.onpointerup=null;window.onkeydown=window.onkeyup=null}
+
+/* ---- inspect with the loupe ---- */
+function startInspect(){const b=benchOf(wsel);if(!b)return;stopWork();wmode='insp';const Z=3,R=70;
+ $('#wgame').innerHTML=`<div class="wg"><p class="note"><b>Move the loupe slowly over the card.</b> Hold it over a flaw for a moment to mark it. Pros check all four corners, then the edges, then the surface. Nobody tells you how many flaws there are.</p><div class="wgb"><div class="wbig" id="wbig">${wcardHTML(b,`<div class="lp" id="lp"><div class="lpi" id="lpi">${wcardHTML(b).replace('id="wcard"','')}</div></div>`).replace('id="wcard"','id="wcard2"')}</div><div><div id="wfound" class="note">Found: nothing yet</div><button class="ybtn" data-act="winspdone" style="margin-top:10px">Done inspecting</button></div></div></div>`;
+ const box=$("#wcard2"),lp=$('#lp'),lpi=$('#lpi');const dwell={};let last=performance.now();
+ const W=()=>box.clientWidth,H=()=>box.clientHeight;lpi.style.width=W()*Z+'px';lpi.style.height=H()*Z+'px';
+ box.onpointerenter=()=>lp.style.opacity=1;box.onpointerleave=()=>{lp.style.opacity=0};
+ box.onpointermove=e=>{const r=box.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;lp.style.opacity=1;lp.style.left=x-R+'px';lp.style.top=y-R+'px';lpi.style.left=(-x*Z+R)+'px';lpi.style.top=(-y*Z+R)+'px';
+  const now=performance.now(),dt=Math.min(100,now-last);last=now;
+  for(const f of b.cd.fl){if(f.f||f.alt)continue;let dx=x-f.x/100*W(),dy=y-f.y/100*H();if(f.t==='print')dx=0;const near=Math.hypot(dx,dy)<(['crease','bend'].includes(f.t)?40:24);
+   dwell[f.id]=near?(dwell[f.id]||0)+dt:Math.max(0,(dwell[f.id]||0)-dt/2);if(dwell[f.id]>350){f.f=1;SFX.hit();toast(`Found: ${FLT[f.t].n}`);showFound(b)}}};
+ wshow();hiSwap();showFound(b)}
+function showFound(b){const f=b.cd.fl.filter(x=>x.f&&!x.alt);const el=$('#wfound');if(el)el.innerHTML=f.length?'Found: '+f.map(x=>`<span class="chip">${esc(FLT[x.t].n)}</span>`).join(' '):'Found: nothing yet';$$("#wcard2>.fls .fl").forEach(i=>{if(f.some(x=>x.id===i.dataset.f))i.classList.add('seen')})}
+function endInspect(){const b=benchOf(wsel);if(b){b.insp=1;save()}renderWork()}
+
+/* ---- clean with the cloth ---- */
+function startClean(){const b=benchOf(wsel);if(!b)return;stopWork();wmode='clean';const sol=(S.tools?.sol||0)>0;
+ $('#wgame').innerHTML=`<div class="wg"><p class="note"><b>Hold and drag to wipe the card.</b> Wipe gently: going fast pushes the pressure bar up, and if it fills you’ll scratch the card. Dirt shows up under the work lamp.</p>
+ <label class="note"><input type="checkbox" id="wsol" ${sol?'':'disabled'}> Use card cleaner (needed for sticky residue · ${S.tools?.sol||0} left)</label>
+ <div class="wgb"><div class="wbig lamp">${wcardHTML(b).replace('id="wcard"','id="wcard2"')}</div><div style="min-width:160px"><div class="note">Pressure</div><div class="pbar"><i id="wpr"></i></div><div id="wcl" class="note" style="margin-top:8px"></div><button class="ybtn" data-act="wcleandone" style="margin-top:10px">Done cleaning</button></div></div></div>`;
+ const box=$('#wcard2');const hp={};let down=false,lx=0,ly=0,lt=0,pr=0,used=false;
+ const dirt=()=>b.cd.fl.filter(f=>f.t==='dust'||f.t==='grime');
+ const draw=()=>{for(const f of dirt()){const el=box.querySelector(`[data-f="${f.id}"]`);if(el)el.style.setProperty('--o',(.75*(1-(hp[f.id]||0)/100)).toFixed(2))}$('#wpr').style.width=pr+'%';$('#wpr').classList.toggle('hot',pr>70);$('#wcl').textContent=dirt().length?`${dirt().length} dirty spot${dirt().length>1?'s':''} left`:'Spotless!'};
+ box.style.touchAction='none';box.onpointerdown=e=>{down=true;box.setPointerCapture(e.pointerId);lx=e.clientX;ly=e.clientY;lt=performance.now();if($('#wsol')?.checked&&!used){used=true;S.tools.sol--;save()}};
+ box.onpointerup=box.onpointercancel=()=>down=false;
+ box.onpointermove=e=>{if(!down)return;const now=performance.now(),dt=Math.max(1,now-lt);const d=Math.hypot(e.clientX-lx,e.clientY-ly);const sp=d/dt;lx=e.clientX;ly=e.clientY;lt=now;
+  pr=Math.min(100,pr+Math.max(0,sp-1.1)*dt*.09);
+  if(pr>=100){const r=box.getBoundingClientRect();const f=newFlaw('scratch');f.x=(e.clientX-r.left)/r.width*100;f.y=(e.clientY-r.top)/r.height*100;f.f=1;b.cd.fl.push(f);box.querySelector('.fls').insertAdjacentHTML('beforeend',flawHTML(f));SFX.bad();toast('Too hard! You scratched the surface (−2). You stop to check the damage.');save();down=false;stopWork();return renderWork()}
+  const r=box.getBoundingClientRect();const x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;
+  for(const f of dirt()){if(Math.hypot((x-f.x)*.72,y-f.y)<9){const cap=f.t==='grime'&&!used?60:100;hp[f.id]=Math.min(cap,(hp[f.id]||0)+d*.5);if(f.t==='grime'&&!used&&hp[f.id]>=60&&!f.warned){f.warned=1;toast('This residue won’t come off without card cleaner')}if(hp[f.id]>=100){b.cd.fl=b.cd.fl.filter(x=>x!==f);box.querySelector(`[data-f="${f.id}"]`)?.remove();SFX.coin();toast(`Cleaned off: ${FLT[f.t].n}`);save()}}}
+  draw()};
+ const tick=()=>{pr=Math.max(0,pr-.35);if($('#wpr'))draw();wloop=requestAnimationFrame(tick)};
+ wshow();for(const f of dirt()){const el=box.querySelector(`[data-f="${f.id}"]`);if(el)el.style.setProperty('--o',.75)}draw();wloop=requestAnimationFrame(tick)}
+
+/* ---- press: keep the heat in the green zone ---- */
+function startPress(){const b=benchOf(wsel);if(!b)return;stopWork();wmode='press';const lo=46+Math.round(rr(-4,4)),hi=lo+14,red=hi+12,DUR=12;
+ $('#wgame').innerHTML=`<div class="wg"><p class="note"><b>Hold the button (or Space) to heat the press.</b> Keep the needle in the green zone until the timer runs out. Too cool does nothing; in the red, the card can warp. Afterwards the card rests in the press for 30 minutes.</p>
+ <div class="gauge"><div class="gz" style="left:${lo-20}%;width:${hi-lo}%"></div><div class="gr" style="left:${red-20}%;width:${100-red+20}%"></div><div class="gn" id="gn"></div></div>
+ <div class="wbtns"><button class="ybtn" id="heat" style="touch-action:none">🔥 Hold to heat</button><span class="note" id="gtx">Ready</span></div></div>`;wshow();
+ let t=20,run=false,start=0,green=0,redT=0,heat=false,last=0;const hb=$('#heat');
+ const on=e=>{e&&e.preventDefault();heat=true;if(!run){run=true;start=last=performance.now()}};const off=()=>heat=false;
+ hb.onpointerdown=on;document.onpointerup=off;hb.onpointerleave=off;window.onkeydown=e=>{if(e.code==='Space'){e.preventDefault();on()}};window.onkeyup=e=>{if(e.code==='Space')off()};
+ const step=now=>{if(!$('#gn'))return stopWork();if(run){const dt=Math.min(.05,(now-last)/1000);last=now;t+=heat?26*dt:-17*dt;t=Math.max(20,Math.min(100,t));if(t>=lo&&t<=hi)green+=dt;if(t>red)redT+=dt;
+   const el=(now-start)/1000;$('#gtx').textContent=`${Math.max(0,DUR-el).toFixed(1)}s · in the green ${Math.round(green/Math.max(.1,el)*100)}%`;
+   if(el>=DUR){stopWork();return pressDone(b,green/DUR,redT)}}
+  $('#gn').style.left=(t-20)/80*100+'%';$('#gn').classList.toggle('hot',t>red);wloop=requestAnimationFrame(step)};wloop=requestAnimationFrame(step)}
+function pressDone(b,score,redT){const fixP=score>=.75?.9:score>=.5?.5:.1;let fixed=[],warped=false;
+ for(const f of [...b.cd.fl])if((f.t==='dent'||f.t==='bend')&&Math.random()<fixP){b.cd.fl=b.cd.fl.filter(x=>x!==f);fixed.push(FLT[f.t].n)}
+ if(redT>1.2&&!b.cd.fl.some(f=>f.t==='warp')){const f=newFlaw('warp');f.f=1;b.cd.fl.push(f);warped=true}
+ b.until=Date.now()+30*6e4;save();if(warped)SFX.bad();else SFX.coin();
+ toast(`${Math.round(score*100)}% in the green. ${warped?'It got too hot and the card warped (−2). ':''}It rests for 30 min; you’ll see what changed when you inspect it.`);
+ b.pressNote=fixed.length;renderWork()}
+
+/* ---- touch-up marker (an alteration) ---- */
+function doMarker(){const b=benchOf(wsel);if(!b)return;confirmBox(`<h3 class="disp" style="font-size:24px">Touch up the whitening?</h3><p class="note">This hides edge whitening with ink. It’s an alteration: graders catch it about 3 times in 4, and then the slab comes back <b>ALTERED</b>, worth only half the raw card.</p>`,()=>{closeModal('m-confirm');for(const f of b.cd.fl)if(f.t==='white'&&f.f)f.alt=1;S.tools.marker--;if(S.tools.marker<=0)delete S.tools.marker;save();toast('Whitening hidden. The marker is used up.');renderWork()},'Touch it up',true)}
+
+/* ---- crack a slab: stop the needle in the green ---- */
+function startCrack(sid){const s=(S.slabs||[]).find(x=>x.id===sid);if(!s)return;if(!tool('crack')){SFX.bad();return toast('Buy a slab cracker first (Your tools, above)')}S.bench=S.bench||[];if(S.bench.length>=BENCHMAX){SFX.bad();return toast(`Your bench is full (${BENCHMAX} cards)`)}
+ stopWork();const c=CARDS[s.cid];$('#warea').innerHTML=`<div class="wg"><h3>Cracking: ${esc(c.nm)} · PCG ${s.g}</h3><p class="note">The needle swings along the seam. <b>Press “Pry”</b> while it’s in the green to pop the slab open cleanly. Yellow might ding a corner; red will.</p>
+ <div class="gauge"><div class="gy" style="left:28%;width:44%"></div><div class="gz" style="left:43%;width:14%"></div><div class="gn" id="gn"></div></div><div class="wbtns"><button class="ybtn" id="pry">Pry</button><button class="lnk" data-act="wcancel">Cancel</button></div></div>`;wshow();
+ let p=0,dir=1;const sp=.9+Math.random()*.4;const step=()=>{p+=dir*sp;if(p>=100||p<=0)dir*=-1;const n=$('#gn');if(!n)return stopWork();n.style.left=p+'%';wloop=requestAnimationFrame(step)};wloop=requestAnimationFrame(step);
+ $('#pry').onclick=()=>{stopWork();const zone=p>=43&&p<=57?'g':p>=28&&p<=72?'y':'r';const cd=s.cd?JSON.parse(JSON.stringify(s.cd)):makeCond(s.g==='A'?7:s.g,false);
+  for(const f of cd.fl){delete f.f}let dings=zone==='r'?(Math.random()<.2?2:1):zone==='y'&&Math.random()<.35?1:0;for(let i=0;i<dings;i++)cd.fl.push(newFlaw('ding'));
+  S.slabs=S.slabs.filter(x=>x!==s);S.show=(S.show||[]).filter(x=>x!=='slab:'+s.id);const b={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),cid:s.cid,rev:s.rev,cd,fresh:false};S.bench.push(b);wsel=b.id;save();
+  if(dings){SFX.bad();toast(`The slab is open, but the card got ${dings>1?'two corner dings':'a corner ding'}`)}else{SFX.coin();toast('Clean crack! The card is on your bench.')}renderWork()}}
+
+Object.assign(ACT,{tbuy:a=>buyTool(a.dataset.k),wsel:a=>{wsel=a.dataset.b;renderWork()},winsp:()=>startInspect(),winspdone:()=>endInspect(),wclean:()=>startClean(),wcleandone:()=>{renderWork()},wpress:()=>startPress(),wmark:()=>doMarker(),wcrack:a=>startCrack(a.dataset.s),wcancel:()=>renderWork(),
+ wback:()=>{const b=benchOf(wsel);if(b)benchBack(b.id);renderWork()},
+ wgrade:a=>{const b=benchOf(wsel),t=a.dataset.t,c=CARDS[b?.cid];if(!b)return;confirmBox(`<h3 class="disp" style="font-size:24px">${GTIER[t].n} grading</h3><p class="note">Send ${esc(c.nm)} to PCG for ${fmt(GTIER[t].fee(c))} coins. It comes back in ${GTIER[t].t}.</p>`,()=>{closeModal('m-confirm');benchGrade(b.id,t)},'Send it')}});
 
 /* ================= CARD LIST / BINDER ================= */
 const setLogo=(s,cls)=>s.pools?`<img class="${cls}" src="${logoImg(s)}" alt="${esc(s.name)} logo" loading="lazy">`:`<div class="${cls} promo-logo">★ BLACK STAR<br>PROMOS</div>`;
@@ -989,11 +1178,11 @@ function renderBinder(){$('#main').innerHTML=`<h2 class="sec">Master Set binder 
 function renderCards(){const set=SETBY[binderSet||curSet];binderSet=set.id;const list=BYSET[set.id];const own=ownedIn(set.id);let val=0,dupes=0,dv=0;
  list.forEach(c=>{const e=S.col[c.id];if(e){val+=(e.n-e.rh)*c.p+e.rh*c.rp;if(e.n>1){dupes+=e.n-1;dv+=dupVal(c.id)}}});
  const F={all:'All',own:'Owned',miss:'Missing',dupe:'Duplicates',hits:'Hits'};
- const gInfo=c=>{const q=(S.grq||[]).filter(x=>x.cid===c.id).length,sl=(S.slabs||[]).filter(x=>x.cid===c.id);return{q,sl}};
- const shown=list.filter(c=>{const e=S.col[c.id];const g=gInfo(c);const has=e||g.q||g.sl.length;if(bFilter==='own')return has;if(bFilter==='miss')return!has;if(bFilter==='dupe')return e&&e.n>1;if(bFilter==='hits')return!['C','U','R','H','E'].includes(c.k);return true});
+ const gInfo=c=>{const q=(S.grq||[]).filter(x=>x.cid===c.id).length,sl=(S.slabs||[]).filter(x=>x.cid===c.id),bn=(S.bench||[]).filter(x=>x.cid===c.id).length;return{q,sl,bn}};
+ const shown=list.filter(c=>{const e=S.col[c.id];const g=gInfo(c);const has=e||g.q||g.sl.length||g.bn;if(bFilter==='own')return has;if(bFilter==='miss')return!has;if(bFilter==='dupe')return e&&e.n>1;if(bFilter==='hits')return!['C','U','R','H','E'].includes(c.k);return true});
  $('#main').innerHTML=`<section class="sp" style="grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:24px;padding-bottom:0"><div><h1 class="sp-title" style="font-size:clamp(36px,5vw,52px)">${esc(set.name)}: ${own}/${set.total}</h1><div class="sp-sub">CARD LIST · MASTER SET</div><div class="bar" style="height:10px;margin:6px 0 10px"><i style="width:${own/set.total*100}%"></i></div><span class="note">Binder value ${fmt(val)} coins · ${dupes} duplicates worth ${fmt(dv)} coins</span></div><div class="sp-hero" style="aspect-ratio:2.4">${setLogo(set,'lg')}</div></section>
  <div class="toolbar"><div class="seg">${Object.entries(F).map(([k,l])=>`<button data-act="filt" data-f="${k}" class="${bFilter===k?'on':''}">${l}</button>`).join('')}</div><button class="ghost" data-act="selldupes">Sell all duplicates</button>${set.pools?'<button class="ghost" data-act="rates">Pull rates</button>':''}</div>
- <div class="cgrid">${shown.length?shown.map(c=>{const e=S.col[c.id];const g=gInfo(c);return`<div>${cardHTML(c,{miss:!e&&!g.q&&!g.sl.length,cnt:e&&e.n>1?e.n:0,rh:e&&e.rh?e.rh:0,badge:g.q?`AT PCG${g.q>1?' ×'+g.q:''}`:g.sl.length?`PCG ${Math.max(...g.sl.map(x=>x.g))}`:'',attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${esc(c.num)}</span></div></div>`}).join(''):'<p class="note">Nothing here yet.</p>'}</div>`}
+ <div class="cgrid">${shown.length?shown.map(c=>{const e=S.col[c.id];const g=gInfo(c);return`<div>${cardHTML(c,{miss:!e&&!g.q&&!g.sl.length&&!g.bn,cnt:e&&e.n>1?e.n:0,rh:e&&e.rh?e.rh:0,badge:g.q?`AT PCG${g.q>1?' ×'+g.q:''}`:g.bn?'ON BENCH':g.sl.length?`PCG ${Math.max(...g.sl.map(x=>x.g==='A'?0:x.g))||'A'}`:'',attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${esc(c.num)}</span></div></div>`}).join(''):'<p class="note">Nothing here yet.</p>'}</div>`}
 
 /* ================= SEALED INVENTORY ================= */
 function renderInv(){$('#main').innerHTML=`<h2 class="sec">Your sealed product <small>Open them whenever you like</small></h2>`+(S.inv.length?`<div class="inv">${S.inv.map(it=>{const set=SETBY[it.s],p=PRODUCTS[it.pid];return`<div class="invi">${prodArt(it.pid,set)}<div class="t"><b>${esc(set.name)}</b><span>${esc(prodName(it.pid,set))} · ${p.packs} pack${p.packs>1?'s':''}</span></div><button class="ybtn" data-act="open" data-i="${it.id}">Open</button></div>`}).join('')}</div>`:'<p class="note">No sealed product yet. Pick a set and buy something to open later.</p>')}
@@ -1136,7 +1325,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of['m-
  if(e.key===' '&&$('#m-open').classList.contains('on')&&cur&&!$('#m-card').classList.contains('on')&&!['BUTTON','SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();advance()}});
 
 /* ================= website auto-update ================= */
-const BUILD='2e3f4ea86a';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
+const BUILD='d627268702';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
 function busyNow(){return $('#m-open').classList.contains('on')||$('#m-trade').classList.contains('on')||$('#m-login')?.classList.contains('on')}
 function applyUpdate(){try{saveNow()}catch(_){}location.replace(location.pathname+'?v='+newBuild)}
 async function checkUpdate(){if(!WEB||BUILD.startsWith('__'))return;try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
