@@ -355,7 +355,7 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
 .wkhow p{margin:6px 0 0}
 .tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}.tool{display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.tool.own{border-color:rgba(34,197,94,.35)}.tool .note{flex:1;margin:0}
 .wgrid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px;align-items:start}@media(max-width:820px){.wgrid{grid-template-columns:1fr}}
-.bench{display:flex;flex-direction:column;gap:8px}.bslot{display:flex!important;flex-direction:row!important;width:100%;gap:10px;align-items:center;text-align:left;padding:8px;border-radius:12px;background:var(--p1);border:1px solid var(--ln);color:var(--ink);cursor:pointer}.bslot.on{border-color:var(--gold);background:rgba(255,200,61,.08)}.bslot .card{width:48px;flex:none}.bslot>span{flex:1;min-width:0}.bslot small{display:block;color:var(--mute)}
+.bench{display:flex;flex-direction:column;gap:8px}.wslot{display:flex!important;flex-direction:row!important;width:100%;gap:10px;align-items:center;text-align:left;padding:8px;border-radius:12px;background:var(--p1);border:1px solid var(--ln);color:var(--ink);cursor:pointer}.wslot.on{border-color:var(--gold);background:rgba(255,200,61,.08)}.wslot .card{width:48px;flex:none}.wslot>span{flex:1;min-width:0}.wslot small{display:block;color:var(--mute)}
 .crl{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow:auto}.cri{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;background:var(--p1)}
 .wa{display:flex;gap:18px;flex-wrap:wrap}.wleft{flex:none}.wright{flex:1;min-width:220px}
 .wcard{position:relative;width:240px;aspect-ratio:733/1024;border-radius:4.5%/3.3%;overflow:hidden;background:#222;user-select:none}.wcard img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
@@ -390,6 +390,34 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
 .rring{position:absolute;width:60px;height:60px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 10px rgba(255,200,61,.7);pointer-events:none;z-index:4}.rring.in{border-color:var(--green);box-shadow:0 0 14px rgba(34,197,94,.9)}
 
 .rring.near{border-color:#ffb35c}
+
+.pkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;max-height:58vh;overflow:auto;padding:4px}.pki{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--p1);border:1px solid var(--ln);border-radius:12px;padding:8px;color:var(--ink);cursor:pointer}.pki:hover{border-color:var(--gold)}.pki b{font-size:12px;line-height:1.2}.pki span{font-size:12px;color:var(--mute)}.pki .slab,.pki .card{width:100%}.pki img{max-width:100%}
+.evb{display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:16px;background:var(--p1);border:1px solid var(--ln);margin:14px 0 0}.evb.on{background:linear-gradient(90deg,rgba(255,200,61,.16),rgba(255,122,89,.1));border-color:rgba(255,200,61,.45)}.evb .evi{font-size:30px}.evb>div{flex:1;display:flex;flex-direction:column}.evb span{color:var(--mute);font-size:13px}
+.lvp{font-style:normal;font:800 11px Inter;background:var(--gold);color:#1a1300;border-radius:999px;padding:2px 7px;margin-left:6px}
+.cosr{display:flex;gap:10px;align-items:flex-start;margin-top:10px}.cosr>b{width:120px;flex:none;font-size:13px;padding-top:6px}.cosr>div{display:flex;gap:6px;flex-wrap:wrap}.cosb{border:1px solid var(--ln);background:var(--p1);color:var(--ink);border-radius:999px;padding:6px 12px;font:600 12px Inter;cursor:pointer}.cosb.on{background:var(--gold);color:#1a1300;border-color:var(--gold)}.cosb[disabled]{opacity:.45;cursor:not-allowed}.cosb small{opacity:.8}
+@media(max-width:600px){.cosr{flex-direction:column}.cosr>b{width:auto}}
+.shopopen{display:flex;gap:18px;align-items:center;margin-top:16px}.shopart{font-size:80px}
+.floor{position:relative;height:120px;border-radius:18px;margin:6px 0 16px;overflow:hidden;background:linear-gradient(180deg,#3b2f24 0 60%,#5a4632 60%);border:1px solid var(--ln)}.floor.loc1{background:linear-gradient(180deg,#2e3a4a 0 60%,#8a8f99 60%)}.floor.loc2{background:linear-gradient(180deg,#26203f 0 60%,#c9c3b5 60%)}
+.counter{position:absolute;right:24px;bottom:22px;font-size:44px}.signb{position:absolute;left:50%;top:10px;transform:translateX(-50%);font:400 22px "Lilita One";padding:4px 14px;border-radius:8px;background:#f4ead2;color:#3a2a10}.signb.s1{background:#1b1030;color:#ff6bd6;text-shadow:0 0 8px #ff6bd6,0 0 16px #ff6bd6}.signb.s2{background:#0b1220;color:#7df9ff;text-shadow:0 0 6px #7df9ff;box-shadow:0 0 18px rgba(125,249,255,.5)}
+.cust{position:absolute;bottom:18px;left:-60px;display:flex;flex-direction:column;align-items:center;animation:walk 4s ease-in-out forwards}.cava{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:800 18px Inter;color:#fff;border:3px solid rgba(0,0,0,.25)}.cust i{position:absolute;bottom:50px;white-space:nowrap;font:700 12px Inter;font-style:normal;background:#fff;color:#222;padding:3px 8px;border-radius:10px;opacity:0;animation:say 4s forwards}.cust i.ok{background:var(--green);color:#fff}
+@keyframes walk{0%{left:-60px}40%,60%{left:calc(100% - 150px)}100%{left:-60px}}@keyframes say{0%,35%{opacity:0}42%,62%{opacity:1}70%,100%{opacity:0}}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}.shi{display:flex;flex-direction:column;gap:4px;font-size:12px}.shi b{line-height:1.2}.shi .card,.shi .slab{width:100%}.chip.bad{background:rgba(255,93,108,.18);color:#ff9aa5}
+.offr{display:flex;gap:10px;align-items:center;margin-top:8px}.offr .card{width:60px;flex:none}
+.upr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln)}
+.slog{max-height:240px;overflow:auto;font-size:13px;display:flex;flex-direction:column;gap:6px}.slog small{color:var(--mute)}
+.auci{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}.auci>.card,.auci>.slab,.auci>img,.auci>div:first-child{width:84px;flex:none}.auci>div:last-child{flex:1}.abid{font:400 24px "Lilita One";margin:4px 0}.abid small{font:600 12px Inter;color:var(--mute)}
+.btyg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}.bty{display:flex;gap:12px;align-items:flex-start}.bty>.card{width:90px;flex:none}.bpay{font:400 26px "Lilita One";color:var(--gold);margin:4px 0}.bpay small{font:600 12px Inter;color:var(--mute)}
+.rrace{display:grid;grid-template-columns:50px 1fr 70px;gap:10px;align-items:center;margin-top:8px}.rrace .bar{height:12px}.rrace.rv .bar i{background:#ff7a59}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.badge{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;align-content:center;font-size:22px;background:var(--p1);border:2px dashed var(--ln);color:var(--mute)}.badge small{font-size:9px;font-weight:700}.badge.got{background:radial-gradient(circle at 35% 30%,#fff8,transparent 40%),var(--c);border:2px solid #fff8;color:#fff;box-shadow:0 0 14px var(--c)}
+.bracket{display:flex;gap:8px;margin:10px 0}.bracket>div{flex:1;padding:8px 10px;border-radius:12px;background:var(--p1);border:1px solid var(--ln)}.bracket small{display:block;color:var(--mute);font-size:11px}.bracket .won{border-color:var(--green);opacity:.7}.bracket .now{border-color:var(--gold);background:rgba(255,200,61,.1)}
+.spread{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:10px;perspective:1600px}.bpage{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:18px;border-radius:16px;background:linear-gradient(160deg,#1f5a3d,#123524);box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.4)}.bpage em{position:absolute;bottom:4px;right:12px;font-size:11px;color:rgba(255,255,255,.5)}
+.pocket{position:relative;aspect-ratio:63/88;border-radius:8px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}.pocket .card{width:100%}.pocket.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px;color:rgba(255,255,255,.4)}.pocket.empty span{font:400 22px "Lilita One"}.pocket.empty small{font-size:10px;line-height:1.2}.pocket.blank{opacity:.4}
+.pocket.add{border:2px dashed rgba(255,255,255,.25);background:rgba(255,255,255,.04);color:rgba(255,255,255,.5);font-size:30px;cursor:pointer}.pocket.gone .card{opacity:.35}.pkx{position:absolute;top:-6px;right:-6px;width:24px;height:24px;border-radius:50%;border:0;background:#000a;color:#fff;cursor:pointer;z-index:3}
+.flipr .bpage{animation:flipr .45s ease}.flipl .bpage{animation:flipl .45s ease}@keyframes flipr{0%{transform:rotateY(-35deg);opacity:.3}100%{transform:none}}@keyframes flipl{0%{transform:rotateY(35deg);opacity:.3}100%{transform:none}}
+.cs-cover-navy .bpage{background:linear-gradient(160deg,#1c2f5e,#0e1833)}.cs-cover-red .bpage{background:linear-gradient(160deg,#7a1c22,#3d0d10)}.cs-cover-carbon .bpage{background:repeating-linear-gradient(45deg,#222 0 6px,#1a1a1a 6px 12px)}.cs-cover-rival .bpage{background:linear-gradient(160deg,#8a3a1c,#2a120a)}.cs-cover-sparkle .bpage{background:radial-gradient(circle at 20% 20%,#fff3 0 2px,transparent 3px) 0 0/40px 40px,linear-gradient(160deg,#4b2a82,#1b0f33)}
+.cs-sleeve-blue :is(.cgrid,.bpage,.showg) .card{box-shadow:0 0 0 3px #4a9bff}.cs-sleeve-red :is(.cgrid,.bpage,.showg) .card{box-shadow:0 0 0 3px #ff5d6c}.cs-sleeve-gold :is(.cgrid,.bpage,.showg) .card{box-shadow:0 0 0 3px #ffc83d,0 0 12px rgba(255,200,61,.5)}.cs-sleeve-rainbow :is(.cgrid,.bpage,.showg) .card{box-shadow:0 0 0 3px #c77dff,0 0 0 6px #4aa8ff,0 0 14px rgba(255,255,255,.3)}
+.cs-slab-gold .slab-lb{background:linear-gradient(180deg,#ffe9a8,#d9b24a)}.cs-slab-black .slab-lb{background:linear-gradient(180deg,#2a2a2e,#111)}.cs-slab-black .slab-lb,.cs-slab-black .slab-lb b{color:#eee}.cs-slab-black .slab-lb small{color:#999}.cs-slab-holo .slab-lb{background:linear-gradient(90deg,#ffd1dc,#c9f0ff,#d8ffc9,#fff3b0)}.cs-slab-champ .slab-lb{background:linear-gradient(180deg,#5b33a0,#2e1858)}.cs-slab-champ .slab-lb b,.cs-slab-champ .slab-lb small{color:#f3eaff}.cs-slab-champ .slab-g b{color:#ffc83d}
+body:not(.cs-mat-none) .board{padding:16px;border-radius:22px}.cs-mat-forest .board{background:radial-gradient(circle at 50% 50%,#2f6b3a,#123018)}.cs-mat-ocean .board{background:radial-gradient(circle at 50% 50%,#1f5a8a,#0b2440)}.cs-mat-volcano .board{background:radial-gradient(circle at 50% 50%,#8a3a1c,#2a0f08)}.cs-mat-galaxy .board{background:radial-gradient(circle at 30% 30%,#fff2 0 1px,transparent 2px) 0 0/30px 30px,radial-gradient(circle,#3a1f6b,#0b0620)}.cs-mat-badge .board{background:conic-gradient(from 0deg,#5bd16b22,#4aa8ff22,#ff7a4522,#ffd23f22,#c77dff22,#d08b5b22,#6c6f8a22,#aab4c322,#5bd16b22),#151a14}
 
 .slabg,.showg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .grq{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.grqi{display:flex;gap:10px;align-items:center;padding:10px;border-radius:14px;background:var(--p1);border:1px solid var(--ln)}.grqi .card{width:64px;flex:none}
@@ -453,7 +481,7 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
  <button class="pill" id="back" hidden>&lt; Sets</button>
  <div class="brand" id="brand"><span class="ball"></span>PokéCoin<b>Shop</b></div>
  <nav class="navg" id="nav">
-  <button data-v="sets">SETS</button><button data-v="inv">SEALED<i id="invb"></i></button><button data-v="binder">BINDER<i id="grb" class="gr"></i></button><button data-v="work">WORKSHOP</button><button data-v="singles">SINGLES</button><button data-v="market">MARKET</button><button data-v="trade">TRADE</button><button data-v="earn">EARN</button><button data-v="battle">BATTLE</button><button data-v="stats">STATS</button>
+  <button data-v="sets">SETS</button><button data-v="inv">SEALED<i id="invb"></i></button><button data-v="binder">BINDER<i id="grb" class="gr"></i></button><button data-v="work">WORKSHOP</button><button data-v="shop">MY SHOP</button><button data-v="auc">AUCTIONS</button><button data-v="singles">SINGLES</button><button data-v="market">MARKET</button><button data-v="trade">TRADE</button><button data-v="earn">EARN</button><button data-v="battle">BATTLE</button><button data-v="stats">STATS</button>
  </nav>
  <button class="pill mepill" id="mebtn" hidden></button>
  <div class="coinpill" title="PokéCoins: fictional, in-game only"><span class="coin"></span><span id="coinv">0</span><small id="passv"></small></div>
@@ -597,12 +625,12 @@ function marketDayCheck(){const d=Math.floor(Date.now()/DAYMS);if(d!==MKD){MKD=d
 const FEE=.13;const net=v=>Math.round(v*(1-FEE));
 // Sealed product from older sets gets pricier once it goes out of print (after about 6 months).
 function setAgeMult(set){if(!set||set.type==='vintage'||!set.date)return 1;const mo=(MKD-Math.floor(Date.parse(set.date)/DAYMS))/30.4;return 1+Math.min(.6,Math.max(0,mo-6)*.04)}
-const priceOf=(pid,set)=>Math.round(PRODUCTS[pid].price*setAgeMult(set)/10)*10;
+const priceOf=(pid,set)=>Math.round(PRODUCTS[pid].price*setAgeMult(set)*evPackMult(pid,set)/10)*10;
 // Sealed product you keep unopened slowly gains value (about 0.4% a day, up to +50%).
-function sealedVal(it){const set=SETBY[it.s];if(!set||!PRODUCTS[it.pid])return 0;const days=Math.max(0,(Date.now()-(it.at||Date.now()))/DAYMS);return Math.round(priceOf(it.pid,set)*(1+Math.min(.5,days*.004)))}
+function sealedVal(it){const set=SETBY[it.s];if(!set||!PRODUCTS[it.pid])return 0;const days=Math.max(0,(Date.now()-(it.at||Date.now()))/DAYMS);return Math.round(priceOf(it.pid,set)/evPackMult(it.pid,set)*(1+Math.min(.5,days*.004)))}
 const LIM={box:{n:2},etb:{n:3},upc:{every:3,n:1},upcd:{every:3,n:1},upcn:{every:3,n:1},mb_bronze:{n:3},mb_silver:{n:2},mb_gold:{n:1}};
 function limState(pid,sid){const L=LIM[pid];if(!L)return null;const d=MKD;if(!S.lim||S.lim.d!==d)S.lim={d,b:{}};const key=pid+'|'+sid;const bought=S.lim.b[key]||0;
- const on=x=>!L.every||(x+Math.floor(hash('drop:'+key)*L.every))%L.every===0;const avail=on(d);const left=avail?Math.max(0,L.n-bought):0;let next=0;
+ const on=x=>!L.every||(x+Math.floor(hash('drop:'+key)*L.every))%L.every===0;const avail=on(d);const left=avail?Math.max(0,L.n+evLimBonus(pid,sid)-bought):0;let next=0;
  if(!left)for(let k=1;k<60;k++)if(on(d+k)){next=k;break}
  return{left,n:L.n,avail,next,key}}
 function limTake(pid,sid){const st=limState(pid,sid);if(st)S.lim.b[st.key]=(S.lim.b[st.key]||0)+1}
@@ -636,7 +664,7 @@ function sellSlab(id){const i=(S.slabs||[]).findIndex(s=>s.id===id);if(i<0)retur
 function gradingPanel(){const q=S.grq||[],sl=S.slabs||[];
  return`<div class="panel" style="margin-bottom:18px"><h3>PCG Grading</h3><p class="note">Open any card you own and choose “Send to grading”. Grades come back 1 to 10, based on centering, corners, edges and surface. Fresh pulls (opened in the last 48 hours) grade better. Use the Workshop tab to inspect, clean or press a card first, or to crack a slab and try again. A 10 is worth about 4× the raw card, a 9 about 1.7×, but a 6 is worth less than raw.</p>
  ${q.length?`<div class="grq">${q.map(x=>{const c=CARDS[x.cid];const left=x.ready-Date.now();return`<div class="grqi">${c?cardHTML(c,{rev:x.rev}):''}<div><b>${esc(c?.nm||'')}</b><div class="note">${GTIER[x.tier]?.n||''} grading</div>${left>0?`<span class="chip">Back in ${left>36e5?Math.ceil(left/36e5)+'h':Math.ceil(left/6e4)+' min'}</span>`:`<button class="ybtn" data-act="grrev" data-q="${x.id}">Reveal grade</button>`}</div></div>`}).join('')}</div>`:'<p class="note">Nothing at the grader right now.</p>'}
- ${sl.length?`<h3 style="margin-top:16px">Your slabs (${sl.length})</h3><div class="slabg tilt">${[...sl].sort((a,b)=>slabVal(b)-slabVal(a)).map(s=>`<div>${slabHTML(s)}<div class="ccap"><span><span class="coin s"></span> ${fmt(slabVal(s))}</span><span><button class="lnk" data-act="slabshow" data-s="${s.id}">${(S.show||[]).includes('slab:'+s.id)?'★ Shown':'☆ Showcase'}</button> <button class="lnk" data-act="slabsell" data-s="${s.id}">Sell ${fmt(net(slabVal(s)))}</button></span></div></div>`).join('')}</div>`:''}</div>`}
+ ${sl.length?`<h3 style="margin-top:16px">Your slabs (${sl.length})</h3><div class="slabg tilt">${[...sl].sort((a,b)=>slabVal(b)-slabVal(a)).map(s=>`<div>${slabHTML(s)}<div class="ccap"><span><span class="coin s"></span> ${fmt(slabVal(s))}</span><span><button class="lnk" data-act="slabshow" data-s="${s.id}">${(S.show||[]).includes('slab:'+s.id)?'★ Shown':'☆ Showcase'}</button> <button class="lnk" data-act="fphoto" data-k="slab" data-r="${s.id}">📸</button> <button class="lnk" data-act="slabsell" data-s="${s.id}">Sell ${fmt(net(slabVal(s)))}</button></span></div></div>`).join('')}</div>`:''}</div>`}
 
 /* ================= showcase & wishlist ================= */
 function toggleShow(key){S.show=S.show||[];const i=S.show.indexOf(key);if(i>=0)S.show.splice(i,1);else{if(S.show.length>=9){toast('Your showcase holds 9 cards. Remove one first.');return}S.show.push(key)}save();onlinePush()}
@@ -1011,13 +1039,14 @@ function showCard(cid){const c=CARDS[cid];if(!c)return;const e=S.col[cid];const 
  ${p>0?`<div class="oddbox"><h4>About 1 in ${oneIn(p)} packs</h4><div class="note" style="color:#cfd5cc">Chance to pull this exact card at least once within…</div>${marks.map(([k,l])=>{const q=atLeast(p,k);return`<div class="orow"><span>${esc(l)}</span><div class="bar"><i style="width:${q*100}%"></i></div><b>${pctS(q)}</b></div>`}).join('')}<div class="note" style="margin-top:6px">Every pack is independent. You can get it early, but the odds are low.</div></div>`:''}
  ${c.energy?'':`<div class="mkbox"><div class="note">Last 30 days${c.spike?' · <b style="color:#ffb35c">spiking today</b>':''}</div>${sparkSVG(mktSeries(c))}</div>`}
  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${c.energy?'':inStock(c)?`<button class="gbtn" id="buy1m" style="width:auto;padding:0 18px">Buy single · ${fmt(buyPrice(c))}</button>`:'<span class="chip">Singles: sold out until restock</span>'}${e&&e.n>1?`<button class="ybtn" id="selld">Sell ${e.n-1} duplicate${e.n>2?'s':''} (+${fmt(net(dupVal(cid)))})</button>`:''}${e?`<button class="ghost" id="sell1">Sell 1 (+${fmt(net(e.n-e.rh>0?c.p:c.rp))})</button>`:''}</div>
- ${c.energy?'':`<div class="cacts">${e?`<button class="ghost" id="gr-std">Send to grading · ${fmt(GTIER.std.fee(c))} (${GTIER.std.t})</button><button class="ghost" id="gr-exp">Express grading · ${fmt(GTIER.exp.fee(c))}</button><button class="ghost" id="tow">🔧 Workshop</button><button class="ghost" id="shw">${(S.show||[]).includes(cid)?'★ In showcase':'☆ Showcase'}</button>`:''}<button class="ghost" id="wsh">${S.wish?.[cid]?'♥ On wishlist':'♡ Wishlist'}</button></div><p class="note" style="margin:4px 0 0">Selling to the shop has a 13% fee.</p>`}</div></div>`;
+ ${c.energy?'':`<div class="cacts">${e?`<button class="ghost" id="gr-std">Send to grading · ${fmt(GTIER.std.fee(c))} (${GTIER.std.t})</button><button class="ghost" id="gr-exp">Express grading · ${fmt(GTIER.exp.fee(c))}</button><button class="ghost" id="tow">🔧 Workshop</button><button class="ghost" id="tshop">🏪 Sell in my shop</button><button class="ghost" id="tauc">🔨 Auction</button><button class="ghost" id="shw">${(S.show||[]).includes(cid)?'★ In showcase':'☆ Showcase'}</button>`:''}<button class="ghost" id="tpho">📸 Photo</button><button class="ghost" id="wsh">${S.wish?.[cid]?'♥ On wishlist':'♡ Wishlist'}</button></div><p class="note" style="margin:4px 0 0">Selling to the shop has a 13% fee.</p>`}</div></div>`;
  $('#m-card').classList.add('on');
  const bm=$('#buy1m');if(bm)bm.onclick=()=>{buySingle(cid);showCard(cid);refresh()};
  const sd=$('#selld');if(sd)sd.onclick=()=>{const v=sellDupes(cid);toast(`Sold duplicates for ${fmt(v)} coins`);showCard(cid);refresh()};
  const s1=$('#sell1');if(s1)s1.onclick=()=>{const v=sellN(cid);toast(`Sold for ${fmt(v)} coins`);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()};
  const gb=(id,t)=>{const b=$('#'+id);if(b)b.onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">${GTIER[t].n} grading</h3><p class="note">Send one ${esc(c.nm)} to PCG for ${fmt(GTIER[t].fee(c))} coins. It comes back in ${GTIER[t].t} with a grade from 1 to 10.${S.col[cid]?.pt&&Date.now()-S.col[cid].pt<48*36e5?' It’s a fresh pull, so it has a better shot at a 10.':' It isn’t a fresh pull, so a 10 is less likely.'}</p>`,()=>{closeModal('m-confirm');sendGrade(cid,t);if(S.col[cid])showCard(cid);else closeModal('m-card');refresh()},'Send it')};gb('gr-std','std');gb('gr-exp','exp');
  const tw=$('#tow');if(tw)tw.onclick=()=>{if(toBench(cid)){closeModal('m-card');go('work');toast(`${c.nm} is on your workshop bench`)}};
+ {const b1=$('#tshop');if(b1)b1.onclick=()=>{closeModal('m-card');shopList({k:'c',cid})};const b2=$('#tauc');if(b2)b2.onclick=()=>{closeModal('m-card');aucSell({k:'c',cid})};const b3=$('#tpho');if(b3)b3.onclick=()=>{closeModal('m-card');photo('card',cid)}}
  const sw=$('#shw');if(sw)sw.onclick=()=>{toggleShow(cid);showCard(cid)};const ws=$('#wsh');if(ws)ws.onclick=()=>{toggleWish(cid);showCard(cid)}}
 function dupVal(cid){const e=S.col[cid],c=CARDS[cid];if(!e||e.n<2)return 0;const k=e.n-1;const normals=Math.min(k,Math.max(0,e.n-e.rh-1));return normals*c.p+(k-normals)*c.rp}
 function sellN(cid){const e=S.col[cid],c=CARDS[cid];if(!e)return 0;let v;if(e.n-e.rh>0)v=c.p;else{v=c.rp;e.rh--}e.n--;if(e.n<=0)delete S.col[cid];v=net(v);addCoins(v);bump('sell');SFX.coin();return v}
@@ -1091,7 +1120,7 @@ function renderWork(){stopWork();clearTimeout(wtimer);{const bz=(S.bench||[]).ma
  <div class="panel wkhow"><h3>How PCG grades a card</h3><p class="note">Graders look at four things: <b>centering</b> (how even the borders are), <b>corners</b>, <b>edges</b> and the <b>surface</b>. A card starts at 10 and loses points for each flaw: dust −1, whitening −1, a dent or bend −2, a scratch −2, a crease −4. Centering sets the best grade it can get (60/40 can’t go above a 9) and is the one thing you can’t fix. Every flaw can be repaired with the right tool and a careful hand, but careless work adds new damage. Graders also differ a little, so the same card can come back one grade higher or lower. Fresh pulls have fewer flaws.</p></div>
  <div class="panel" style="margin:16px 0"><h3>Your tools</h3><div class="tools">${Object.entries(TOOLS).map(([k,T])=>{const own=tool(k);const n=k==='sol'?(S.tools?.sol||0):0;return`<div class="tool${own?' own':''}"><b>${esc(T.n)}</b><span class="note">${esc(T.d)}</span>${k==='sol'?`<span class="chip">${n} use${n===1?'':'s'} left</span><button class="ghost" data-act="tbuy" data-k="${k}">Buy · ${fmt(T.p)}</button>`:own?'<span class="chip ok">✓ Owned</span>':`<button class="ybtn" data-act="tbuy" data-k="${k}">Buy · ${fmt(T.p)}</button>`}</div>`}).join('')}</div></div>
  <div class="wgrid"><div class="panel"><h3>Bench (${S.bench.length}/${BENCHMAX})</h3>
-  ${S.bench.length?`<div class="bench">${S.bench.map(x=>{const c=CARDS[x.cid];const left=(x.until||0)-Date.now();return`<button class="bslot${x.id===wsel?' on':''}" data-act="wsel" data-b="${x.id}">${cardHTML(c,{rev:x.rev})}<span><b>${esc(c.nm)}</b><small>${left>0?`In the press · ${Math.ceil(left/1e3)}s`:x.insp?'Inspected':'Not inspected'}</small></span></button>`}).join('')}</div>`:'<p class="note">Open a card from your binder and choose “🔧 Workshop” to put it on the bench.</p>'}
+  ${S.bench.length?`<div class="bench">${S.bench.map(x=>{const c=CARDS[x.cid];const left=(x.until||0)-Date.now();return`<button class="wslot${x.id===wsel?' on':''}" data-act="wsel" data-b="${x.id}">${cardHTML(c,{rev:x.rev})}<span><b>${esc(c.nm)}</b><small>${left>0?`In the press · ${Math.ceil(left/1e3)}s`:x.insp?'Inspected':'Not inspected'}</small></span></button>`}).join('')}</div>`:'<p class="note">Open a card from your binder and choose “🔧 Workshop” to put it on the bench.</p>'}
   ${sl.length?`<h3 style="margin-top:16px">Crack a slab</h3><p class="note">Take a graded card out of its slab to fix it and send it again. Prying it open can ding a corner if you’re careless.</p><div class="crl">${[...sl].sort((a,b)=>slabVal(b)-slabVal(a)).slice(0,30).map(s=>`<div class="cri"><span><b>${esc(CARDS[s.cid]?.nm||'')}</b> <span class="chip">PCG ${s.g}</span></span><button class="ghost" data-act="wcrack" data-s="${s.id}">Crack</button></div>`).join('')}</div>`:''}
  </div><div class="panel" id="warea">${b?workArea(b):'<p class="note">Pick a card on the bench to work on it.</p>'}</div></div>`;
  hiSwap()}
@@ -1199,17 +1228,306 @@ Object.assign(ACT,{tbuy:a=>buyTool(a.dataset.k),wsel:a=>{wsel=a.dataset.b;render
  wback:()=>{const b=benchOf(wsel);if(b)benchBack(b.id);renderWork()},
  wgrade:a=>{const b=benchOf(wsel),t=a.dataset.t,c=CARDS[b?.cid];if(!b)return;confirmBox(`<h3 class="disp" style="font-size:24px">${GTIER[t].n} grading</h3><p class="note">Send ${esc(c.nm)} to PCG for ${fmt(GTIER[t].fee(c))} coins. It comes back in ${GTIER[t].t}.</p>`,()=>{closeModal('m-confirm');benchGrade(b.id,t)},'Send it')}});
 
+/* ================= shared helpers for shop, auctions, bounties ================= */
+const fid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const NPCN=['Maya','Theo','Priya','Leo','Zoe','Omar','Hana','Felix','Ivy','Sam','Nora','Ravi','Ellie','Jonah','Kai','Lucia','Ben','Aria','Milo','Tess'];
+const rnF=(a,b)=>a+Math.random()*(b-a);
+function itemVal(it){if(!it)return 0;if(it.k==='c'){const c=CARDS[it.cid];return c?(it.rev?c.rp:c.p):0}if(it.k==='s')return slabVal(it.slab);if(it.k==='p')return sealedVal(it.it);return 0}
+function itemName(it){if(it.k==='c')return(CARDS[it.cid]?.nm||'Card')+(it.rev?' (reverse)':'');if(it.k==='s')return`${CARDS[it.slab.cid]?.nm||'Card'} PCG ${it.slab.g}`;const set=SETBY[it.it.s];return`${set?.name||''} ${prodName(it.it.pid,set)}`}
+function itemCard(it){return it.k==='c'?CARDS[it.cid]:it.k==='s'?CARDS[it.slab.cid]:null}
+function itemArt(it){if(it.k==='c'){const c=CARDS[it.cid];return c?cardHTML(c,{rev:it.rev}):''}if(it.k==='s')return slabHTML(it.slab);return prodArt(it.it.pid,SETBY[it.it.s])}
+function takeCardCopy(cid){const e=S.col[cid];if(!e)return null;const rev=e.n-e.rh<=0;if(rev)e.rh--;e.n--;if(e.n<=0)delete S.col[cid];return{k:'c',cid,rev}}
+function giveItem(it){if(it.k==='c')addCard(CARDS[it.cid],it.rev);else if(it.k==='s'){S.slabs=S.slabs||[];S.slabs.push(it.slab)}else if(it.k==='p')S.inv.push(it.it)}
+function takeRef(ref){if(ref.k==='c')return takeCardCopy(ref.cid);if(ref.k==='s'){const i=(S.slabs||[]).findIndex(x=>x.id===ref.id);if(i<0)return null;const sl=S.slabs.splice(i,1)[0];S.show=(S.show||[]).filter(x=>x!=='slab:'+sl.id);return{k:'s',slab:sl}}
+ if(ref.k==='p'){const i=S.inv.findIndex(x=>x.id===ref.id);if(i<0)return null;return{k:'p',it:S.inv.splice(i,1)[0]}}return null}
+const sellVal=it=>Math.round(itemVal(it)*evValMult(itemCard(it)));
+
+// a picker for cards, slabs or sealed products you own
+document.body.insertAdjacentHTML('beforeend','<div class="modal" id="m-pick"><div class="mbox" style="max-width:860px"><div id="pickc"></div></div></div>');
+let PK=null;
+function pickItem(title,opt,cb){PK={title,opt,cb,tab:opt.tabs[0],q:''};drawPick();$('#m-pick').classList.add('on')}
+function drawPick(){const {title,opt,tab,q}=PK;const ql=q.toLowerCase();let items=[];
+ if(tab==='c')items=Object.keys(S.col).filter(id=>CARDS[id]&&!CARDS[id].energy&&(!ql||CARDS[id].nm.toLowerCase().includes(ql))).map(id=>({ref:{k:'c',cid:id},v:CARDS[id].p,html:cardHTML(CARDS[id]),nm:CARDS[id].nm,n:S.col[id].n})).sort((a,b)=>b.v-a.v).slice(0,150);
+ if(tab==='s')items=(S.slabs||[]).filter(s=>!ql||(CARDS[s.cid]?.nm||'').toLowerCase().includes(ql)).map(s=>({ref:{k:'s',id:s.id},v:slabVal(s),html:slabHTML(s),nm:`${CARDS[s.cid]?.nm} PCG ${s.g}`})).sort((a,b)=>b.v-a.v);
+ if(tab==='p')items=S.inv.map(it=>({ref:{k:'p',id:it.id},v:sealedVal(it),html:prodArt(it.pid,SETBY[it.s]),nm:itemName({k:'p',it})})).filter(x=>!ql||x.nm.toLowerCase().includes(ql));
+ const TN={c:'Cards',s:'Slabs',p:'Sealed'};
+ $('#pickc').innerHTML=`<h3 class="disp" style="font-size:26px">${esc(title)}</h3>${opt.note?`<p class="note">${opt.note}</p>`:''}<div class="toolbar">${opt.tabs.length>1?`<div class="seg">${opt.tabs.map(t=>`<button data-pt="${t}" class="${t===tab?'on':''}">${TN[t]}</button>`).join('')}</div>`:''}<input id="pkq" placeholder="Search" value="${esc(q)}"></div>
+ <div class="pkg">${items.map((x,i)=>`<button class="pki" data-pi="${i}">${x.html}<b>${esc(x.nm)}</b><span><span class="coin s"></span> ${fmt(x.v)}${x.n>1?` · ×${x.n}`:''}</span></button>`).join('')||'<p class="note">Nothing here.</p>'}</div><div class="acts"><button class="ghost" data-close="m-pick">Cancel</button></div>`;
+ $$('#pickc [data-pt]').forEach(b=>b.onclick=()=>{PK.tab=b.dataset.pt;drawPick()});
+ const qi=$('#pkq');qi.oninput=()=>{PK.q=qi.value;drawPick();const t=$('#pkq');t.focus();t.setSelectionRange(t.value.length,t.value.length)};
+ $$('#pickc [data-pi]').forEach(b=>b.onclick=()=>{const x=items[+b.dataset.pi];closeModal('m-pick');PK.cb(x.ref)})}
+function askNum(title,html,def,cb,ok='OK'){confirmBox(`<h3 class="disp" style="font-size:24px">${esc(title)}</h3>${html}<input id="anum" type="number" min="1" value="${def}" style="width:100%;margin-top:8px">`,()=>{const v=Math.round(+$('#anum').value);if(!(v>0))return toast('Enter a number above 0');closeModal('m-confirm');cb(v)},ok);setTimeout(()=>{const i=$('#anum');if(i){i.focus();i.select();i.onkeydown=e=>{if(e.key==='Enter')$('#cok').click()}}},50)}
+
+/* ================= events ================= */
+const EVS=[{id:'conv',ic:'🎪',n:'Card Convention',d:'Twice as many customers at your shop, and extra bidders in every auction.'},
+ {id:'grade',ic:'🏅',n:'Grading Weekend',d:'PCG grading fees are half price.'},
+ {id:'rush',ic:'🚀',n:'Release Day Rush',d:'Everything from {set} is 10% off, with double booster box and ETB limits.'},
+ {id:'frenzy',ic:'📈',n:'Price Frenzy',d:'Collectors pay 40% more for {mon} cards at your shop, in auctions and on bounties.'},
+ {id:'bounty',ic:'🎯',n:'Bounty Bonanza',d:'Bounty rewards are 50% higher, and new bounties appear twice as fast.'}];
+const dayN=()=>Math.floor(Date.now()/DAYMS);
+function evAt(d){const dow=(d+3)%7,w=Math.floor((d+3)/7);// 0 = Monday
+ if(dow>=4)return{e:EVS[Math.floor(hash('evw'+w)*EVS.length)],start:d-(dow-4),end:d-(dow-4)+3,kind:'Weekend'};
+ if(dow===1||dow===2){const a=Math.floor(hash('evw'+w)*EVS.length);let b=Math.floor(hash('evm'+w)*EVS.length);if(b===a)b=(b+1)%EVS.length;return{e:EVS[b],start:d-(dow-1),end:d-(dow-1)+2,kind:'Midweek'}}return null}
+function EV(){const r=evAt(dayN());return r?r.e:null}
+const evIs=id=>EV()?.id===id;
+const NEWSET=()=>[...SETS].filter(s=>s.type!=='vintage'&&s.pools).sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];
+function frenzyMon(){const w=Math.floor((dayN()+3)/7);const pool=SETS.filter(s=>s.pools).flatMap(s=>BYSET[s.id].filter(c=>['DR','UR','SIR','IR','MHR'].includes(c.k)&&isMon(c)));const c=pool[Math.floor(hash('fz'+w)*pool.length)];return c?c.nm.replace(/^Mega /,'').replace(/^.*'s /,'').replace(/ ex$/,'').split(' ')[0]:'Pikachu'}
+function evValMult(c){return c&&evIs('frenzy')&&c.nm.includes(frenzyMon())?1.4:1}
+function evPackMult(pid,set){return evIs('rush')&&set&&set.id===NEWSET()?.id?.9:1}
+function evLimBonus(pid,sid){return evIs('rush')&&sid===NEWSET()?.id&&(pid==='box'||pid==='etb')?(LIM[pid]?.n||0):0}
+const evText=e=>e.d.replace('{set}',NEWSET()?.name||'the newest set').replace('{mon}',frenzyMon());
+function evBanner(){const d=dayN();const r=evAt(d);if(r){const left=(r.end*DAYMS)-Date.now();return`<div class="evb on"><span class="evi">${r.e.ic}</span><div><b>${r.kind} event: ${esc(r.e.n)}</b><span>${esc(evText(r.e))}</span></div><span class="chip">Ends in ${left>DAYMS?Math.floor(left/DAYMS)+'d '+Math.floor(left%DAYMS/36e5)+'h':Math.ceil(left/36e5)+'h'}</span></div>`}
+ for(let k=1;k<8;k++){const n=evAt(d+k);if(n&&n.start===d+k){return`<div class="evb"><span class="evi">${n.e.ic}</span><div><b>Next event: ${esc(n.e.n)}</b><span>${esc(evText(n.e))}</span></div><span class="chip">Starts in ${k} day${k>1?'s':''}</span></div>`}}return''}
+{const s0=GTIER.std.fee,e0=GTIER.exp.fee;GTIER.std.fee=c=>Math.round(s0(c)*(evIs('grade')?.5:1));GTIER.exp.fee=c=>Math.round(e0(c)*(evIs('grade')?.5:1))}
+
+/* ================= trainer level, XP and cosmetics ================= */
+const XPV={pack:12,sell:2,grade:40,trade:25,single:5,bwin:50,win:15,route:15,dig:10,exped:20,booth:10,memory:10,blur:8,guess:8,shift:10,ir:30,shopsale:15,auction:30,bounty:60,gym:150,tour:250,gem10:100};
+const lvNeed=L=>200+L*150;
+function lvInfo(){let xp=S.xp||0,L=1;while(xp>=lvNeed(L)){xp-=lvNeed(L);L++}return{L,xp,need:lvNeed(L)}}
+function addXP(n){if(!S)return;const before=lvInfo().L;S.xp=(S.xp||0)+n;const after=lvInfo().L;
+ if(after>before){let coins=0;for(let L=before+1;L<=after;L++)coins+=300*L;addCoins(coins);const un=cosAll().filter(x=>x.lv&&x.lv>before&&x.lv<=after).map(x=>x.n);SFX.big();toast(`Level up! You’re level ${after}. +${fmt(coins)} coins${un.length?' · Unlocked: '+un.join(', '):''}`)}
+ lvPill()}
+{const b0=bump;bump=function(ev,n=1){b0(ev,n);addXP((XPV[ev]??3)*n)}}
+const COS={
+ title:[{id:'rookie',n:'Rookie Collector',lv:1},{id:'ripper',n:'Pack Ripper',lv:3},{id:'binder',n:'Binder Builder',lv:5},{id:'guru',n:'Grading Guru',lv:8},{id:'merchant',n:'Shop Owner',req:()=>!!S.shop?.open,rq:'Open your own shop'},{id:'shark',n:'Auction Shark',lv:12},{id:'gymc',n:'Gym Conqueror',req:()=>Object.keys(S.badges||{}).length>=8,rq:'Earn all 8 gym badges'},{id:'rival',n:'Rival Crusher',req:()=>(S.rival?.wins||0)>0,rq:'Win a rival race'},{id:'champ',n:'Cup Champion',req:()=>(S.cups||0)>0,rq:'Win the Champion’s Cup'},{id:'legend',n:'Living Legend',lv:25}],
+ slab:[{id:'classic',n:'Classic label',lv:1},{id:'gold',n:'Gold label',lv:6},{id:'black',n:'Black label',lv:10},{id:'holo',n:'Holo label',lv:15},{id:'champ',n:'Champion label',req:()=>(S.cups||0)>0,rq:'Win the Champion’s Cup'}],
+ mat:[{id:'none',n:'Plain table',lv:1},{id:'forest',n:'Forest playmat',lv:4},{id:'ocean',n:'Ocean playmat',lv:7},{id:'volcano',n:'Volcano playmat',lv:11},{id:'badge',n:'Badge playmat',req:()=>Object.keys(S.badges||{}).length>=8,rq:'Earn all 8 gym badges'},{id:'galaxy',n:'Galaxy playmat',lv:18}],
+ cover:[{id:'green',n:'Green binder',lv:1},{id:'navy',n:'Navy binder',lv:2},{id:'red',n:'Red binder',lv:5},{id:'carbon',n:'Carbon binder',lv:9},{id:'rival',n:'Rival binder',req:()=>(S.rival?.wins||0)>0,rq:'Win a rival race'},{id:'sparkle',n:'Sparkle binder',lv:14}],
+ sleeve:[{id:'none',n:'No sleeves',lv:1},{id:'blue',n:'Blue sleeves',lv:3},{id:'red',n:'Red sleeves',lv:6},{id:'gold',n:'Gold sleeves',lv:13},{id:'rainbow',n:'Rainbow sleeves',lv:20}]};
+const COSN={title:'Title',slab:'Slab label',mat:'Battle playmat',cover:'Binder cover',sleeve:'Card sleeves'};
+const cosAll=()=>Object.values(COS).flat();
+const cosOk=x=>x.req?x.req():lvInfo().L>=x.lv;
+function cosGet(cat){S.cos=S.cos||{};const id=S.cos[cat];const x=COS[cat].find(y=>y.id===id);return x&&cosOk(x)?x:COS[cat][0]}
+function applyCos(){if(!S)return;const b=document.body;b.className=b.className.split(' ').filter(c=>!c.startsWith('cs-')).join(' ');for(const k of ['slab','mat','cover','sleeve'])b.classList.add(`cs-${k}-${cosGet(k).id}`)}
+function lvPill(){const b=$('#mebtn');if(!b||!S)return;let p=b.querySelector('.lvp');if(!p){b.insertAdjacentHTML('beforeend','<i class="lvp"></i>');p=b.querySelector('.lvp')}const i=lvInfo();p.textContent='Lv '+i.L;p.title=`${fmt(i.xp)} / ${fmt(i.need)} XP to level ${i.L+1}`}
+function levelPanel(){const i=lvInfo();return`<div class="panel" style="margin:16px 0"><h3>Trainer level ${i.L} <small class="note">· ${esc(cosGet('title').n)}</small></h3><div class="bar" style="height:10px;margin:8px 0"><i style="width:${i.xp/i.need*100}%"></i></div><p class="note">${fmt(i.xp)} / ${fmt(i.need)} XP to level ${i.L+1}. You earn XP from everything: opening packs, grading, battles, your shop, auctions and bounties. Each level gives coins and can unlock cosmetics.</p>
+ ${Object.entries(COS).map(([cat,list])=>`<div class="cosr"><b>${COSN[cat]}</b><div>${list.map(x=>{const ok=cosOk(x),on=cosGet(cat).id===x.id;return`<button class="cosb${on?' on':''}" ${ok?`data-act="fcos" data-c="${cat}" data-i="${x.id}"`:'disabled'} title="${ok?'':esc(x.rq||'Reach level '+x.lv)}">${ok?'':'🔒 '}${esc(x.n)}${ok?'':` <small>${esc(x.rq||'Lv '+x.lv)}</small>`}</button>`}).join('')}</div></div>`).join('')}</div>`}
+
+/* ================= my card shop ================= */
+const SHOPUP={shelf:{n:'Shelves',lv:['6 spots','12 spots','18 spots','24 spots'],cost:[0,4000,10000,25000]},case:{n:'Display case',lv:['None','Glass case'],cost:[0,6000]},loc:{n:'Location',lv:['Back alley','Strip mall','Downtown'],cost:[0,8000,30000]},sign:{n:'Sign',lv:['Paper sign','Neon sign','Big LED sign'],cost:[0,3000,12000]}};
+const SHELF=[6,12,18,24],LOCM=[1,1.7,2.6],SIGNM=[0,.05,.1],CASEMIN=3000,SHOPOPEN=5000;
+const shopS=()=>{S.shop=S.shop||{open:false,lv:{shelf:0,case:0,loc:0,sign:0},list:[],log:[],offers:[],last:Date.now(),sold:0,earned:0};return S.shop};
+function shopLog(m,ic='🛒'){const sh=shopS();sh.log.unshift({t:Date.now(),m,ic});sh.log.length=Math.min(sh.log.length,25)}
+let shopAnim=[];
+function shopTick(){const sh=shopS();if(!sh.open){sh.last=Date.now();return 0}const now=Date.now();const el=Math.min(8*36e5,now-sh.last);const iv=120e3/LOCM[sh.lv.loc]/(evIs('conv')?2:1);
+ const ex=el/iv;let n=Math.floor(ex)+(Math.random()<ex%1?1:0);if(n<=0){return 0}sh.last=now;n=Math.min(n,300);let sales=[],ev=0;
+ sh.offers=sh.offers.filter(o=>o.ends>now);
+ for(let i=0;i<n;i++){const who=rnd(NPCN);
+  if(Math.random()<.12&&sh.offers.length<3){const set=rnd(SETS.filter(s=>s.pools));const c=rnd(BYSET[set.id].filter(x=>!x.energy&&x.p>=20));if(c){sh.offers.push({id:fid(),cid:c.id,who,price:Math.max(5,Math.round(c.p*rnF(.55,.8))),ends:now+15*6e4});shopLog(`${who} wants to sell you a ${c.nm}`,'💬');shopAnim.push({who,m:'Want to buy this?'});ev++}continue}
+  if(!sh.list.length){if(i<3)shopLog(`${who} came in, but your shelves were empty`,'🚪');shopAnim.push({who,m:'Empty shelves…'});ev++;continue}
+  const L=rnd(sh.list);const v=sellVal(L.item);const will=v*rnF(.8,1.22)*(1+SIGNM[sh.lv.sign]);
+  if(L.price<=will){sh.list=sh.list.filter(x=>x!==L);addCoins(L.price);sh.sold++;sh.earned+=L.price;sales.push(L);shopLog(`${who} bought ${itemName(L.item)} for ${fmt(L.price)}`,'💰');shopAnim.push({who,m:'Sold! +'+fmt(L.price),ok:1});bump('shopsale');ev++}
+  else{shopLog(`${who} liked ${itemName(L.item)}, but ${fmt(L.price)} was too much`,'🤔');shopAnim.push({who,m:'Too pricey'});ev++}}
+ if(sales.length&&view!=='shop'){SFX.coin();toast(`Your shop sold ${sales.length===1?itemName(sales[0].item):sales.length+' items'} for ${fmt(sales.reduce((a,x)=>a+x.price,0))} coins`)}
+ save();renderCoins();return ev}
+function shopList(ref){const sh=shopS();if(!sh.open)return toast('Open your shop first (My Shop tab)');if(sh.list.length>=SHELF[sh.lv.shelf]){SFX.bad();return toast('Your shelves are full. Upgrade them or wait for a sale.')}
+ const peek=ref.k==='c'?{k:'c',cid:ref.cid,rev:S.col[ref.cid]&&S.col[ref.cid].n-S.col[ref.cid].rh<=0}:ref.k==='s'?{k:'s',slab:(S.slabs||[]).find(x=>x.id===ref.id)}:{k:'p',it:S.inv.find(x=>x.id===ref.id)};
+ const v=sellVal(peek);if((ref.k==='s'||v>=CASEMIN)&&!sh.lv.case){SFX.bad();return toast(`Slabs and items worth ${fmt(CASEMIN)}+ need a display case. Upgrade your shop first.`)}
+ askNum(`Price for ${itemName(peek)}`,`<p class="note">Market value ${fmt(v)}. Customers pay between about 80% and 120% of market${sh.lv.sign?` (your sign adds ${SIGNM[sh.lv.sign]*100}%)`:''}. Higher prices sell slower. Your shop charges no fee.</p>`,v,price=>{const it=takeRef(ref);if(!it)return;sh.list.push({id:fid(),item:it,price,at:Date.now()});save();toast(`${itemName(it)} is on your shelf for ${fmt(price)}`);if(view==='shop')renderShop();else refresh()},'Put it on the shelf')}
+let shopIv=null;
+function renderShop(){const sh=shopS();shopTick();
+ if(!sh.open){$('#main').innerHTML=evBanner()+`<h2 class="sec">My Card Shop</h2><div class="panel shopopen"><div class="shopart">🏪</div><div><h3>Open your own card shop</h3><p class="note">Rent a little storefront, put cards, slabs and sealed product on the shelves, and set your own prices. Customers walk in and buy if your price seems fair. There’s no selling fee, but overprice and they walk out. Customers also sometimes offer to sell you their cards. Upgrade your shelves, display case, location and sign as you grow.</p><button class="ybtn" data-act="fshopopen" ${S.coins<SHOPOPEN?'disabled':''}>Open the shop · ${fmt(SHOPOPEN)}</button></div></div>`;return}
+ const cap=SHELF[sh.lv.shelf];
+ $('#main').innerHTML=evBanner()+`<h2 class="sec">${esc(SHOPUP.loc.lv[sh.lv.loc])} Card Shop <small>${sh.sold} sold · ${fmt(sh.earned)} coins earned · a customer about every ${Math.round(120/LOCM[sh.lv.loc]/(evIs('conv')?2:1))}s</small></h2>
+ <div class="floor loc${sh.lv.loc}" id="floor"><div class="counter">🧑‍💼</div><div class="signb s${sh.lv.sign}">${esc(ME?.name||'My')}’s Cards</div></div>
+ <div class="wgrid"><div class="panel"><h3>Shelves (${sh.list.length}/${cap})</h3><div class="wbtns" style="margin:0 0 10px"><button class="ybtn" data-act="fshopadd" ${sh.list.length>=cap?'disabled':''}>+ Stock a shelf</button></div>
+  <div class="shelf">${sh.list.map(L=>{const v=sellVal(L.item);const r=L.price/v;return`<div class="shi">${itemArt(L.item)}<b>${esc(itemName(L.item))}</b><span class="note">Market ${fmt(v)}</span><span class="chip ${r>1.15?'bad':r<=.95?'ok':''}">${fmt(L.price)} · ${r>1.15?'pricey':r<=.95?'bargain':'fair'}</span><span><button class="lnk" data-act="fshopprice" data-l="${L.id}">Price</button> <button class="lnk" data-act="fshopback" data-l="${L.id}">Take back</button></span></div>`}).join('')||'<p class="note">Empty shelves. Stock some cards!</p>'}</div></div>
+ <div><div class="panel"><h3>Customer offers</h3>${sh.offers.filter(o=>o.ends>Date.now()).map(o=>{const c=CARDS[o.cid];return`<div class="offr">${cardHTML(c)}<div><b>${esc(o.who)} offers ${esc(c.nm)}</b><div class="note">Market ${fmt(c.p)} · asking ${fmt(o.price)} · leaves in ${Math.ceil((o.ends-Date.now())/6e4)} min</div><button class="gbtn" style="width:auto;padding:0 14px;height:34px" data-act="fofbuy" data-o="${o.id}" ${S.coins<o.price?'disabled':''}>Buy ${fmt(o.price)}</button> <button class="lnk" data-act="fofno" data-o="${o.id}">No thanks</button></div></div>`}).join('')||'<p class="note">No offers right now. Customers sometimes bring cards to sell.</p>'}</div>
+ <div class="panel" style="margin-top:16px"><h3>Upgrades</h3>${Object.entries(SHOPUP).map(([k,U])=>{const l=sh.lv[k],nx=U.cost[l+1];return`<div class="upr"><div><b>${U.n}</b><div class="note">${esc(U.lv[l])}${nx?` → ${esc(U.lv[l+1])}`:' · max'}</div></div>${nx?`<button class="ghost" data-act="fshopup" data-k="${k}" ${S.coins<nx?'disabled':''}>${fmt(nx)}</button>`:'<span class="chip ok">✓</span>'}</div>`}).join('')}<p class="note">Location brings more customers. A sign makes them pay a bit more. A display case lets you sell slabs and anything worth ${fmt(CASEMIN)}+.</p></div>
+ <div class="panel" style="margin-top:16px"><h3>Shop log</h3><div class="slog">${sh.log.map(l=>`<div>${l.ic} ${esc(l.m)} <small>${tAgo(l.t)}</small></div>`).join('')||'<p class="note">Nothing yet.</p>'}</div></div></div></div>`;
+ clearInterval(shopIv);shopIv=setInterval(()=>{if(view!=='shop'){clearInterval(shopIv);return}const n=shopTick();if(n){const a=shopAnim.splice(0);playCust(a);setTimeout(()=>{if(view==='shop'&&!$('#m-confirm.on')&&!$('#m-pick.on'))renderShop()},3300)}},3000);
+ shopAnim=[]}
+function tAgo(t){const s=(Date.now()-t)/1000;return s<60?'just now':s<3600?Math.floor(s/60)+'m ago':Math.floor(s/3600)+'h ago'}
+function playCust(list){const fl=$('#floor');if(!fl)return;list.slice(0,3).forEach((a,i)=>{const d=document.createElement('div');d.className='cust';d.style.animationDelay=i*.5+'s';d.innerHTML=`<span class="cava" style="background:hsl(${Math.floor(hash(a.who)*360)} 60% 55%)">${esc(a.who[0])}</span><i class="${a.ok?'ok':''}">${esc(a.m)}</i>`;fl.appendChild(d);setTimeout(()=>d.remove(),4200+i*500)})}
+
+/* ================= auction house ================= */
+const aucS=()=>{S.auc=S.auc||{mine:[],buy:[],won:0,sold:0};return S.auc};
+const ADUR=[[2*6e4,'2 minutes',0],[10*6e4,'10 minutes',1],[60*6e4,'1 hour',2]];
+const AFEE=.1;const ainc=v=>Math.max(10,Math.round(v*.03/10)*10||10);
+function aucSell(ref){const peek=ref.k==='c'?{k:'c',cid:ref.cid,rev:S.col[ref.cid]&&S.col[ref.cid].n-S.col[ref.cid].rh<=0}:ref.k==='s'?{k:'s',slab:(S.slabs||[]).find(x=>x.id===ref.id)}:{k:'p',it:S.inv.find(x=>x.id===ref.id)};const v=sellVal(peek);
+ confirmBox(`<h3 class="disp" style="font-size:24px">Auction ${esc(itemName(peek))}</h3><p class="note">Market value ${fmt(v)}. Bidders each have their own top price, so it can sell for more or less than market. Longer auctions draw more bidders. The auction house keeps 10%.</p>
+  <label class="note">Starting bid</label><input id="astart" type="number" value="${Math.max(10,Math.round(v*.5))}" style="width:100%"><label class="note" style="display:block;margin-top:8px">Length</label><div class="seg" id="adur">${ADUR.map((d,i)=>`<button data-i="${i}" class="${i===1?'on':''}">${d[1]}</button>`).join('')}</div>`,()=>{
+  const st=Math.max(1,Math.round(+$('#astart').value||1));const di=+($('#adur .on')?.dataset.i||1);closeModal('m-confirm');const it=takeRef(ref);if(!it)return;startAuction(it,st,di)},'Start auction');
+ setTimeout(()=>$$('#adur button').forEach(b=>b.onclick=()=>{$$('#adur button').forEach(x=>x.classList.remove('on'));b.classList.add('on')}),30)}
+function startAuction(it,start,di){const v=sellVal(it),[dur,,extra]=ADUR[di];const now=Date.now();let n=2+Math.floor(Math.random()*3)+extra+(evIs('conv')?2:0);
+ const bidders=Array.from({length:n},()=>({who:rnd(NPCN),max:v*rnF(.7,1.22)}));if(Math.random()<.12){bidders[0].max=v*rnF(1.25,1.7);if(bidders[1])bidders[1].max=v*rnF(1.2,1.6)}
+ bidders.sort((a,b)=>b.max-a.max);const top=bidders[0],sec=bidders[1];let final=0,winner=null;
+ if(top.max>=start){final=Math.round(Math.max(start,Math.min(top.max,(sec&&sec.max>=start?sec.max:start)+ainc(v))));winner=top.who}
+ const bids=[];if(winner){let p=start;const steps=[];const act=bidders.filter(b=>b.max>=start);while(p<final&&steps.length<14){steps.push(p);p=Math.min(final,p+Math.max(ainc(v),Math.round((final-start)/rnF(4,9))))}steps.push(final);
+  const ts=steps.map(()=>rnF(.05,.97)).sort();steps.forEach((amt,i)=>bids.push({t:now+ts[i]*dur,amt,who:i===steps.length-1?winner:rnd(act).who}))}
+ aucS().mine.push({id:fid(),item:it,start,ends:now+dur,bids,final,winner,v});save();toast(`Auction started: ${itemName(it)}`);if(view==='auc')renderAuc();else refresh()}
+function aucGen(){const A=aucS();const now=Date.now();while(A.buy.length<5){const sets=SETS.filter(s=>s.pools);const set=rnd(sets);const pool=BYSET[set.id].filter(c=>!c.energy&&c.p>=150);if(!pool.length)continue;const c=rnd(pool);
+ let item;if(Math.random()<.3){const g=rnd([7,8,8,9,9,9,10]);item={k:'s',slab:{id:fid(),cid:c.id,rev:false,g,at:now}}}else item={k:'c',cid:c.id,rev:false};const v=itemVal(item);
+ A.buy.push({id:fid(),item,v,cur:Math.max(10,Math.round(v*.45/10)*10),npc:rnd(NPCN),npcMax:v*rnF(.75,1.15),ends:now+rnF(4,30)*6e4,myMax:0,lead:'npc'})}}
+function aucBid(id){const a=aucS().buy.find(x=>x.id===id);if(!a||a.ends<=Date.now())return;const inc=ainc(a.v);const min=a.lead==='me'?a.myMax+inc:a.cur+inc;
+ askNum(`Bid on ${itemName(a.item)}`,`<p class="note">Market value ${fmt(a.v)}. Current bid ${fmt(a.cur)}${a.lead==='me'?' (you’re winning)':''}. Enter the most you’ll pay: the house bids for you only as high as needed. Your coins are held until the auction ends; you get back anything you don’t spend.</p>`,min,amt=>{
+  if(amt<min)return toast(`Your bid must be at least ${fmt(min)}`);const extra=amt-a.myMax;if(S.coins<extra){SFX.bad();return toast('Not enough PokéCoins')}S.coins-=extra;a.myMax=amt;
+  if(amt>a.npcMax){a.cur=Math.round(Math.max(a.cur,Math.min(amt,a.npcMax+inc)));a.lead='me';SFX.coin();toast(`You’re the top bidder at ${fmt(a.cur)}`)}
+  else{a.cur=Math.round(Math.min(a.npcMax,amt+inc));S.coins+=a.myMax;a.myMax=0;a.lead='npc';SFX.bad();toast(`${a.npc} outbid you right away. Now at ${fmt(a.cur)}`)}
+  if(a.ends-Date.now()<30e3)a.ends+=30e3;save();renderCoins();renderAuc()},'Place bid')}
+function aucTick(){const A=aucS();const now=Date.now();let ev=0;
+ for(const m of [...A.mine])if(m.ends<=now){A.mine=A.mine.filter(x=>x!==m);ev++;if(m.winner){const got=Math.round(m.final*(1-AFEE));addCoins(got);A.sold++;bump('auction');SFX.coin();toast(`Auction ended: ${m.winner} won ${itemName(m.item)} for ${fmt(m.final)}. You got ${fmt(got)} after the 10% fee.`)}else{giveItem(m.item);toast(`No bids reached ${fmt(m.start)} for ${itemName(m.item)}. It’s back in your collection.`)}}
+ for(const a of [...A.buy])if(a.ends<=now){A.buy=A.buy.filter(x=>x!==a);if(a.lead==='me'){ev++;let price=a.cur;const sn=Math.random()<.25?a.v*rnF(.9,1.2):0;
+   if(sn>a.myMax){S.coins+=a.myMax;SFX.bad();toast(`Sniped! A last-second bidder beat your ${fmt(a.myMax)} for ${itemName(a.item)}. Your coins are back.`)}
+   else{if(sn)price=Math.round(Math.max(price,Math.min(a.myMax,sn+ainc(a.v))));S.coins+=a.myMax-price;giveItem(a.item);A.won++;bump('auction');SFX.big();toast(`You won ${itemName(a.item)} for ${fmt(price)}!`)}}}
+ aucGen();if(ev){save();renderCoins()}return ev}
+function curBid(m){const now=Date.now();const b=m.bids.filter(x=>x.t<=now);return b.length?b[b.length-1]:null}
+function tLeft(ms){ms=Math.max(0,ms);return ms>=36e5?Math.floor(ms/36e5)+'h '+Math.floor(ms%36e5/6e4)+'m':ms>=6e4?Math.floor(ms/6e4)+'m '+Math.floor(ms%6e4/1e3)+'s':Math.ceil(ms/1e3)+'s'}
+let aucIv=null;
+function renderAuc(){aucTick();btyRefresh();const A=aucS();
+ $('#main').innerHTML=evBanner()+`<h2 class="sec">Auction House <small>${A.sold} sold · ${A.won} won</small></h2>
+ <div class="wgrid"><div class="panel"><h3>Your auctions</h3><div class="wbtns" style="margin:0 0 10px"><button class="ybtn" data-act="faucnew">+ Auction something</button></div>
+  ${A.mine.map(m=>{const b=curBid(m);return`<div class="auci">${itemArt(m.item)}<div><b>${esc(itemName(m.item))}</b><div class="note">Market ${fmt(m.v)} · start ${fmt(m.start)}</div><div class="abid">${b?`<span class="coin s"></span> ${fmt(b.amt)} <small>${esc(b.who)}</small>`:'No bids yet'}</div><span class="chip">${tLeft(m.ends-Date.now())} left</span> <span class="note">${m.bids.filter(x=>x.t<=Date.now()).length} bids</span></div></div>`}).join('')||'<p class="note">Nothing up for auction. Bidders sometimes get into wars and pay way over market.</p>'}</div>
+ <div class="panel"><h3>Live auctions</h3><p class="note">Bid on cards and slabs from other collectors. Watch out for last-second snipers.</p>
+  ${A.buy.map(a=>`<div class="auci">${itemArt(a.item)}<div><b>${esc(itemName(a.item))}</b><div class="note">Market ${fmt(a.v)}</div><div class="abid"><span class="coin s"></span> ${fmt(a.cur)} <small>${a.lead==='me'?'You’re winning (your max '+fmt(a.myMax)+')':esc(a.npc)}</small></div><span class="chip">${tLeft(a.ends-Date.now())} left</span> <button class="${a.lead==='me'?'ghost':'ybtn'}" style="height:34px" data-act="faucbid" data-a="${a.id}">${a.lead==='me'?'Raise max':'Bid'}</button></div></div>`).join('')}</div></div>
+ <h2 class="sec">Bounty Board <small>Collectors pay extra for the exact card they want</small></h2><div class="btyg">${btyHTML()}</div>`;
+ clearInterval(aucIv);aucIv=setInterval(()=>{if(view!=='auc'){clearInterval(aucIv);return}if($('#m-confirm.on')||$('#m-pick.on'))return;renderAuc()},2000)}
+
+/* ================= bounty board ================= */
+const btyS=()=>{S.bty=S.bty||{list:[],done:0,last:0};return S.bty};
+function btyRefresh(){const B=btyS();const now=Date.now();B.list=B.list.filter(b=>b.ends>now);const gap=(evIs('bounty')?1.5:3)*36e5;
+ if(B.list.length<5&&now-B.last>gap||B.list.length<3){const k=B.list.length<3?3-B.list.length:1;for(let i=0;i<k;i++)B.list.push(newBounty());B.last=now;save()}}
+function newBounty(){const sets=SETS.filter(s=>s.pools);for(let t=0;t<50;t++){const set=rnd(sets);const r=Math.random();let need='raw',min=0,mult,pool;
+  if(r<.45){pool=BYSET[set.id].filter(c=>['C','U','R','H'].includes(c.k)&&!c.energy);mult=rnF(2.5,4)}
+  else if(r<.85){pool=BYSET[set.id].filter(c=>['DR','UR','IR','ACE','SIR'].includes(c.k));mult=rnF(1.3,1.7)}
+  else{pool=BYSET[set.id].filter(c=>['DR','UR','IR','SIR','R','H'].includes(c.k));need='slab';min=rnd([8,9,9,10]);mult=rnF(1.4,1.9)}
+  if(!pool.length)continue;const c=rnd(pool);return{id:fid(),cid:c.id,need,min,mult,ends:Date.now()+rnF(1,3)*DAYMS,who:rnd(NPCN)}}}
+function btyReward(b){const c=CARDS[b.cid];if(!c)return 0;const base=b.need==='slab'?c.p*GMULT[b.min]:c.p;return Math.max(50,Math.round(base*b.mult*(evIs('bounty')?1.5:1)*evValMult(c)/10)*10)}
+function btyHave(b){if(b.need==='raw')return!!S.col[b.cid];return(S.slabs||[]).some(s=>s.cid===b.cid&&s.g!=='A'&&s.g>=b.min)}
+function btyHTML(){const B=btyS();return B.list.map(b=>{const c=CARDS[b.cid];if(!c)return'';const have=btyHave(b);return`<div class="panel bty">${cardHTML(c,{attr:`data-cid="${c.id}"`})}<div><div class="note">${esc(b.who)} is looking for</div><b>${esc(c.nm)}</b><div class="note">${esc(SETBY[c.s]?.name||'')} · ${esc(c.num)} · ${b.need==='slab'?`PCG ${b.min} or better`:'any raw copy'}</div>
+  <div class="bpay"><span class="coin s"></span> ${fmt(btyReward(b))} <small>(market ${fmt(c.p)})</small></div><span class="chip">${tLeft(b.ends-Date.now())} left</span>
+  ${have?`<button class="gbtn" style="width:auto;padding:0 14px;height:36px;margin-top:6px" data-act="fbty" data-b="${b.id}">Hand it over</button>`:`<button class="lnk" data-act="fbtyw" data-c="${c.id}">${S.wish?.[c.id]?'♥ On wishlist':'♡ Add to wishlist'}</button>`}</div></div>`}).join('')}
+function btyDo(id){const B=btyS();const b=B.list.find(x=>x.id===id);if(!b||!btyHave(b))return;const c=CARDS[b.cid];const pay=btyReward(b);
+ confirmBox(`<h3 class="disp" style="font-size:24px">Hand over ${esc(c.nm)}?</h3><p class="note">${esc(b.who)} pays ${fmt(pay)} coins for ${b.need==='slab'?'your best qualifying slab':'one copy'}.</p>`,()=>{closeModal('m-confirm');
+  if(b.need==='raw'){if(!takeCardCopy(b.cid))return}else{const sl=(S.slabs||[]).filter(s=>s.cid===b.cid&&s.g!=='A'&&s.g>=b.min).sort((x,y)=>x.g-y.g)[0];if(!sl)return;takeRef({k:'s',id:sl.id})}
+  B.list=B.list.filter(x=>x!==b);B.done++;addCoins(pay);bump('bounty');SFX.big();toast(`${b.who} paid ${fmt(pay)} coins. Thanks!`);renderAuc()},'Hand it over')}
+
+/* ================= rival collector ================= */
+const RIVAL='Jax',RDUR=12*DAYMS;
+function rivalS(){const now=Date.now();let R=S.rival;if(!R||(R.done&&now>R.nextAt)){const sets=SETS.filter(s=>s.pools&&s.id!==R?.set);const set=rnd(sets);S.rival=R={set:set.id,start:now,target:Math.ceil(set.total*.6),done:null,nextAt:0,wins:R?.wins||0,losses:R?.losses||0,n:(R?.n||0)+1};save()}return R}
+const myRace=R=>BYSET[R.set].filter(ownsAny).length;
+function rivalCount(R,t=Date.now()){const f=Math.min(1,(t-R.start)/RDUR);const j=hash('rv'+R.n+Math.floor(t/36e5))*.04;return Math.min(R.target,Math.floor(R.target*Math.min(1,.12+.88*f+j*f)))}
+function rivalCheck(){const R=rivalS();if(R.done)return;const me=myRace(R),rv=rivalCount(R);
+ if(me>=R.target){R.done='me';R.wins++;R.nextAt=Date.now()+36e5;const pay=8000+2000*(R.wins-1);addCoins(pay);bump('rival');SFX.big();toast(`You beat ${RIVAL} to ${R.target} ${SETBY[R.set].name} cards! +${fmt(pay)} coins`);save()}
+ else if(rv>=R.target){R.done='rival';R.losses++;R.nextAt=Date.now()+DAYMS;toast(`${RIVAL} reached ${R.target} ${SETBY[R.set].name} cards first. A new race starts tomorrow.`);save()}}
+function rivalPanel(){const R=rivalS();const set=SETBY[R.set];const me=myRace(R),rv=R.done==='rival'?R.target:rivalCount(R);const d=dayN();
+ const hits=BYSET[R.set].filter(c=>['SIR','IR','UR','MHR','DR'].includes(c.k));const brag=hits[Math.floor(hash('br'+d+R.n)*hits.length)];
+ const msg=R.done==='me'?`“No way… you beat me. Rematch, next set.”`:R.done==='rival'?`“Told you. ${set.name} is mine. Better luck next time.”`:me>rv?`“You’re ahead? Not for long. I just pulled ${brag?.nm||'a big hit'}!”`:`“Just pulled ${brag?.nm||'a big hit'}! You’re never catching up.”`;
+ return`<div class="panel rival" style="margin-bottom:18px"><div class="npch"><div class="ava" style="background:#ff7a59">J</div><div><b>Rival ${RIVAL}</b><div class="note">${esc(msg)}</div></div></div>
+ <p class="note" style="margin-top:10px">Race #${R.n}: first to collect <b>${R.target}</b> different <b>${esc(set.name)}</b> cards wins. ${R.done?R.done==='me'?'You won this race!':`${RIVAL} won this one.`:`Prize: ${fmt(8000+2000*R.wins)} coins.`} Record: ${R.wins}–${R.losses}</p>
+ <div class="rrace"><span>You</span><div class="bar"><i style="width:${me/R.target*100}%"></i></div><b>${me}/${R.target}</b></div><div class="rrace rv"><span>${RIVAL}</span><div class="bar"><i style="width:${rv/R.target*100}%"></i></div><b>${rv}/${R.target}</b></div>
+ <div class="wbtns">${R.done?`<span class="chip">Next race in ${tLeft(R.nextAt-Date.now())}</span>`:`<button class="ghost" data-set="${R.set}">Shop ${esc(set.name)}</button>`}<button class="ghost" data-act="frivbat">Battle ${RIVAL}</button></div></div>`}
+
+/* ================= gyms, tournament, rival battles ================= */
+const GYMS=[{id:'g1',n:'Leader Fern',ty:'G',lv:1,c:'#5bd16b',b:'Leaf Badge',r:1500},{id:'g2',n:'Leader Marina',ty:'W',lv:1,c:'#4aa8ff',b:'Tide Badge',r:2000},{id:'g3',n:'Leader Blaze',ty:'R',lv:2,c:'#ff7a45',b:'Ember Badge',r:2500},{id:'g4',n:'Leader Volt',ty:'L',lv:2,c:'#ffd23f',b:'Spark Badge',r:3000},
+ {id:'g5',n:'Leader Sage',ty:'P',lv:3,c:'#c77dff',b:'Mind Badge',r:3500},{id:'g6',n:'Leader Rocco',ty:'F',lv:3,c:'#d08b5b',b:'Fist Badge',r:4000},{id:'g7',n:'Leader Nyx',ty:'D',lv:4,c:'#6c6f8a',b:'Shade Badge',r:4500},{id:'g8',n:'Leader Forge',ty:'M',lv:4,c:'#aab4c3',b:'Iron Badge',r:5000}];
+const TOURF=3000,TOURP=25000;
+function gymDeck(ty,lv){const sets=SETS.filter(s=>s.type!=='vintage');let mons=sets.flatMap(s=>LVPOOL[lv].flatMap(k=>(s.pools[k]||[]).filter(c=>isMon(c)&&c.ty===ty)));
+ for(let l=lv-1;mons.length<6&&l>=0;l--)mons=mons.concat(sets.flatMap(s=>LVPOOL[l].flatMap(k=>(s.pools[k]||[]).filter(c=>isMon(c)&&c.ty===ty))));
+ if(mons.length<3)mons=mons.concat(sets.flatMap(s=>BYSET[s.id].filter(c=>isMon(c)&&c.ty===ty)));if(!mons.length)return npcDeck(lv);
+ const tr=sets.flatMap(s=>BYSET[s.id].filter(isTrainer));const d=[];for(let i=0;i<15;i++)d.push(rnd(mons).id);for(let i=0;i<5;i++)d.push(rnd(tr).id);return d}
+function startCustom(T,opIds){let ids=deckList();if(ids.length<20)ids=[...ids,...LOANERS()].slice(0,20);if(!ids.some(id=>isMon(CARDS[id])))ids=LOANERS().concat(ids).slice(0,20);
+ BTL={live:true,ti:-1,T,me:mkSide(ids),op:mkSide(opIds),turn:'me',log:[`${T.n} wants to battle!`],attached:false,retreated:false,sel:null,first:true};setup(BTL.me);setup(BTL.op);beginTurn('me');go('battle')}
+function gymFight(i){const g=GYMS[i];startCustom({id:g.id,n:g.n,lv:g.lv,c:g.c,r:400,d:'',kind:'gym',g},gymDeck(g.ty,g.lv))}
+function rivalFight(){const L=lvInfo().L;const lv=Math.min(4,1+Math.floor(L/6));const R=rivalS();const deck=npcDeck(lv);const hits=BYSET[R.set].filter(c=>isMon(c)&&!['C','U'].includes(c.k));for(let i=0;i<5&&hits.length;i++)deck[i]=rnd(hits).id;
+ startCustom({id:'rival',n:'Rival '+RIVAL,lv,c:'#ff7a59',r:700,d:'',kind:'rival'},deck)}
+const TOURN=['Ace Trainer Quinn','Ace Trainer Rhea','Veteran Dax','Veteran Lyra','Ace Trainer Bo','Veteran Kit','Ace Trainer Vale'];
+function tourStart(){if(Object.keys(S.badges||{}).length<8)return;if(S.coins<TOURF){SFX.bad();return toast('Not enough PokéCoins for the entry fee')}S.coins-=TOURF;S.stats.spent+=TOURF;
+ const pool=[...TOURN].sort(()=>Math.random()-.5);S.tour={round:0,opps:[{n:pool[0],lv:3},{n:pool[1],lv:4},{n:pool[2],lv:4}]};save();renderCoins();renderBattle()}
+function tourFight(){const t=S.tour;if(!t)return;const o=t.opps[t.round];startCustom({id:'tour'+t.round,n:o.n,lv:o.lv,c:'#ffc83d',r:200,d:'',kind:'tour'},npcDeck(o.lv))}
+{const f0=finish;finish=function(win){const T=BTL.T;f0(win);if(!T||!T.kind)return;let x='';
+ if(T.kind==='gym'&&win==='me'&&!(S.badges||{})[T.g.id]){S.badges=S.badges||{};S.badges[T.g.id]=1;addCoins(T.g.r);bump('gym');x=` You earned the ${T.g.b} and ${fmt(T.g.r)} bonus coins!`;if(Object.keys(S.badges).length===8)x+=' That’s all 8 badges: the Champion’s Cup is open!'}
+ if(T.kind==='tour'&&S.tour){if(win==='me'){S.tour.round++;if(S.tour.round>=3){S.tour=null;S.cups=(S.cups||0)+1;addCoins(TOURP);bump('tour');const pr=rnd(PROMOS.mep||[]);if(pr)addCard(pr);x=` You won the Champion’s Cup! +${fmt(TOURP)} coins${pr?' and a promo: '+pr.nm:''}.`}else x=` You advance to the ${S.tour.round===1?'semifinal':'final'}!`}else{S.tour=null;x=' You’re out of the Champion’s Cup. Try again any time.'}}
+ if(x){BTL.res=(BTL.res||'')+x;save();renderCoins();drawBoard()}}}
+function gymPanel(){S.badges=S.badges||{};const nb=Object.keys(S.badges).length;const t=S.tour;
+ return`<h2 class="sec">Gym Road <small>${nb}/8 badges · each gym uses one type, so build a deck that hits its weakness</small></h2>
+ <div class="badges">${GYMS.map(g=>`<span class="badge${S.badges[g.id]?' got':''}" style="--c:${g.c}" title="${esc(g.b)}">${S.badges[g.id]?'★':'☆'}<small>${esc(g.b.split(' ')[0])}</small></span>`).join('')}</div>
+ <div class="ladder">${GYMS.map((g,i)=>{const open=i===0||S.badges[GYMS[i-1].id];const won=S.badges[g.id];return`<div class="panel lad${won?' won':''}"><div class="npch"><div class="ava" style="background:${g.c}">${g.n.split(' ')[1][0]}</div><div><b>${esc(g.n)}</b><div class="note">${esc(TYN[g.ty])} type · weak to ${esc(TYN[WEAK[g.ty]]||'?')}</div></div></div><p class="note">${won?'Badge earned · rematch for coins':`Win: ${esc(g.b)} + ${fmt(g.r)} coins`}</p>${open?`<button class="ybtn" data-act="fgym" data-g="${i}">${won?'Rematch':'Challenge'}</button>`:'<span class="chip">Earn the previous badge first</span>'}</div>`}).join('')}</div>
+ <div class="panel cup" style="margin-top:14px"><h3>🏆 Champion’s Cup</h3><p class="note">A 3-round knockout against top trainers. Entry ${fmt(TOURF)} coins. Win all three for ${fmt(TOURP)} coins, a promo card and the Cup Champion title and slab label.${S.cups?` You’ve won it ${S.cups} time${S.cups>1?'s':''}.`:''}</p>
+ ${nb<8?'<span class="chip">Earn all 8 gym badges to enter</span>':t?`<div class="bracket">${t.opps.map((o,i)=>`<div class="${i<t.round?'won':i===t.round?'now':''}"><small>${['Quarterfinal','Semifinal','Final'][i]}</small><b>${esc(o.n)}</b></div>`).join('')}</div><button class="ybtn" data-act="ftour">Play the ${['quarterfinal','semifinal','final'][t.round]}</button>`:`<button class="ybtn" data-act="ftourin" ${S.coins<TOURF?'disabled':''}>Enter · ${fmt(TOURF)}</button>`}</div>`}
+
+/* ================= binder pages ================= */
+let bMode='grid',bPage=0,myPage=0;
+const numKey=c=>{const m=String(c.num).match(/\d+/);return m?+m[0]:9999};
+function pagesPer(){return innerWidth>=900?2:1}
+function pocketHTML(c,owned,extra=''){return owned?`<div class="pocket">${cardHTML(c,{attr:`data-cid="${c.id}"`})}${extra}</div>`:`<div class="pocket empty"><span>${esc(c.num)}</span><small>${esc(c.nm)}</small></div>`}
+function renderBinderPages(){const set=SETBY[binderSet||curSet];binderSet=set.id;const list=[...BYSET[set.id]].sort((a,b)=>numKey(a)-numKey(b)||String(a.num).localeCompare(String(b.num)));
+ const pp=pagesPer(),pages=Math.ceil(list.length/9);bPage=Math.max(0,Math.min(bPage,pages-1));bPage-=bPage%pp;
+ const pg=i=>`<div class="bpage">${list.slice(i*9,i*9+9).map(c=>pocketHTML(c,ownsAny(c))).join('')}${Array.from({length:Math.max(0,9-list.slice(i*9,i*9+9).length)},()=>'<div class="pocket blank"></div>').join('')}<em>${i+1}</em></div>`;
+ $('#main').innerHTML=`<h2 class="sec">${esc(set.name)} binder <small>${ownedIn(set.id)}/${set.total} · in card-number order, like a real master set binder</small></h2>
+ <div class="toolbar"><button class="ghost" data-act="fbmode">▦ Back to grid</button><button class="ghost" data-act="fbpg" data-d="-1" ${bPage===0?'disabled':''}>◀ Prev</button><span class="note">Page ${bPage+1}${pp>1&&bPage+1<pages?'–'+(bPage+2):''} of ${pages}</span><button class="ghost" data-act="fbpg" data-d="1" ${bPage+pp>=pages?'disabled':''}>Next ▶</button></div>
+ <div class="spread tilt" id="spread">${pg(bPage)}${pp>1&&bPage+1<pages?pg(bPage+1):''}</div>`}
+function renderMyBinder(){S.myb=S.myb||{pages:4,slots:[]};const M=S.myb;const pp=pagesPer();myPage=Math.max(0,Math.min(myPage,M.pages-1));myPage-=myPage%pp;
+ const pg=i=>`<div class="bpage">${Array.from({length:9},(_,k)=>{const n=i*9+k,cid=M.slots[n],c=cid&&CARDS[cid];if(!c)return`<button class="pocket add" data-act="fmyadd" data-n="${n}">＋</button>`;const own=ownsAny(c);return`<div class="pocket${own?'':' gone'}">${cardHTML(c,{attr:`data-cid="${c.id}"`})}<button class="pkx" data-act="fmyrm" data-n="${n}" title="Remove from this pocket">×</button>${own?'':'<span class="gbadge">NOT OWNED</span>'}</div>`}).join('')}<em>${i+1}</em></div>`;
+ $('#main').innerHTML=`<h2 class="sec">My binder <small>Put your favorite cards in any pocket you like. Cards stay in your collection too.</small></h2>
+ <div class="toolbar"><button class="ghost" data-act="fmyback">◀ Binder</button><button class="ghost" data-act="fmypg" data-d="-1" ${myPage===0?'disabled':''}>◀ Prev</button><span class="note">Page ${myPage+1}${pp>1&&myPage+1<M.pages?'–'+(myPage+2):''} of ${M.pages}</span><button class="ghost" data-act="fmypg" data-d="1" ${myPage+pp>=M.pages?'disabled':''}>Next ▶</button><button class="ghost" data-act="fmynew" ${M.pages>=40?'disabled':''}>+ Add pages</button></div>
+ <div class="spread tilt" id="spread">${pg(myPage)}${pp>1&&myPage+1<M.pages?pg(myPage+1):''}</div><p class="note">Change the binder cover and card sleeves from your profile (tap your name, top right).</p>`}
+function flipTo(d){const sp=$('#spread');if(sp){sp.classList.remove('flipl','flipr');void sp.offsetWidth;sp.classList.add(d>0?'flipr':'flipl')}}
+{const rc0=renderCards;renderCards=function(){if(bMode==='pages')return renderBinderPages();rc0();const tb=$('#main .toolbar');if(tb)tb.insertAdjacentHTML('afterbegin','<button class="ghost" data-act="fbmode">📖 Binder pages</button>')}}
+document.addEventListener('keydown',e=>{if($('.modal.on'))return;if(view==='cards'&&bMode==='pages'){if(e.key==='ArrowRight')ACT.fbpg({dataset:{d:1}});if(e.key==='ArrowLeft')ACT.fbpg({dataset:{d:-1}})}if(view==='mybinder'){if(e.key==='ArrowRight')ACT.fmypg({dataset:{d:1}});if(e.key==='ArrowLeft')ACT.fmypg({dataset:{d:-1}})}});
+
+/* ================= photo mode ================= */
+function loadImg(src){return new Promise(r=>{if(!src)return r(null);const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src})}
+const cardSrc=c=>c&&c.src?EMB(`${c.src}/${c.num}`):null;
+function rrect(x,c,y,w,h,r){x.beginPath();x.moveTo(c+r,y);x.arcTo(c+w,y,c+w,y+h,r);x.arcTo(c+w,y+h,c,y+h,r);x.arcTo(c,y+h,c,y,r);x.arcTo(c,y,c+w,y,r);x.closePath()}
+async function drawCardAt(x,c,X,Y,W,slab){const H=W*1.395;if(slab){const lh=W*.2;x.fillStyle='rgba(225,235,255,.25)';rrect(x,X-W*.06,Y-lh-W*.08,W*1.12,H+lh+W*.14,W*.05);x.fill();x.strokeStyle='rgba(230,240,255,.6)';x.lineWidth=3;x.stroke();
+  const lb=cosGet('slab').id;x.fillStyle={gold:'#e9c766',black:'#1d1d1f',champ:'#4b2a82',holo:'#d6ecff'}[lb]||'#ece7d8';rrect(x,X,Y-lh-W*.02,W,lh,10);x.fill();
+  const dark=lb==='black'||lb==='champ';x.fillStyle=dark?'#eee':'#1a1a1a';x.font=`800 ${Math.round(W*.055)}px Inter, sans-serif`;x.textAlign='left';x.fillText((c.nm||'').slice(0,26),X+W*.04,Y-lh*.45);x.font=`700 ${Math.round(W*.04)}px Inter, sans-serif`;x.fillStyle=dark?'#bbb':'#5a5446';x.fillText(`PCG · ${SETBY[c.s]?.code||''} ${c.num}`,X+W*.04,Y-lh*.72);
+  x.textAlign='right';x.fillStyle=lb==='champ'?'#ffc83d':'#b8141e';x.font=`400 ${Math.round(W*.13)}px "Lilita One", sans-serif`;x.fillText(String(slab.g),X+W*.96,Y-lh*.3);x.textAlign='left'}
+ const im=await loadImg(cardSrc(c));x.save();rrect(x,X,Y,W,H,W*.045);x.clip();if(im)x.drawImage(im,X,Y,W,H);else{x.fillStyle='#2b3a2a';x.fillRect(X,Y,W,H);x.fillStyle='#fff';x.font=`700 ${Math.round(W*.07)}px Inter`;x.fillText(c.nm,X+20,Y+60)}x.restore()}
+async function photo(kind,ref){try{await document.fonts?.ready}catch(e){}const cv=document.createElement('canvas');cv.width=1080;cv.height=1350;const x=cv.getContext('2d');
+ const c=kind==='card'?CARDS[ref]:kind==='slab'?CARDS[(S.slabs||[]).find(s=>s.id===ref)?.cid]:null;const set=c&&SETBY[c.s];
+ const g=x.createLinearGradient(0,0,1080,1350);g.addColorStop(0,set?.glow||'#2a6b4f');g.addColorStop(1,'#0b0e0b');x.fillStyle=g;x.fillRect(0,0,1080,1350);
+ const rg=x.createRadialGradient(540,600,50,540,600,700);rg.addColorStop(0,'rgba(255,255,255,.18)');rg.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=rg;x.fillRect(0,0,1080,1350);
+ x.fillStyle='#ffc83d';x.font='400 54px "Lilita One", sans-serif';x.textAlign='center';x.fillText('PokéCoin Shop',540,86);
+ if(kind==='card'||kind==='slab'){const sl=kind==='slab'?(S.slabs||[]).find(s=>s.id===ref):null;const W=sl?560:600;await drawCardAt(x,c,540-W/2,sl?250:150,W,sl);
+  x.textAlign='center';x.fillStyle='#fff';x.font='400 58px "Lilita One", sans-serif';x.fillText(c.nm,540,1120);x.font='600 30px Inter, sans-serif';x.fillStyle='#cfd5cc';
+  x.fillText(`${set?.name||''} · ${c.num} · ${CAT[c.k]?.n||''}`,540,1168);x.fillStyle='#ffc83d';x.font='800 34px Inter, sans-serif';x.fillText(sl?`PCG ${sl.g} ${GLABEL[sl.g]} · worth ${fmt(slabVal(sl))} coins`:`Market value ${fmt(c.p)} coins`,540,1222)}
+ else{const items=showItems().slice(0,9);x.textAlign='center';x.fillStyle='#fff';x.font='400 50px "Lilita One", sans-serif';x.fillText(`${ME?.name||'My'}’s Showcase`,540,150);const W=250;
+  for(let i=0;i<items.length;i++){const it=items[i];const col=i%3,row=Math.floor(i/3);await drawCardAt(x,it.slab?CARDS[it.slab.cid]:it.c,95+col*(W+45),it.slab?240+row*380:200+row*380,W*(it.slab?.92:1),it.slab||null)}
+  if(!items.length){x.font='600 34px Inter';x.fillStyle='#cfd5cc';x.fillText('Your showcase is empty',540,600)}}
+ x.textAlign='center';x.font='600 28px Inter, sans-serif';x.fillStyle='#cfd5cc';x.fillText(`${ME?.name||''} · ${cosGet('title').n} · Lv ${lvInfo().L} · ${new Date().toLocaleDateString()}`,540,1300);
+ let url;try{url=cv.toDataURL('image/jpeg',.92)}catch(e){return toast('Couldn’t make the photo on this device')}
+ const fn=`pokecoin-${(c?.nm||'showcase').replace(/[^a-z0-9]+/gi,'-').toLowerCase()}.jpg`;
+ $('#pickc').innerHTML=`<h3 class="disp" style="font-size:26px">📸 Photo</h3><img src="${url}" alt="Photo of ${esc(c?.nm||'your showcase')}" style="width:min(420px,100%);display:block;margin:10px auto;border-radius:14px"><div class="acts"><a class="ybtn" href="${url}" download="${fn}" style="display:inline-flex;align-items:center;text-decoration:none">Download</a>${navigator.canShare?'<button class="ghost" id="phshare">Share</button>':''}<button class="ghost" data-close="m-pick">Close</button></div>`;
+ $('#m-pick').classList.add('on');const sb=$('#phshare');if(sb)sb.onclick=async()=>{try{const b=await (await fetch(url)).blob();const f=new File([b],fn,{type:'image/jpeg'});if(navigator.canShare({files:[f]}))await navigator.share({files:[f],title:'PokéCoin Shop'});else toast('Sharing isn’t supported here. Use Download.')}catch(e){}}}
+
+/* ================= wiring ================= */
+function funTick(){if(!S||!ME)return;const a=shopTick(),b=aucTick();btyRefresh();rivalCheck();return a+b}
+setInterval(()=>{try{funTick()}catch(e){console.warn(e)}},15e3);
+{const rv0=renderView;renderView=function(){if(view==='shop')return renderShop();if(view==='auc')return renderAuc();if(view==='mybinder')return renderMyBinder();rv0();if(view==='sets'||view==='earn')$('#main').insertAdjacentHTML('afterbegin',evBanner());applyCos();lvPill()}}
+Object.assign(ACT,{
+ fcos:a=>{S.cos=S.cos||{};S.cos[a.dataset.c]=a.dataset.i;save();applyCos();renderView()},
+ fshopopen:()=>{if(S.coins<SHOPOPEN)return;S.coins-=SHOPOPEN;S.stats.spent+=SHOPOPEN;const sh=shopS();sh.open=true;sh.last=Date.now();shopLog('You opened the shop! 🎉','🏪');save();renderCoins();SFX.big();renderShop()},
+ fshopadd:()=>pickItem('Stock a shelf',{tabs:['c','s','p'],note:'The item leaves your collection while it’s on the shelf. You can take it back any time.'},shopList),
+ fshopback:a=>{const sh=shopS();const L=sh.list.find(x=>x.id===a.dataset.l);if(!L)return;sh.list=sh.list.filter(x=>x!==L);giveItem(L.item);save();toast(`${itemName(L.item)} is back in your collection`);renderShop()},
+ fshopprice:a=>{const sh=shopS();const L=sh.list.find(x=>x.id===a.dataset.l);if(!L)return;askNum('New price',`<p class="note">${esc(itemName(L.item))} · market ${fmt(sellVal(L.item))}</p>`,L.price,v=>{L.price=v;save();renderShop()})},
+ fshopup:a=>{const sh=shopS(),k=a.dataset.k,U=SHOPUP[k],nx=U.cost[sh.lv[k]+1];if(!nx||S.coins<nx)return;S.coins-=nx;S.stats.spent+=nx;sh.lv[k]++;save();renderCoins();SFX.coin();toast(`Upgraded: ${U.lv[sh.lv[k]]}`);renderShop()},
+ fofbuy:a=>{const sh=shopS();const o=sh.offers.find(x=>x.id===a.dataset.o);if(!o||S.coins<o.price)return;S.coins-=o.price;S.stats.spent+=o.price;addCard(CARDS[o.cid]);sh.offers=sh.offers.filter(x=>x!==o);shopLog(`You bought ${CARDS[o.cid].nm} from ${o.who} for ${fmt(o.price)}`,'🤝');save();renderCoins();SFX.coin();renderShop()},
+ fofno:a=>{const sh=shopS();sh.offers=sh.offers.filter(x=>x.id!==a.dataset.o);save();renderShop()},
+ faucnew:()=>pickItem('Auction something',{tabs:['c','s','p']},aucSell),faucbid:a=>aucBid(a.dataset.a),
+ fbty:a=>btyDo(a.dataset.b),fbtyw:a=>{toggleWish(a.dataset.c);renderAuc()},
+ frivbat:()=>rivalFight(),fgym:a=>gymFight(+a.dataset.g),ftourin:()=>tourStart(),ftour:()=>tourFight(),
+ fbmode:()=>{bMode=bMode==='pages'?'grid':'pages';bPage=0;renderView()},
+ fbpg:a=>{bPage+=(+a.dataset.d)*pagesPer();if(bPage<0){bPage=0;return}const n=Math.ceil(BYSET[binderSet].length/9);if(bPage>=n){bPage=Math.max(0,n-1);return}renderBinderPages();flipTo(+a.dataset.d)},
+ fmybinder:()=>go('mybinder'),fmyback:()=>go('binder'),
+ fmypg:a=>{const M=S.myb;myPage+=(+a.dataset.d)*pagesPer();if(myPage<0){myPage=0;return}if(myPage>=M.pages){myPage=M.pages-1;return}renderMyBinder();flipTo(+a.dataset.d)},
+ fmynew:()=>{S.myb.pages=Math.min(40,S.myb.pages+2);save();renderMyBinder()},
+ fmyadd:a=>pickItem('Put a card in this pocket',{tabs:['c']},ref=>{S.myb.slots[+a.dataset.n]=ref.cid;save();renderMyBinder()}),
+ fmyrm:a=>{S.myb.slots[+a.dataset.n]=null;save();renderMyBinder()},
+ fphoto:a=>photo(a.dataset.k,a.dataset.r)});
+
 /* ================= CARD LIST / BINDER ================= */
 const setLogo=(s,cls)=>s.pools?`<img class="${cls}" src="${logoImg(s)}" alt="${esc(s.name)} logo" loading="lazy">`:`<div class="${cls} promo-logo">★ BLACK STAR<br>PROMOS</div>`;
-function renderBinder(){$('#main').innerHTML=`<h2 class="sec">Master Set binder <small>Every real card in each set, plus your promo cards</small></h2><div class="setgrid">${[...SETS,SETBY['promo-mep']].map(s=>{const own=ownedIn(s.id);return`<button class="settile" data-act="bset" data-s="${s.id}"><div class="st-art" style="--g:${s.glow};height:110px">${setLogo(s,'st-logo')}</div><div class="st-meta"><b>${esc(s.name)}: ${own}/${s.total}</b><div class="bar"><i style="width:${own/s.total*100}%"></i></div><span>${Math.round(own/s.total*100)}% complete</span></div></button>`}).join('')}</div>`+goalsPanel()+gradingPanel()}
+function renderBinder(){$('#main').innerHTML=`<h2 class="sec">Master Set binder <small>Every real card in each set, plus your promo cards</small></h2><div class="toolbar"><button class="ybtn" data-act="fmybinder">📖 Open my binder</button></div><div class="setgrid">${[...SETS,SETBY['promo-mep']].map(s=>{const own=ownedIn(s.id);return`<button class="settile" data-act="bset" data-s="${s.id}"><div class="st-art" style="--g:${s.glow};height:110px">${setLogo(s,'st-logo')}</div><div class="st-meta"><b>${esc(s.name)}: ${own}/${s.total}</b><div class="bar"><i style="width:${own/s.total*100}%"></i></div><span>${Math.round(own/s.total*100)}% complete</span></div></button>`}).join('')}</div>`+rivalPanel()+goalsPanel()+gradingPanel()}
 function renderCards(){const set=SETBY[binderSet||curSet];binderSet=set.id;const list=BYSET[set.id];const own=ownedIn(set.id);let val=0,dupes=0,dv=0;
  list.forEach(c=>{const e=S.col[c.id];if(e){val+=(e.n-e.rh)*c.p+e.rh*c.rp;if(e.n>1){dupes+=e.n-1;dv+=dupVal(c.id)}}});
  const F={all:'All',own:'Owned',miss:'Missing',dupe:'Duplicates',hits:'Hits'};
- const gInfo=c=>{const q=(S.grq||[]).filter(x=>x.cid===c.id).length,sl=(S.slabs||[]).filter(x=>x.cid===c.id),bn=(S.bench||[]).filter(x=>x.cid===c.id).length;return{q,sl,bn}};
- const shown=list.filter(c=>{const e=S.col[c.id];const g=gInfo(c);const has=e||g.q||g.sl.length||g.bn;if(bFilter==='own')return has;if(bFilter==='miss')return!has;if(bFilter==='dupe')return e&&e.n>1;if(bFilter==='hits')return!['C','U','R','H','E'].includes(c.k);return true});
+ const gInfo=c=>{const q=(S.grq||[]).filter(x=>x.cid===c.id).length,sl=(S.slabs||[]).filter(x=>x.cid===c.id),bn=(S.bench||[]).filter(x=>x.cid===c.id).length,sh=(S.shop?.list||[]).filter(x=>itemCard(x.item)?.id===c.id).length,au=(S.auc?.mine||[]).filter(x=>itemCard(x.item)?.id===c.id).length;return{q,sl,bn,sh,au}};
+ const shown=list.filter(c=>{const e=S.col[c.id];const g=gInfo(c);const has=e||g.q||g.sl.length||g.bn||g.sh||g.au;if(bFilter==='own')return has;if(bFilter==='miss')return!has;if(bFilter==='dupe')return e&&e.n>1;if(bFilter==='hits')return!['C','U','R','H','E'].includes(c.k);return true});
  $('#main').innerHTML=`<section class="sp" style="grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:24px;padding-bottom:0"><div><h1 class="sp-title" style="font-size:clamp(36px,5vw,52px)">${esc(set.name)}: ${own}/${set.total}</h1><div class="sp-sub">CARD LIST · MASTER SET</div><div class="bar" style="height:10px;margin:6px 0 10px"><i style="width:${own/set.total*100}%"></i></div><span class="note">Binder value ${fmt(val)} coins · ${dupes} duplicates worth ${fmt(dv)} coins</span></div><div class="sp-hero" style="aspect-ratio:2.4">${setLogo(set,'lg')}</div></section>
  <div class="toolbar"><div class="seg">${Object.entries(F).map(([k,l])=>`<button data-act="filt" data-f="${k}" class="${bFilter===k?'on':''}">${l}</button>`).join('')}</div><button class="ghost" data-act="selldupes">Sell all duplicates</button>${set.pools?'<button class="ghost" data-act="rates">Pull rates</button>':''}</div>
- <div class="cgrid">${shown.length?shown.map(c=>{const e=S.col[c.id];const g=gInfo(c);return`<div>${cardHTML(c,{miss:!e&&!g.q&&!g.sl.length&&!g.bn,cnt:e&&e.n>1?e.n:0,rh:e&&e.rh?e.rh:0,badge:g.q?`AT PCG${g.q>1?' ×'+g.q:''}`:g.bn?'ON BENCH':g.sl.length?`PCG ${Math.max(...g.sl.map(x=>x.g==='A'?0:x.g))||'A'}`:'',attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${esc(c.num)}</span></div></div>`}).join(''):'<p class="note">Nothing here yet.</p>'}</div>`}
+ <div class="cgrid">${shown.length?shown.map(c=>{const e=S.col[c.id];const g=gInfo(c);return`<div>${cardHTML(c,{miss:!e&&!g.q&&!g.sl.length&&!g.bn&&!g.sh&&!g.au,cnt:e&&e.n>1?e.n:0,rh:e&&e.rh?e.rh:0,badge:g.q?`AT PCG${g.q>1?' ×'+g.q:''}`:g.bn?'ON BENCH':g.au?'AT AUCTION':g.sh?'IN MY SHOP':g.sl.length?`PCG ${Math.max(...g.sl.map(x=>x.g==='A'?0:x.g))||'A'}`:'',attr:`data-cid="${c.id}"`})}<div class="ccap"><b>${esc(c.nm)}</b><span>${esc(c.num)}</span></div></div>`}).join(''):'<p class="note">Nothing here yet.</p>'}</div>`}
 
 /* ================= SEALED INVENTORY ================= */
 function renderInv(){$('#main').innerHTML=`<h2 class="sec">Your sealed product <small>Open them whenever you like</small></h2>`+(S.inv.length?`<div class="inv">${S.inv.map(it=>{const set=SETBY[it.s],p=PRODUCTS[it.pid];return`<div class="invi">${prodArt(it.pid,set)}<div class="t"><b>${esc(set.name)}</b><span>${esc(prodName(it.pid,set))} · ${p.packs} pack${p.packs>1?'s':''}</span></div><button class="ybtn" data-act="open" data-i="${it.id}">Open</button></div>`}).join('')}</div>`:'<p class="note">No sealed product yet. Pick a set and buy something to open later.</p>')}
@@ -1352,7 +1670,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of['m-
  if(e.key===' '&&$('#m-open').classList.contains('on')&&cur&&!$('#m-card').classList.contains('on')&&!['BUTTON','SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();advance()}});
 
 /* ================= website auto-update ================= */
-const BUILD='dbd29e8f5b';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
+const BUILD='826427483a';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
 function busyNow(){return $('#m-open').classList.contains('on')||$('#m-trade').classList.contains('on')||$('#m-login')?.classList.contains('on')}
 function applyUpdate(){try{saveNow()}catch(_){}location.replace(location.pathname+'?v='+newBuild)}
 async function checkUpdate(){if(!WEB||BUILD.startsWith('__'))return;try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
@@ -1556,7 +1874,7 @@ function importSave(txt){let o;try{txt=txt.trim();if(!txt.startsWith('{'))txt=de
 function renderProfile(){if(!ME)return showLogin();const bk=S.backupAt?new Date(S.backupAt).toLocaleString():'never';const others=ACC.list.length-1;
  $('#main').innerHTML=`<section style="display:flex;gap:16px;align-items:center;padding:26px 0 10px">${avatarHTML(ME,68)}<div><h1 class="sp-title" style="font-size:clamp(36px,6vw,52px)">${esc(ME.name)}</h1><div class="sp-sub">TRAINER SINCE ${esc(new Date(ME.created).toLocaleDateString().toUpperCase())}</div></div></section>
  <div class="kpis"><div class="kpi"><span>PokéCoins</span><b>${fmt(S.coins)}</b></div><div class="kpi"><span>Packs opened</span><b>${fmt(S.stats.packs)}</b></div><div class="kpi"><span>Different cards</span><b>${fmt(Object.keys(S.col).length)}</b></div><div class="kpi"><span>Collection value</span><b>${fmt(colValue())}</b></div></div>
- <h2 class="sec">Showcase <small>Up to 9 favorite cards or slabs</small></h2>${showcaseHTML(showItems())}
+ ${levelPanel()}<h2 class="sec">Showcase <small>Up to 9 favorite cards or slabs</small> <button class="ghost" data-act="fphoto" data-k="show" data-r="">📸 Photo</button></h2>${showcaseHTML(showItems())}
  <div class="games">${settingsPanel()}
   <div class="panel"><h3>Save &amp; backup</h3><p class="note">Your progress saves automatically ${WEB?"in this browser":"on this device"} after every action, and it stays when the game updates. You don’t need to do anything. A backup is only needed if you clear your browser’s data or want to move to a different device or browser.</p><p>Last backup: <b>${esc(bk)}</b></p>
    <div class="acts" style="justify-content:flex-start"><button class="ybtn" id="bdl">Download backup file</button><button class="ghost" id="bul">Load backup file</button><input type="file" id="bfile" accept=".json,application/json" hidden></div>
@@ -1747,7 +2065,7 @@ function renderBattle(){if(BTL&&BTL.live)return drawBoard();const dk=deckList();
  const own=Object.keys(S.col).filter(id=>CARDS[id]&&(isMon(CARDS[id])||isTrainer(CARDS[id]))).map(id=>CARDS[id]).filter(c=>!bdQ||c.nm.toLowerCase().includes(bdQ.toLowerCase())).sort((a,b)=>(isMon(b)-isMon(a))||((bst(b).hp+bst(b).a2)-(bst(a).hp+bst(a).a2)));
  $('#main').innerHTML=`<h2 class="sec">Card Battles <small>Build a 20-card deck from your binder and take on the league ${capChip('battle')}</small></h2>
  <div class="panel"><h3>How it works</h3><p class="note">Each player has an Active Pokémon and up to 3 on the Bench. Each turn you draw a card, may attach 1 Energy, play Trainers and Bench Pokémon, then attack. Attacks need Energy on that Pokémon. Knock out a Pokémon to take a prize (2 for an ex). First to 3 prizes wins. Weakness doubles damage. Rarer cards hit harder, so pulls matter here.</p></div>
- <h2 class="sec">League ladder</h2><div class="ladder">${TRAINERS.map((t,i)=>{const open=i===0||S.beat[TRAINERS[i-1].id];return`<div class="panel lad${S.beat[t.id]?' won':''}"><div class="npch"><div class="ava" style="background:${t.c}">${t.n[0]}</div><div><b>${esc(t.n)}</b><div class="note">${esc(t.d)}</div></div></div><p class="note">Win: +${fmt(t.r)} coins${S.beat[t.id]?'':' · first win also gives a promo card'}</p>${open?`<button class="ybtn" data-act="bfight" data-t="${i}">${S.beat[t.id]?'Rematch':'Challenge'}</button>`:'<span class="chip">Beat the previous trainer first</span>'}</div>`}).join('')}</div>
+ ${gymPanel()}<h2 class="sec">League ladder</h2><div class="ladder">${TRAINERS.map((t,i)=>{const open=i===0||S.beat[TRAINERS[i-1].id];return`<div class="panel lad${S.beat[t.id]?' won':''}"><div class="npch"><div class="ava" style="background:${t.c}">${t.n[0]}</div><div><b>${esc(t.n)}</b><div class="note">${esc(t.d)}</div></div></div><p class="note">Win: +${fmt(t.r)} coins${S.beat[t.id]?'':' · first win also gives a promo card'}</p>${open?`<button class="ybtn" data-act="bfight" data-t="${i}">${S.beat[t.id]?'Rematch':'Challenge'}</button>`:'<span class="chip">Beat the previous trainer first</span>'}</div>`}).join('')}</div>
  <h2 class="sec">Your deck · ${dk.length}/20 <small>${need?`${need} loaner commons will fill the empty slots`:'Ready to battle'}</small></h2>
  <div class="toolbar"><button class="ybtn" data-act="bauto">Auto-build best deck</button><button class="ghost" data-act="bclear">Clear deck</button><input id="bdq" placeholder="Search your cards" value="${esc(bdQ)}"></div>
  <div class="deckg">${dk.map((id,i)=>{const c=CARDS[id];const b=bst(c);return`<button class="dk" data-act="bdel" data-i="${i}" title="Remove">${cardHTML(c)}<small>${isMon(c)?`${b.hp} HP · ${b.a2}`:esc(TFXD[trainerFx(c)].split(' ')[0])}</small></button>`}).join('')||'<p class="note">Empty. Use Auto-build or tap cards below.</p>'}</div>
