@@ -1670,7 +1670,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of['m-
  if(e.key===' '&&$('#m-open').classList.contains('on')&&cur&&!$('#m-card').classList.contains('on')&&!['BUTTON','SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();advance()}});
 
 /* ================= website auto-update ================= */
-const BUILD='7c681263f8';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
+const BUILD='03aebba41a';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
 function busyNow(){return $('#m-open').classList.contains('on')||$('#m-trade').classList.contains('on')||$('#m-login')?.classList.contains('on')}
 function applyUpdate(){try{saveNow()}catch(_){}location.replace(location.pathname+'?v='+newBuild)}
 async function checkUpdate(){if(!WEB||BUILD.startsWith('__'))return;try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
@@ -1842,13 +1842,17 @@ function renderSingles(){const st=stockState();const left=Math.max(0,st.until-Da
 const AVC=['#ff9ad5','#9ad0ff','#ffd23f','#a6ff9a','#ffb37a','#c9a6ff','#7ef0e0'];
 function avatarHTML(a,sz=44){return`<div class="ava" style="background:${a.color};width:${sz}px;height:${sz}px;font-size:${Math.round(sz*.46)}px">${esc((a.name||'?')[0].toUpperCase())}</div>`}
 function peek(a){try{const d=JSON.parse(localStorage.getItem('pokecoin_acct_'+a.id));return d?`${fmt(d.coins)} coins · ${fmt(d.stats?.packs||0)} packs opened`:'New trainer'}catch(e){return''}}
-function delAccForm(id){const a=ACC.list.find(x=>x.id===id);if(!a)return;
- $('#loginc').innerHTML=`<div style="display:flex;gap:12px;align-items:center;margin-bottom:6px">${avatarHTML(a)}<h2 class="disp" style="font-size:28px">Delete ${esc(a.name)}?</h2></div><p class="note">This permanently deletes this account’s coins, cards and progress on this device. It can’t be undone.</p>
- <label class="fl">Type ${esc(a.name)} to confirm<input id="dname" autocomplete="off"></label>${a.pin?'<label class="fl">Enter its PIN<input id="dpin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>':''}
+function delAccForm(id,fromProfile){const a=ACC.list.find(x=>x.id===id);if(!a)return;const onl=ONLINE()&&a.cloud;
+ $('#loginc').innerHTML=`<div style="display:flex;gap:12px;align-items:center;margin-bottom:6px">${avatarHTML(a)}<h2 class="disp" style="font-size:28px">Delete ${esc(a.name)}?</h2></div><p class="note">This permanently deletes this account’s coins, cards and progress on this device. It can’t be undone.${onl?' It’s also saved online: tick the box to delete it there too, or it stays online and you can log back in to it.':''}</p>
+ <label class="fl">Type ${esc(a.name)} to confirm<input id="dname" autocomplete="off"></label>${a.pin?'<label class="fl">Enter its PIN<input id="dpin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>':''}${onl?`<label class="chk" style="margin:10px 0 4px"><input type="checkbox" id="donl" checked> Also delete the online account <b>${esc(a.cloud.name)}</b> everywhere</label><label class="fl" id="dpwl">Online password<input id="dpw" type="password" autocomplete="current-password" maxlength="64"></label>`:''}
  <p class="note" id="aerr" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="ddo" style="background:#ff5d6c;box-shadow:0 4px 0 #a2283a;color:#fff">Delete forever</button><button class="ghost" id="aback">Back</button></div>`;
- $('#aback').onclick=()=>showLogin('pick');$('#dname').focus();
- $('#ddo').onclick=()=>{const err=t=>{$('#aerr').textContent=t;SFX.bad()};if($('#dname').value.trim()!==a.name)return err('Type the trainer name exactly.');if(a.pin&&pinHash(a.id,$('#dpin').value.trim())!==a.pin)return err('Wrong PIN.');
-  try{localStorage.removeItem('pokecoin_acct_'+a.id)}catch(e){}ACC.list=ACC.list.filter(x=>x.id!==a.id);if(ACC.last===a.id)ACC.last=null;saveAcc();toast(`${a.name} was deleted`);showLogin(ACC.list.length?'pick':'new')}}
+ $('#aback').onclick=()=>fromProfile?closeModal('m-login'):showLogin('pick');$('#dname').focus();const dc=$('#donl');if(dc)dc.onchange=()=>{$('#dpwl').style.display=dc.checked?'':'none'};
+ $('#ddo').onclick=async()=>{const err=t=>{$('#aerr').textContent=t;SFX.bad()};if($('#dname').value.trim()!==a.name)return err('Type the trainer name exactly.');if(a.pin&&pinHash(a.id,$('#dpin').value.trim())!==a.pin)return err('Wrong PIN.');
+  if(onl&&$('#donl').checked){const pw=$('#dpw').value;if(!pw)return err('Enter the online password to delete it online.');$('#ddo').disabled=true;$('#aerr').textContent='Deleting online…';
+   try{await rpc('pc_delete',{p_token:a.cloud.token,p_pass:pw})}catch(e){$('#ddo').disabled=false;if(!/session/i.test(e.message))return err(e.message.includes('Failed to fetch')?'Couldn’t reach the server. Check your internet connection.':e.message)}}
+  const me=ME&&ME.id===a.id;if(me){noSave=true;clearTimeout(saveT);clearTimeout(cloudT)}
+  try{localStorage.removeItem('pokecoin_acct_'+a.id)}catch(e){}ACC.list=ACC.list.filter(x=>x.id!==a.id);if(ACC.last===a.id)ACC.last=null;saveAcc();
+  if(me){try{sessionStorage.removeItem('pcs_session')}catch(e){}location.reload();return}toast(`${a.name} was deleted`);showLogin(ACC.list.length?'pick':'new')}}
 function showLogin(mode){const has=ACC.list.length;mode=mode||(has?'pick':'new');let legacy=false;try{legacy=!!(localStorage.getItem(LEGACY)||localStorage.getItem(OLD))&&!ACC.legacyTaken}catch(e){}
  let h;
  if(mode==='pick')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">Who’s playing?</h2><p class="note">Every trainer has their own coins, cards and progress.</p><div class="accl">${ACC.list.map(a=>`<div class="accr"><button class="accb" data-acc="${a.id}">${avatarHTML(a)}<span><b>${esc(a.name)}</b><br><small class="note">${esc(peek(a))}${a.pin?' · PIN locked':''}</small></span></button><button class="accdel" data-adel="${a.id}" title="Delete ${esc(a.name)}" aria-label="Delete ${esc(a.name)}">🗑</button></div>`).join('')}</div><button class="ghost" id="newacc" style="margin-top:12px">+ New trainer account</button>${ONLINE()?'<button class="ghost" id="onl" style="margin:12px 0 0 8px">Log in with an online account</button>':''}`;
@@ -1883,7 +1887,7 @@ function renderProfile(){if(!ME)return showLogin();const bk=S.backupAt?new Date(
  $('#main').innerHTML=`<section style="display:flex;gap:16px;align-items:center;padding:26px 0 10px">${avatarHTML(ME,68)}<div><h1 class="sp-title" style="font-size:clamp(36px,6vw,52px)">${esc(ME.name)}</h1><div class="sp-sub">TRAINER SINCE ${esc(new Date(ME.created).toLocaleDateString().toUpperCase())}</div></div></section>
  <div class="kpis"><div class="kpi"><span>PokéCoins</span><b>${fmt(S.coins)}</b></div><div class="kpi"><span>Packs opened</span><b>${fmt(S.stats.packs)}</b></div><div class="kpi"><span>Different cards</span><b>${fmt(Object.keys(S.col).length)}</b></div><div class="kpi"><span>Collection value</span><b>${fmt(colValue())}</b></div></div>
  ${levelPanel()}<h2 class="sec">Showcase <small>Up to 9 favorite cards or slabs</small> <button class="ghost" data-act="fphoto" data-k="show" data-r="">📸 Photo</button></h2>${showcaseHTML(showItems())}
- <div class="games">${settingsPanel()}
+ <div class="games">${onlinePanel()}${settingsPanel()}
   <div class="panel"><h3>Save &amp; backup</h3><p class="note">Your progress saves automatically ${WEB?"in this browser":"on this device"} after every action, and it stays when the game updates. You don’t need to do anything. A backup is only needed if you clear your browser’s data or want to move to a different device or browser.</p><p>Last backup: <b>${esc(bk)}</b></p>
    <div class="acts" style="justify-content:flex-start"><button class="ybtn" id="bdl">Download backup file</button><button class="ghost" id="bul">Load backup file</button><input type="file" id="bfile" accept=".json,application/json" hidden></div>
    <div class="acts" style="justify-content:flex-start;margin-top:10px"><button class="ghost" id="bcode">Copy save code</button><button class="ghost" id="bpaste">Paste save code</button></div></div>
@@ -1899,7 +1903,7 @@ function renderProfile(){if(!ME)return showLogin();const bk=S.backupAt?new Date(
  $('#aswitch').onclick=logout;
  $('#aren').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">Rename trainer</h3><label class="fl">New name<input id="rn" maxlength="16" value="${esc(ME.name)}"></label>`,()=>{const n=$('#rn').value.trim();if(!n||ACC.list.some(a=>a!==ME&&a.name.toLowerCase()===n.toLowerCase()))return toast('Pick a different name');ME.name=n;saveAcc();closeModal('m-confirm');setMe();renderProfile()},'Save');
  $('#apin').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">${ME.pin?'Change PIN':'Add a PIN'}</h3><label class="fl">New PIN (4–8 digits${ME.pin?', or leave empty to remove it':''})<input id="np" inputmode="numeric" maxlength="8" type="password"></label>`,()=>{const v=$('#np').value.trim();if(v&&!/^\d{4,8}$/.test(v))return toast('The PIN must be 4 to 8 digits');if(v)ME.pin=pinHash(ME.id,v);else delete ME.pin;saveAcc();closeModal('m-confirm');toast(v?'PIN saved':'PIN removed');renderProfile()},'Save');
- $('#adel').onclick=()=>confirmBox(`<h3 class="disp" style="font-size:24px">Delete ${esc(ME.name)}?</h3><p class="note">This permanently deletes this account’s coins, cards and progress on this device. Download a backup first if you might want it back. Type the trainer name to confirm.</p><input id="dn" autocomplete="off">`,()=>{if($('#dn').value.trim()!==ME.name)return toast('Type the trainer name exactly');noSave=true;clearTimeout(saveT);try{localStorage.removeItem(KEY)}catch(e){}ACC.list=ACC.list.filter(a=>a.id!==ME.id);ACC.last=null;saveAcc();try{sessionStorage.removeItem('pcs_session')}catch(e){}location.reload()},'Delete forever',true);bindSettings();bindOnlinePanel()}
+ $('#adel').onclick=()=>{$('#m-login').classList.add('on');delAccForm(ME.id,true)};bindSettings();bindOnlinePanel()}
 function setMe(){const b=$('#mebtn');if(!ME){b.hidden=true;return}b.hidden=false;b.innerHTML=`${avatarHTML(ME,24)}<span>${esc(ME.name)}</span>`;b.onclick=()=>go('profile')}
 
 /* ================= passive income ================= */
@@ -2147,19 +2151,21 @@ function cloudStats(){const best=(S.stats.best||[])[0];const have=Object.entries
  return{value:colValue(),packs:S.stats.packs,cards:Object.keys(S.col).length,color:ME.color,best:best?{cid:best.id,v:CARDS[best.id]?.p||0}:null,
   week:w?{k:w.k,score:w.score,opened:w.opened}:null,bestwk:bw,show:(S.show||[]).map(k=>{if(k.startsWith('slab:')){const s=(S.slabs||[]).find(x=>'slab:'+x.id===k);return s?{cid:s.cid,g:s.g}:null}return{cid:k}}).filter(Boolean),have,slabs:(S.slabs||[]).length}}
 let cloudT=null,cloudBusy=false,cloudErr=0;
-function cloudQueue(ms=6000){if(!ONLINE()||!CL())return;clearTimeout(cloudT);cloudT=setTimeout(cloudSave,ms)}
+function cloudQueue(ms=2500){if(!ONLINE()||!CL())return;clearTimeout(cloudT);cloudT=setTimeout(cloudSave,ms)}
 async function cloudSave(){if(!ONLINE()||!CL()||cloudBusy)return;cloudBusy=true;try{S.savedAt=S.savedAt||Date.now();await rpc('pc_save',{p_token:ME.cloud.token,p_save:JSON.stringify(S),p_saved_at:S.savedAt,p_stats:cloudStats()});ME.cloud.at=Date.now();saveAcc();cloudErr=0}
  catch(e){cloudErr++;if(/session/i.test(e.message)){toast('Your online login expired. Log in again from your profile.');delete ME.cloud;saveAcc()}}finally{cloudBusy=false}}
-const onlinePush=()=>cloudQueue(4000);
+const onlinePush=()=>cloudQueue(2500);
+document.addEventListener('visibilitychange',()=>{if(!ONLINE()||!CL())return;if(document.hidden){if(cloudT){clearTimeout(cloudT);cloudT=null;cloudSave()}}else cloudCheck()});
+async function cloudCheck(){if(!ONLINE()||!CL()||cloudBusy)return;try{const j=await rpc('pc_load',{p_token:ME.cloud.token});if(j&&j.save&&(+j.saved_at||0)>(S.savedAt||0)+2000){clearTimeout(saveT);clearTimeout(cloudT);noSave=true;localStorage.setItem(KEY,j.save);sessionStorage.setItem('pcs_cloudmsg','1');location.reload()}}catch(e){}}
 addEventListener('pagehide',()=>{if(ONLINE()&&CL()&&cloudT){clearTimeout(cloudT);try{fetch(`${SUPA.url}/rest/v1/rpc/pc_save`,{method:'POST',keepalive:true,headers:{apikey:SUPA.key,'Content-Type':'application/json'},body:JSON.stringify({p_token:ME.cloud.token,p_save:JSON.stringify(S),p_saved_at:S.savedAt||Date.now(),p_stats:cloudStats()})})}catch(e){}}});
 async function cloudBoot(){if(!ONLINE()||!CL())return;try{const j=await rpc('pc_load',{p_token:ME.cloud.token});if(j&&j.save&&(+j.saved_at||0)>(S.savedAt||0)+2000){noSave=true;localStorage.setItem(KEY,j.save);sessionStorage.setItem('pcs_cloudmsg','1');location.reload();return}
-  cloudSave();processTrades(true)}catch(e){if(/session/i.test(e.message)){delete ME.cloud;saveAcc();toast('Your online login expired. Log in again from your profile.')}}}
-function feedPost(c,label,value){if(!ONLINE()||!CL())return;rpc('pc_post',{p_token:ME.cloud.token,p_card:c.id,p_label:label,p_value:Math.round(value)}).catch(()=>{})}
+  cloudSave()}catch(e){if(/session/i.test(e.message)){delete ME.cloud;saveAcc();toast('Your online login expired. Log in again from your profile.')}}}
+function feedPost(c,label,value){return;rpc('pc_post',{p_token:ME.cloud.token,p_card:c.id,p_label:label,p_value:Math.round(value)}).catch(()=>{})}
 
 /* ---- online login / sign-up (used by the login screen and the profile) ---- */
 function onlineForm(mode,fromProfile){const su=mode==='signup';
  const h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:30px">${su?'Create an online account':'Log in online'}</h2>
- <p class="note">${su?'Pick a trainer name and password. Use them to log in on any phone or computer, and your progress follows you. Friends can see your name, collection value and showcase on the leaderboards.':'Log in with your online trainer name and password to load your progress on this device.'}${fromProfile&&su?' Your current progress is uploaded to it.':''}</p>
+ <p class="note">${su?'Pick a trainer name and password. Use them to log in on any phone or computer, and your progress saves online and follows you.':'Log in with your online trainer name and password to load your progress on this device.'}${fromProfile&&su?' Your current progress is uploaded to it.':''}</p>
  <label class="fl">Trainer name<input id="on-n" maxlength="20" autocomplete="username" value="${fromProfile&&su?esc(ME.name):''}"></label><label class="fl">Password<input id="on-p" type="password" autocomplete="${su?'new-password':'current-password'}" maxlength="64"></label>
  ${su?'<p class="note">Don’t use a password you use anywhere else. There is no password reset, so remember it.</p>':''}
  <p class="note" id="on-err" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="on-go">${su?'Create account':'Log in'}</button><button class="ghost" id="on-sw">${su?'I already have one':'Create a new one'}</button><button class="ghost" id="on-back">Back</button></div>`;
@@ -2175,9 +2181,9 @@ async function onlineDone(j,signup,fromProfile){const cloud={id:j.id,token:j.tok
  let a=ACC.list.find(x=>x.cloud&&x.cloud.id===j.id);
  if(!a){const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);a={id,name:j.name,color:AVC[ACC.list.length%AVC.length],created:Date.now()};ACC.list.push(a)}
  a.cloud=cloud;if(j.save)try{localStorage.setItem('pokecoin_acct_'+a.id,j.save)}catch(e){}saveAcc();login(a)}
-function onlinePanel(){if(!ONLINE())return`<div class="panel"><h3>Online account</h3><p class="note">Online accounts aren’t switched on for this copy of the game yet.</p></div>`;
+function onlinePanel(){if(!ONLINE())return'';
  const c=CL();return`<div class="panel"><h3>Online account</h3>${c?`<p class="note">Logged in online as <b>${esc(c.name)}</b>. Your progress syncs automatically, so you can log in on any device.${c.at?` Last synced ${esc(new Date(c.at).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}))}.`:''}</p><div class="acts" style="justify-content:flex-start"><button class="ghost" id="on-sync">Sync now</button><button class="ghost" id="on-out">Unlink from this device</button></div>`
- :`<p class="note">Create an online account to keep your progress on any device, show up on the leaderboards, and trade with friends.</p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="on-su">Create online account</button><button class="ghost" id="on-li">Log in to an existing one</button></div>`}</div>`}
+ :`<p class="note">Put this account online to save your progress online and play it on any phone or computer. Already have one? Log in to load it here.</p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="on-su">Put this account online</button><button class="ghost" id="on-li">Log in to an existing one</button></div>`}</div>`}
 function bindOnlinePanel(){const b=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};b('on-su',()=>onlineForm('signup',true));b('on-li',()=>onlineForm('login',true));
  b('on-sync',async()=>{await cloudSave();toast(cloudErr?'Sync failed. Check your connection.':'Synced');renderProfile()});b('on-out',()=>confirmBox(`<h3 class="disp" style="font-size:24px">Unlink online account?</h3><p class="note">Progress stays on this device and online, but stops syncing here.</p>`,()=>{delete ME.cloud;saveAcc();closeModal('m-confirm');renderProfile()},'Unlink'))}
 
