@@ -318,7 +318,7 @@ kbd{font:600 11px Inter,sans-serif;background:#1a2030;border:1px solid #333b4f;b
 /* accounts, singles, games */
 .mepill{gap:8px;padding:0 12px 0 6px;letter-spacing:.04em;text-transform:none;font-size:13px;color:#e8ece6}.mepill .ava{flex:none}
 .login{max-width:480px}.lhead{display:flex;align-items:center;gap:10px;font-family:"Lilita One";font-size:20px;margin-bottom:14px}.lhead b{color:var(--gold);font-weight:400}
-.accl{display:grid;gap:8px;margin-top:14px}.accb{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;border:1px solid var(--ln);background:var(--p1);text-align:left}.accb:hover{border-color:var(--gold)}
+.accl{display:grid;gap:8px;margin-top:14px}.accr{display:flex;gap:8px;align-items:stretch}.accr .accb{flex:1;min-width:0}.accdel{flex:none;width:48px;border-radius:14px;border:1px solid var(--ln);background:var(--p1);font-size:18px;cursor:pointer}.accdel:hover{border-color:#ff5d6c;background:rgba(255,93,108,.12)}.accb{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;border:1px solid var(--ln);background:var(--p1);text-align:left}.accb:hover{border-color:var(--gold)}
 .fl{display:grid;gap:6px;font-size:13px;font-weight:600;color:#c9d0c6;margin-top:12px}.fl input{width:100%}
 .codebox{width:100%;min-height:140px;font:12px ui-monospace,monospace;color:var(--ink);background:#0d100c;border:1px solid var(--ln);border-radius:10px;padding:10px;margin-top:8px;word-break:break-all}
 .promo-logo{font:400 26px/1 "Lilita One";color:#fff;letter-spacing:.02em;text-shadow:0 3px 10px rgba(0,0,0,.6);display:flex;align-items:center}
@@ -1670,7 +1670,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){for(const id of['m-
  if(e.key===' '&&$('#m-open').classList.contains('on')&&cur&&!$('#m-card').classList.contains('on')&&!['BUTTON','SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();advance()}});
 
 /* ================= website auto-update ================= */
-const BUILD='d03e6373ec';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
+const BUILD='7c681263f8';const WEB=/^https?:/.test(location.protocol);let newBuild=null;
 function busyNow(){return $('#m-open').classList.contains('on')||$('#m-trade').classList.contains('on')||$('#m-login')?.classList.contains('on')}
 function applyUpdate(){try{saveNow()}catch(_){}location.replace(location.pathname+'?v='+newBuild)}
 async function checkUpdate(){if(!WEB||BUILD.startsWith('__'))return;try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();
@@ -1842,9 +1842,16 @@ function renderSingles(){const st=stockState();const left=Math.max(0,st.until-Da
 const AVC=['#ff9ad5','#9ad0ff','#ffd23f','#a6ff9a','#ffb37a','#c9a6ff','#7ef0e0'];
 function avatarHTML(a,sz=44){return`<div class="ava" style="background:${a.color};width:${sz}px;height:${sz}px;font-size:${Math.round(sz*.46)}px">${esc((a.name||'?')[0].toUpperCase())}</div>`}
 function peek(a){try{const d=JSON.parse(localStorage.getItem('pokecoin_acct_'+a.id));return d?`${fmt(d.coins)} coins · ${fmt(d.stats?.packs||0)} packs opened`:'New trainer'}catch(e){return''}}
+function delAccForm(id){const a=ACC.list.find(x=>x.id===id);if(!a)return;
+ $('#loginc').innerHTML=`<div style="display:flex;gap:12px;align-items:center;margin-bottom:6px">${avatarHTML(a)}<h2 class="disp" style="font-size:28px">Delete ${esc(a.name)}?</h2></div><p class="note">This permanently deletes this account’s coins, cards and progress on this device. It can’t be undone.</p>
+ <label class="fl">Type ${esc(a.name)} to confirm<input id="dname" autocomplete="off"></label>${a.pin?'<label class="fl">Enter its PIN<input id="dpin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>':''}
+ <p class="note" id="aerr" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="ddo" style="background:#ff5d6c;box-shadow:0 4px 0 #a2283a;color:#fff">Delete forever</button><button class="ghost" id="aback">Back</button></div>`;
+ $('#aback').onclick=()=>showLogin('pick');$('#dname').focus();
+ $('#ddo').onclick=()=>{const err=t=>{$('#aerr').textContent=t;SFX.bad()};if($('#dname').value.trim()!==a.name)return err('Type the trainer name exactly.');if(a.pin&&pinHash(a.id,$('#dpin').value.trim())!==a.pin)return err('Wrong PIN.');
+  try{localStorage.removeItem('pokecoin_acct_'+a.id)}catch(e){}ACC.list=ACC.list.filter(x=>x.id!==a.id);if(ACC.last===a.id)ACC.last=null;saveAcc();toast(`${a.name} was deleted`);showLogin(ACC.list.length?'pick':'new')}}
 function showLogin(mode){const has=ACC.list.length;mode=mode||(has?'pick':'new');let legacy=false;try{legacy=!!(localStorage.getItem(LEGACY)||localStorage.getItem(OLD))&&!ACC.legacyTaken}catch(e){}
  let h;
- if(mode==='pick')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">Who’s playing?</h2><p class="note">Every trainer has their own coins, cards and progress.</p><div class="accl">${ACC.list.map(a=>`<button class="accb" data-acc="${a.id}">${avatarHTML(a)}<span><b>${esc(a.name)}</b><br><small class="note">${esc(peek(a))}${a.pin?' · PIN locked':''}</small></span></button>`).join('')}</div><button class="ghost" id="newacc" style="margin-top:12px">+ New trainer account</button>${ONLINE()?'<button class="ghost" id="onl" style="margin:12px 0 0 8px">Log in with an online account</button>':''}`;
+ if(mode==='pick')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">Who’s playing?</h2><p class="note">Every trainer has their own coins, cards and progress.</p><div class="accl">${ACC.list.map(a=>`<div class="accr"><button class="accb" data-acc="${a.id}">${avatarHTML(a)}<span><b>${esc(a.name)}</b><br><small class="note">${esc(peek(a))}${a.pin?' · PIN locked':''}</small></span></button><button class="accdel" data-adel="${a.id}" title="Delete ${esc(a.name)}" aria-label="Delete ${esc(a.name)}">🗑</button></div>`).join('')}</div><button class="ghost" id="newacc" style="margin-top:12px">+ New trainer account</button>${ONLINE()?'<button class="ghost" id="onl" style="margin:12px 0 0 8px">Log in with an online account</button>':''}`;
  else if(mode==='new')h=`<div class="lhead"><span class="ball"></span>PokéCoin<b>Shop</b></div><h2 class="disp" style="font-size:32px">${has?'New trainer':'Welcome, Trainer!'}</h2><p class="note">Create your account. It’s saved on this device and kept separate from anyone else who plays here. You start with 2,500 PokéCoins.</p>
   <label class="fl">Trainer name<input id="an" maxlength="16" autocomplete="off" placeholder="e.g. Ash"></label>
   <label class="fl">PIN (optional, 4–8 digits)<input id="ap" inputmode="numeric" maxlength="8" placeholder="Leave empty for no PIN" autocomplete="off"></label>
@@ -1853,6 +1860,7 @@ function showLogin(mode){const has=ACC.list.length;mode=mode||(has?'pick':'new')
  else{const a=ACC.list.find(x=>x.id===mode);h=`<div style="display:flex;gap:12px;align-items:center;margin-bottom:6px">${avatarHTML(a)}<h2 class="disp" style="font-size:28px">${esc(a.name)}</h2></div><label class="fl">Enter your PIN<input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label><p class="note" id="aerr" style="color:#ff9aa5;min-height:20px"></p><div class="acts" style="justify-content:flex-start"><button class="ybtn" id="pinok">Log in</button><button class="ghost" id="aback">Back</button></div>`}
  $('#loginc').innerHTML=h;$('#m-login').classList.add('on');
  $$('#loginc [data-acc]').forEach(b=>b.onclick=()=>{const a=ACC.list.find(x=>x.id===b.dataset.acc);a.pin?showLogin(a.id):login(a)});
+ $$('#loginc [data-adel]').forEach(b=>b.onclick=()=>delAccForm(b.dataset.adel));
  const nb=$('#newacc');if(nb)nb.onclick=()=>showLogin('new');const ol=$('#onl');if(ol)ol.onclick=()=>onlineForm('login');const os=$('#onsu');if(os)os.onclick=()=>onlineForm('signup');const bb=$('#aback');if(bb)bb.onclick=()=>showLogin('pick');
  if($('#acreate')){$('#an').focus();const create=()=>{const name=$('#an').value.trim();const pin=$('#ap').value.trim();const err=t=>{$('#aerr').textContent=t;SFX.bad()};
   if(!name)return err('Pick a trainer name.');if(ACC.list.some(a=>a.name.toLowerCase()===name.toLowerCase()))return err('That name is already used on this device.');if(pin&&!/^\d{4,8}$/.test(pin))return err('The PIN must be 4 to 8 digits.');
