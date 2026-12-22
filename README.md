@@ -22,6 +22,17 @@ New trainers start in Adventure mode. You pick a starter (Pikachu, Charmander, S
 - Time of day follows your real clock: windows, street lamps and headlights light up at night. Sometimes it rains.
 - Tap the minimap (or press M) to open the full town map, then tap a place to walk there.
 - Each shop has a drawn interior with a shopkeeper.
+- **Seabreeze Bay**: take the train from Maplebrook Station (20 coins) to a beach town with a boardwalk, a pier, a lighthouse and Dune Park. Tidepool Cards there is the only shop that sells vintage sets (Base Set, Team Rocket). Surf & Scoop has a beach job, and Harbor Home Goods sells furniture.
+- **Getting around**: six bus stops (5 coins a ride, stand at a stop and press Enter or tap). Buy a bike at MaxiMart for 1,200 coins and ride it with the 🚲 button or the B key.
+- **Opening hours**: every shop has real hours (the bank and Home Goods close on Sundays). At night, sleep at home to skip to 9 AM. Sleeping gives you a Rested bonus for an hour; it doesn't reset daily job limits.
+- **Seasons and holidays** follow the calendar: snow and string lights in winter (Seabreeze stays mild), fall leaves, spring blossoms. Holidays (Winter Holidays, Halloween, Beach Festival) bring sales on sealed product.
+- **Your home**: buy furniture and a glass display case that shows your best real cards. Each piece adds +2% to job pay while you're rested (up to +20%).
+- **Townspeople**: walk up to anyone and press Enter to talk. Each collects a set that week and may offer a card trade or sell you a single (once a day each).
+- **Quests**: twelve quests from Mayor Bram, ending in the Champion's Cup.
+- **Phone** (P key or the PHONE button): messages, quests, jobs, opening hours, and settings (town sounds, match real time).
+- **Town sounds**: footsteps, birds, crickets, traffic, rain, waves and gulls. Turn them off in the phone settings.
+- In Route Run you play as your own starter.
+- The map is an original town. It is not copied from a real place or from Google Maps.
 - Older accounts stay in Classic mode with the old menus. To play Classic with a new account, tick "Classic mode instead" when you create it.
 
 ## Online saves (optional)
